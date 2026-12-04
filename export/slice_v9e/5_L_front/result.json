@@ -1,28 +1,28 @@
 {
     "error_string": "Success.",
-    "export_time": 4554,
+    "export_time": 4618,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
-    "prepare_time": 430,
+    "prepare_time": 434,
     "return_code": 0,
     "sliced_plates": [
         {
             "feature_type_times": {
-                "Bottom surface": 179.43817138671875,
-                "Bridge": 1459.7908935546875,
-                "Brim": 48.918338775634766,
-                "Custom": 1.0306514501571655,
-                "Inner wall": 4951.54638671875,
-                "Internal solid infill": 4201.568359375,
-                "Outer wall": 2526.54638671875,
-                "Overhang wall": 1735.530029296875,
-                "Skirt": 11.382298469543457,
-                "Sparse infill": 8302.564453125,
-                "Support": 4894.185546875,
-                "Support interface": 701.0819702148438,
-                "Top surface": 769.5081176757813,
-                "Travel": 1890.5296630859375,
-                "Undefined": 1890.2252197265625
+                "Bottom surface": 162.17662048339844,
+                "Bridge": 1302.8260498046875,
+                "Brim": 44.75704574584961,
+                "Custom": 1.0573182106018066,
+                "Inner wall": 4473.54052734375,
+                "Internal solid infill": 3774.806640625,
+                "Outer wall": 2330.6083984375,
+                "Overhang wall": 1735.515869140625,
+                "Skirt": 10.23383903503418,
+                "Sparse infill": 7453.55078125,
+                "Support": 4572.9248046875,
+                "Support interface": 682.010009765625,
+                "Top surface": 719.7236328125,
+                "Travel": 1890.6536865234375,
+                "Undefined": 1890.3492431640625
             },
             "filament_change_times": 0,
             "filaments": [
@@ -33,12 +33,12 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 9012,
+            "generate_support_material_time": 8173,
             "id": 1,
-            "infill_time": 1092,
+            "infill_time": 1152,
             "layer_filament_change": 0,
-            "main_predication": 31710.41015625,
-            "make_perimeters_time": 780,
+            "main_predication": 29150.421875,
+            "make_perimeters_time": 853,
             "obj_cached_cnt": 0,
             "objects": [
                 {
@@ -55,9 +55,9 @@
                     "triangle_count": 645452
                 }
             ],
-            "sliced_time": 14765,
-            "sliced_time_with_cache": 3739,
-            "total_predication": 31711.13671875,
+            "sliced_time": 14094,
+            "sliced_time_with_cache": 3776,
+            "total_predication": 29151.173828125,
             "triangle_count": 645452,
             "warning_message": ""
         }

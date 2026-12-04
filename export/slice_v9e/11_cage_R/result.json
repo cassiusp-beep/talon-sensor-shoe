@@ -1,0 +1,66 @@
+{
+    "error_string": "Success.",
+    "export_time": 4053,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 193,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 0.8437451124191284,
+                "Bridge": 99.95751190185547,
+                "Custom": 0.9973511099815369,
+                "Inner wall": 5545.31884765625,
+                "Internal solid infill": 1931.92822265625,
+                "Outer wall": 3373.658935546875,
+                "Overhang wall": 449.3449401855469,
+                "Skirt": 9.827675819396973,
+                "Sparse infill": 1246.6981201171875,
+                "Support": 7391.3798828125,
+                "Support interface": 293.71856689453125,
+                "Top surface": 16.15812110900879,
+                "Travel": 2852.7861328125,
+                "Undefined": 2852.554443359375
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 11489,
+            "id": 1,
+            "infill_time": 709,
+            "layer_filament_change": 0,
+            "main_predication": 23212.21875,
+            "make_perimeters_time": 1244,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 137.33566284179688,
+                        "height": 100.04673767089844,
+                        "width": 111.75901794433594,
+                        "x": 82.356201171875,
+                        "y": 59.3336296081543,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "talon_cage_pod_v9c.stl",
+                    "triangle_count": 322674
+                }
+            ],
+            "sliced_time": 15726,
+            "sliced_time_with_cache": 2139,
+            "total_predication": 23212.984375,
+            "triangle_count": 322674,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 10.0,
+    "wall_loops": 3
+}

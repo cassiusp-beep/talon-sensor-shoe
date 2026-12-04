@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TALON//print tracker//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:TALON prints
+BEGIN:VEVENT
+UID:talon-print-2@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261204T193000Z
+DTEND:20261205T020900Z
+SUMMARY:Print 2: Sole\, right heel
+DESCRIPTION:File: export/slice_v9e/2_R_heel/2_talon_v9e_R_heel_fast.3mf\nD
+ ownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/expo
+ rt/slice_v9e/2_R_heel/2_talon_v9e_R_heel_fast.3mf\nMaterial: TPU 95A  Fil
+ ament preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm TAL
+ ON TPU fast\nSlicer time: 6.40 h. Let it cool 15 min before removing (rem
+ ove after Fri Dec 4\, 6:09 PM).\nTracker: https://talon-sensor-shoe.verce
+ l.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 2
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 2 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-3@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261205T021900Z
+DTEND:20261205T104100Z
+SUMMARY:Print 3: Sole\, right front
+DESCRIPTION:File: export/slice_v9e/3_R_front/3_talon_v9e_R_front_fast.3mf\
+ nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/ex
+ port/slice_v9e/3_R_front/3_talon_v9e_R_front_fast.3mf\nMaterial: TPU 95A 
+  Filament preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm
+  TALON TPU fast\nSlicer time: 8.12 h. Let it cool 15 min before removing 
+ (remove after Sat Dec 5\, 2:41 AM).\nTracker: https://talon-sensor-shoe.v
+ ercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 3
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 3 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-4@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261205T105100Z
+DTEND:20261205T172900Z
+SUMMARY:Print 4: Sole\, left heel
+DESCRIPTION:File: export/slice_v9e/4_L_heel/4_talon_v9e_L_heel_fast.3mf\nD
+ ownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/expo
+ rt/slice_v9e/4_L_heel/4_talon_v9e_L_heel_fast.3mf\nMaterial: TPU 95A  Fil
+ ament preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm TAL
+ ON TPU fast\nSlicer time: 6.39 h. Let it cool 15 min before removing (rem
+ ove after Sat Dec 5\, 9:29 AM).\nTracker: https://talon-sensor-shoe.verce
+ l.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 4
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 4 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-5@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261205T173900Z
+DTEND:20261206T020000Z
+SUMMARY:Print 5: Sole\, left front
+DESCRIPTION:File: export/slice_v9e/5_L_front/5_talon_v9e_L_front_fast.3mf\
+ nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/ex
+ port/slice_v9e/5_L_front/5_talon_v9e_L_front_fast.3mf\nMaterial: TPU 95A 
+  Filament preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm
+  TALON TPU fast\nSlicer time: 8.10 h. Let it cool 15 min before removing 
+ (remove after Sat Dec 5\, 6:00 PM).\nTracker: https://talon-sensor-shoe.v
+ ercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 5
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 5 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-6@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261206T021000Z
+DTEND:20261206T073600Z
+SUMMARY:Print 6: Inserts\, right (front + heel\, cored)
+DESCRIPTION:File: export/slice_v9e/6_inserts_R/6_talon_v9e_inserts_R_cored
+ .3mf\nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/ma
+ in/export/slice_v9e/6_inserts_R/6_talon_v9e_inserts_R_cored.3mf\nMaterial
+ : TPU 95A  Filament preset: Overture TPU 95A … TALON fast  Process pres
+ et: 0.20mm TALON TPU cored\nSlicer time: 5.26 h. Let it cool 10 min befor
+ e removing (remove after Sat Dec 5\, 11:36 PM).\nTracker: https://talon-s
+ ensor-shoe.vercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 6
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 6 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-7@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261206T074600Z
+DTEND:20261206T131000Z
+SUMMARY:Print 7: Inserts\, left (front + heel\, cored)
+DESCRIPTION:File: export/slice_v9e/7_inserts_L/7_talon_v9e_inserts_L_cored
+ .3mf\nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/ma
+ in/export/slice_v9e/7_inserts_L/7_talon_v9e_inserts_L_cored.3mf\nMaterial
+ : TPU 95A  Filament preset: Overture TPU 95A … TALON fast  Process pres
+ et: 0.20mm TALON TPU cored\nSlicer time: 5.24 h. Let it cool 10 min befor
+ e removing (remove after Sun Dec 6\, 5:10 AM).\nTracker: https://talon-se
+ nsor-shoe.vercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 7
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 7 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-8@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261206T132000Z
+DTEND:20261206T161400Z
+SUMMARY:Print 8: Tongues\, right + left (cored)
+DESCRIPTION:File: export/slice_v9e/8_tongue_x2/8_talon_v9b_tongues_R_L_cor
+ ed.3mf\nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/
+ main/export/slice_v9e/8_tongue_x2/8_talon_v9b_tongues_R_L_cored.3mf\nMate
+ rial: TPU 95A  Filament preset: Overture TPU 95A … TALON fast  Process 
+ preset: 0.20mm TALON TPU cored\nSlicer time: 2.74 h. Let it cool 10 min b
+ efore removing (remove after Sun Dec 6\, 8:14 AM).\nTracker: https://talo
+ n-sensor-shoe.vercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 8
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 8 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-9@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261206T162400Z
+DTEND:20261207T022500Z
+SUMMARY:Print 9: Upper\, right (front + rear)
+DESCRIPTION:File: export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R.3mf\nDo
+ wnload: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/expor
+ t/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R.3mf\nMaterial: TPU 95A  Filam
+ ent preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm TALON
+  TPU fast\nSlicer time: 9.77 h. Let it cool 15 min before removing (remov
+ e after Sun Dec 6\, 6:25 PM).\nTracker: https://talon-sensor-shoe.vercel.
+ app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 9
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 9 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-10@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261207T023500Z
+DTEND:20261207T123900Z
+SUMMARY:Print 10: Upper\, left (front + rear)
+DESCRIPTION:File: export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L.3mf\n
+ Download: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/exp
+ ort/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L.3mf\nMaterial: TPU 95A  F
+ ilament preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm T
+ ALON TPU fast\nSlicer time: 9.82 h. Let it cool 15 min before removing (r
+ emove after Mon Dec 7\, 4:39 AM).\nTracker: https://talon-sensor-shoe.ver
+ cel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 10
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 10 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-11@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261207T124900Z
+DTEND:20261207T193100Z
+SUMMARY:Print 11: Cage\, right (with dovetail rail)
+DESCRIPTION:File: export/slice_v9e/11_cage_R/11_talon_v9c_cage_R.3mf\nDown
+ load: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/
+ slice_v9e/11_cage_R/11_talon_v9c_cage_R.3mf\nMaterial: TPU 95A  Filament 
+ preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm TALON TPU
+  fast\nSlicer time: 6.45 h. Let it cool 15 min before removing (remove af
+ ter Mon Dec 7\, 11:31 AM).\nTracker: https://talon-sensor-shoe.vercel.app
+ /prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 11
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 11 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-12@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261207T194100Z
+DTEND:20261208T021500Z
+SUMMARY:Print 12: Cage\, left (with dovetail rail)
+DESCRIPTION:File: export/slice_v9e/12_cage_L/12_talon_v9c_cage_L.3mf\nDown
+ load: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/
+ slice_v9e/12_cage_L/12_talon_v9c_cage_L.3mf\nMaterial: TPU 95A  Filament 
+ preset: Overture TPU 95A … TALON fast  Process preset: 0.20mm TALON TPU
+  fast\nSlicer time: 6.31 h. Let it cool 15 min before removing (remove af
+ ter Mon Dec 7\, 6:15 PM).\nTracker: https://talon-sensor-shoe.vercel.app/
+ prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 12
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 12 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-print-13@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261208T022500Z
+DTEND:20261208T030800Z
+SUMMARY:Print 13: Housings R + L and 4 FSR discs (0.7 mm)
+DESCRIPTION:File: export/slice_v9e/13_PLA_housings_discs/13_talon_v9c_hous
+ ings_R_L_and_discs_PLA.3mf\nDownload: https://github.com/cassiusp-beep/ta
+ lon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon_
+ v9c_housings_R_L_and_discs_PLA.3mf\nMaterial: PLA  Filament preset: Bambu
+  PLA Basic  Process preset: 0.20mm Standard @BBL X2D\nSlicer time: 0.55 h
+ . Let it cool 10 min before removing (remove after Mon Dec 7\, 7:08 PM).\
+ nTracker: https://talon-sensor-shoe.vercel.app/prints/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Load print 13
+TRIGGER:-PT10M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Print 13 cool - remove from plate
+TRIGGER;RELATED=END:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:talon-deadline@talon-sensor-shoe
+SEQUENCE:29940192
+DTSTAMP:20261204T191245Z
+DTSTART:20261208T160000Z
+DTEND:20261208T163000Z
+SUMMARY:TALON pair 1 due
+END:VEVENT
+END:VCALENDAR

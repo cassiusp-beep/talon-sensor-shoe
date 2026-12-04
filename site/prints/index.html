@@ -1,0 +1,89 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALON Print Tracker</title><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a print run sheet pinned next to the printer
+   IDEA the job board of a print shop: one row per job, a coloured dot for its state, the time it frees the printer
+   PICTURE each job's own Bambu Studio preview, so the file in hand can be matched at a glance
+   COLOUR white, near-black ink; blue = done, yellow = printing (Cassius's key); grey ring = waiting
+   TYPE Archivo 800 titles, Archivo 400 text
+   LAYOUT summary band with now / next / finish vs deadline, then the job list in print order; one column on phones */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121417);--ink:light-dark(#15171b,#eef0f3);--mute:light-dark(#5d636c,#a7adb6);--rule:light-dark(#dcdfe4,#2d3238);--panel:light-dark(#f4f5f7,#1b1e22);--blue:#2464d6;--yel:#f2b705}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Helvetica Neue",Arial,sans-serif}
+.band{padding:clamp(20px,4vw,44px) max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.sum{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:10px 24px;margin:14px 0 6px}.sum div{background:var(--panel);border-radius:6px;padding:10px 14px}
+.sum b.big{display:block;font-size:22px;font-weight:800}
+.job{display:grid;grid-template-columns:160px minmax(0,1fr);gap:18px;padding:16px 0;border-top:1px solid var(--rule);break-inside:avoid}
+.job img{width:160px;height:160px;object-fit:contain;background:#fff;border:1px solid var(--rule);border-radius:6px}
+h2{font-size:20px;margin:0 0 4px;display:flex;align-items:center;gap:8px;font-weight:800}.n{color:var(--mute)}
+.dot{width:14px;height:14px;border-radius:50%;border:2px solid var(--mute);flex:none}.s-done .dot{border-color:var(--blue)}.s-printing .dot{border-color:var(--yel)}
+.st{color:var(--mute);margin:0 0 6px}p{margin:2px 0}.small{font-size:14px;color:var(--mute);margin-top:6px}
+code{font-size:13px;overflow-wrap:anywhere;background:var(--panel);padding:1px 4px;border-radius:4px}a{color:var(--ink)}
+.key span{display:inline-flex;align-items:center;gap:6px;margin-right:16px}.key i{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid var(--mute)}
+.links a{margin-right:16px}
+@media(max-width:560px){.job{grid-template-columns:96px minmax(0,1fr)}.job img{width:96px;height:96px}}
+@media print{.band{padding:12px 16px}.links{display:none}.job img{width:120px;height:120px}.job{grid-template-columns:120px 1fr;padding:8px 0}body{font-size:12px}h2{font-size:15px}}
+</style></head><body><section class="band"><div class="wrap">
+<h1>TALON print tracker</h1>
+<p>TALON sensor shoe, pair 1 · Bambu Lab X2D, 0.4 mm nozzle, Textured PEI plate, TPU on the main nozzle (external spool). Updated Fri Dec 4, 11:12 AM.</p>
+<div class="sum"><div>Nothing printing right now.</div><div>Next: <b>2. Sole, right heel</b>, start about Fri Dec 4, 11:30 AM</div>
+<div><b class="big">Mon Dec 7, 7:08 PM</b>all prints off the plate (due Tue Dec 8, 8:00 AM: 13 h spare)</div>
+<div><b class="big">1 of 13 done</b>75.1 h of printing left</div></div>
+<p class="key"><span><i style="background:var(--blue);border-color:var(--blue)"></i>done</span><span><i style="background:var(--yel);border-color:var(--yel)"></i>printing</span><span><i></i>waiting</span></p>
+<p class="links"><a href="TALON_print_plan.pdf">PDF</a><a href="schedule.ics">Calendar (.ics)</a><a href="queue.json">Data for agents (JSON)</a><a href="../">Wiring guide</a></p>
+<p class="small">Timeline: slicer hours + cool-down + 10 min changeover per job, back to back (nights included). Cool-down: TPU on Textured PEI, wait until the plate is near room temperature (10–15 min) and flex the plate to release; never pull a warm TPU part. PLA: about 10 min. Before job 13, swap the TPU spool for PLA.</p>
+<article class="job s-done"><img src="thumbs/job_1.png" alt="Bambu Studio preview of print 1" width="160" height="160">
+<div><h2><span class="dot" style="background:var(--blue)"></span><span class="n">1</span> FSR frame plates (x4)</h2>
+<p class="st">Done · 0.55 h · TPU 95A</p><p>Finished Fri Dec 4, 11:05 AM</p>
+<p>Remove after <b>Fri Dec 4, 11:15 AM</b> (10 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/1_fsr_plates/1_talon_v9e_fsr_plates_x4.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/1_fsr_plates/1_talon_v9e_fsr_plates_x4.3mf">download</a><br>Presets: Overture TPU 95A … TALON + 0.20mm TALON TPU flat parts</p></div></article><article class="job s-next"><img src="thumbs/job_2.png" alt="Bambu Studio preview of print 2" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">2</span> Sole, right heel</h2>
+<p class="st">Next · 6.40 h · TPU 95A</p><p>Start about Fri Dec 4, 11:30 AM · done about Fri Dec 4, 5:54 PM</p>
+<p>Remove after <b>Fri Dec 4, 6:09 PM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/2_R_heel/2_talon_v9e_R_heel_fast.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/2_R_heel/2_talon_v9e_R_heel_fast.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_3.png" alt="Bambu Studio preview of print 3" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">3</span> Sole, right front</h2>
+<p class="st">Queued · 8.12 h · TPU 95A</p><p>Start about Fri Dec 4, 6:19 PM · done about Sat Dec 5, 2:26 AM</p>
+<p>Remove after <b>Sat Dec 5, 2:41 AM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/3_R_front/3_talon_v9e_R_front_fast.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/3_R_front/3_talon_v9e_R_front_fast.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_4.png" alt="Bambu Studio preview of print 4" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">4</span> Sole, left heel</h2>
+<p class="st">Queued · 6.39 h · TPU 95A</p><p>Start about Sat Dec 5, 2:51 AM · done about Sat Dec 5, 9:14 AM</p>
+<p>Remove after <b>Sat Dec 5, 9:29 AM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/4_L_heel/4_talon_v9e_L_heel_fast.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/4_L_heel/4_talon_v9e_L_heel_fast.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_5.png" alt="Bambu Studio preview of print 5" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">5</span> Sole, left front</h2>
+<p class="st">Queued · 8.10 h · TPU 95A</p><p>Start about Sat Dec 5, 9:39 AM · done about Sat Dec 5, 5:45 PM</p>
+<p>Remove after <b>Sat Dec 5, 6:00 PM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/5_L_front/5_talon_v9e_L_front_fast.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/5_L_front/5_talon_v9e_L_front_fast.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_6.png" alt="Bambu Studio preview of print 6" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">6</span> Inserts, right (front + heel, cored)</h2>
+<p class="st">Queued · 5.26 h · TPU 95A</p><p>Start about Sat Dec 5, 6:10 PM · done about Sat Dec 5, 11:26 PM</p>
+<p>Remove after <b>Sat Dec 5, 11:36 PM</b> (10 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/6_inserts_R/6_talon_v9e_inserts_R_cored.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/6_inserts_R/6_talon_v9e_inserts_R_cored.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU cored</p></div></article><article class="job s-queued"><img src="thumbs/job_7.png" alt="Bambu Studio preview of print 7" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">7</span> Inserts, left (front + heel, cored)</h2>
+<p class="st">Queued · 5.24 h · TPU 95A</p><p>Start about Sat Dec 5, 11:46 PM · done about Sun Dec 6, 5:00 AM</p>
+<p>Remove after <b>Sun Dec 6, 5:10 AM</b> (10 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/7_inserts_L/7_talon_v9e_inserts_L_cored.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/7_inserts_L/7_talon_v9e_inserts_L_cored.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU cored</p></div></article><article class="job s-queued"><img src="thumbs/job_8.png" alt="Bambu Studio preview of print 8" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">8</span> Tongues, right + left (cored)</h2>
+<p class="st">Queued · 2.74 h · TPU 95A</p><p>Start about Sun Dec 6, 5:20 AM · done about Sun Dec 6, 8:04 AM</p>
+<p>Remove after <b>Sun Dec 6, 8:14 AM</b> (10 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/8_tongue_x2/8_talon_v9b_tongues_R_L_cored.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/8_tongue_x2/8_talon_v9b_tongues_R_L_cored.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU cored</p></div></article><article class="job s-queued"><img src="thumbs/job_9.png" alt="Bambu Studio preview of print 9" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">9</span> Upper, right (front + rear)</h2>
+<p class="st">Queued · 9.77 h · TPU 95A</p><p>Start about Sun Dec 6, 8:24 AM · done about Sun Dec 6, 6:10 PM</p>
+<p>Remove after <b>Sun Dec 6, 6:25 PM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_10.png" alt="Bambu Studio preview of print 10" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">10</span> Upper, left (front + rear)</h2>
+<p class="st">Queued · 9.82 h · TPU 95A</p><p>Start about Sun Dec 6, 6:35 PM · done about Mon Dec 7, 4:24 AM</p>
+<p>Remove after <b>Mon Dec 7, 4:39 AM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_11.png" alt="Bambu Studio preview of print 11" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">11</span> Cage, right (with dovetail rail)</h2>
+<p class="st">Queued · 6.45 h · TPU 95A</p><p>Start about Mon Dec 7, 4:49 AM · done about Mon Dec 7, 11:16 AM</p>
+<p>Remove after <b>Mon Dec 7, 11:31 AM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/11_cage_R/11_talon_v9c_cage_R.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/11_cage_R/11_talon_v9c_cage_R.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_12.png" alt="Bambu Studio preview of print 12" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">12</span> Cage, left (with dovetail rail)</h2>
+<p class="st">Queued · 6.31 h · TPU 95A</p><p>Start about Mon Dec 7, 11:41 AM · done about Mon Dec 7, 6:00 PM</p>
+<p>Remove after <b>Mon Dec 7, 6:15 PM</b> (15 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/12_cage_L/12_talon_v9c_cage_L.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/12_cage_L/12_talon_v9c_cage_L.3mf">download</a><br>Presets: Overture TPU 95A … TALON fast + 0.20mm TALON TPU fast</p></div></article><article class="job s-queued"><img src="thumbs/job_13.png" alt="Bambu Studio preview of print 13" width="160" height="160">
+<div><h2><span class="dot" style="background:transparent"></span><span class="n">13</span> Housings R + L and 4 FSR discs (0.7 mm)</h2>
+<p class="st">Queued · 0.55 h · PLA</p><p>Start about Mon Dec 7, 6:25 PM · done about Mon Dec 7, 6:58 PM</p>
+<p>Remove after <b>Mon Dec 7, 7:08 PM</b> (10 min cool-down)</p>
+<p class="small">File: <code>export/slice_v9e/13_PLA_housings_discs/13_talon_v9c_housings_R_L_and_discs_PLA.3mf</code> · <a href="https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon_v9c_housings_R_L_and_discs_PLA.3mf">download</a><br>Presets: Bambu PLA Basic + 0.20mm Standard @BBL X2D</p></div></article>
+</div></section></body></html>

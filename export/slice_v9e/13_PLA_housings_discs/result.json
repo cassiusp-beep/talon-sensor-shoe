@@ -1,0 +1,129 @@
+{
+    "error_string": "Success.",
+    "export_time": 412,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 92,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 244.87106323242188,
+                "Bridge": 220.24346923828125,
+                "Custom": 1.0357458591461182,
+                "Inner wall": 197.37478637695313,
+                "Internal solid infill": 386.3070068359375,
+                "Outer wall": 278.44720458984375,
+                "Overhang wall": 12.216338157653809,
+                "Skirt": 6.910615921020508,
+                "Sparse infill": 293.4108581542969,
+                "Top surface": 181.76864624023438,
+                "Travel": 172.5478057861328,
+                "Undefined": 172.27928161621094
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 5,
+            "id": 1,
+            "infill_time": 59,
+            "layer_filament_change": 0,
+            "main_predication": 1994.094482421875,
+            "make_perimeters_time": 65,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 51.79826354980469,
+                        "height": 12.649999618530273,
+                        "width": 52.20000457763672,
+                        "x": 122.59491729736328,
+                        "y": 128.64593505859375,
+                        "z": 0.0
+                    },
+                    "id": 112,
+                    "name": "talon_pod_housing_v9c.stl",
+                    "triangle_count": 4318
+                },
+                {
+                    "bbox": {
+                        "depth": 51.79825973510742,
+                        "height": 12.649999618530273,
+                        "width": 52.20000457763672,
+                        "x": 122.59491729736328,
+                        "y": 75.55577850341797,
+                        "z": 0.0
+                    },
+                    "id": 123,
+                    "name": "talon_pod_housing_v9c_L.stl",
+                    "triangle_count": 4318
+                },
+                {
+                    "bbox": {
+                        "depth": 19.50830078125,
+                        "height": 0.699999988079071,
+                        "width": 19.508304595947266,
+                        "x": 104.3348159790039,
+                        "y": 117.47608947753906,
+                        "z": 0.0
+                    },
+                    "id": 134,
+                    "name": "talon_fsr_disc_v9e_0p7.stl",
+                    "triangle_count": 384
+                },
+                {
+                    "bbox": {
+                        "depth": 26.714317321777344,
+                        "height": 0.699999988079071,
+                        "width": 26.71432113647461,
+                        "x": 97.79283142089844,
+                        "y": 134.5562744140625,
+                        "z": 0.0
+                    },
+                    "id": 145,
+                    "name": "talon_fsr_disc_v9e_0p7.stl",
+                    "triangle_count": 384
+                },
+                {
+                    "bbox": {
+                        "depth": 26.714326858520508,
+                        "height": 0.699999988079071,
+                        "width": 26.71432113647461,
+                        "x": 97.79283142089844,
+                        "y": 93.18989562988281,
+                        "z": 0.0
+                    },
+                    "id": 156,
+                    "name": "talon_fsr_disc_v9e_0p7.stl",
+                    "triangle_count": 384
+                },
+                {
+                    "bbox": {
+                        "depth": 26.714324951171875,
+                        "height": 0.699999988079071,
+                        "width": 26.71432113647461,
+                        "x": 97.79283142089844,
+                        "y": 155.44610595703125,
+                        "z": 0.0
+                    },
+                    "id": 167,
+                    "name": "talon_fsr_disc_v9e_0p7.stl",
+                    "triangle_count": 384
+                }
+            ],
+            "sliced_time": 383,
+            "sliced_time_with_cache": 235,
+            "total_predication": 1994.8616943359375,
+            "triangle_count": 10172,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 20.0,
+    "wall_loops": 2
+}

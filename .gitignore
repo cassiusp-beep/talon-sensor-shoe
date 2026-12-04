@@ -17,6 +17,7 @@ export/slice_v9e/**/assemble_list.json
 models/*
 !models/*v9e*
 !models/*v9b*
+!models/*v9c*
 !models/talon_upper_v9a_front.stl
 !models/talon_upper_v9a_rear.stl
 !models/talon_upper_v9a_L_front.stl
