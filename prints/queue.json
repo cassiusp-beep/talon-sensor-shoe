@@ -7,7 +7,8 @@
  "planned_next_start": "2026-12-04T11:58",
  "notes": [
   "Hours: job 2 from the Bambu app; TPU jobs are command-line estimates x1.65 (job 2 calibration, supports on) and PLA jobs as sliced, until replaced by the app's number. Job 8 merged into job 4. Swap TPU -> PLA spool before job 11.",
-  "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file)."
+  "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file).",
+  "Jobs 9 and 10 (uppers R and L) cut for pair 1 (Cassius 2026-12-04): printer time."
  ],
  "jobs": [
   {
@@ -111,36 +112,6 @@
    "started": null,
    "finished": null,
    "hours_cli": 5.24,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
-  },
-  {
-   "id": 9,
-   "name": "Upper, right (front + rear)",
-   "file": "export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours": 14.57,
-   "cooldown_min": 15,
-   "status": "queued",
-   "started": null,
-   "finished": null,
-   "hours_cli": 8.83,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
-  },
-  {
-   "id": 10,
-   "name": "Upper, left (front + rear)",
-   "file": "export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours": 14.67,
-   "cooldown_min": 15,
-   "status": "queued",
-   "started": null,
-   "finished": null,
-   "hours_cli": 8.89,
    "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
