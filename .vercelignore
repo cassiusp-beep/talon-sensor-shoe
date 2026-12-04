@@ -1,0 +1,12 @@
+# Vercel only serves site/; keep the heavy folders out of uploads and builds
+models/
+export/
+renders/
+scripts/
+swatches/
+references/
+docs/
+TUIFab/
+.venv/
+.claude/
+*.pdf

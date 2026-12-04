@@ -22,3 +22,5 @@ models/*
 !models/talon_upper_v9a_L_front.stl
 !models/talon_upper_v9a_L_rear.stl
 !models/frames/
+.vercel
+.env*
