@@ -26,3 +26,4 @@ models/*
 !models/frames/
 .vercel
 .env*
+!site/prints/*.pdf
