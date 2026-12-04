@@ -325,3 +325,11 @@ Every agent reads this before starting work. Newest first. Entries are never del
 - **Caught by:** Cassius.
 - **Root cause:** the CLI does not resolve user presets exactly like the app, and I never compared one job against the app.
 - **Rule added:** schedule hours come from the Bambu app for each file (Cassius reads it when he opens the job; the tracker marks CLI-derived hours as provisional and shows the calibration factor).
+
+## 2026-12-04: Heel-strap keyholes ran the wrong way
+- **Who:** Claude Code (heel strap v9f)
+- **What I did:** Said holes 2 and 3 "tighten the strap by 6 and 12 mm per side".
+- **The truth:** with the post fixed on the cage, engaging hole 2/3 moves the strap rearward: they loosen it (ergonomics-fit, verified). The band was also too low to stop heel lift.
+- **Harm to the team:** none printed; one review round.
+- **Root cause:** same as the housing slide direction: described a motion without moving the parts in the model.
+- **Rule added:** (repeat of 2026-12-04) every adjustment or assembly motion is simulated on the mesh before I describe it.

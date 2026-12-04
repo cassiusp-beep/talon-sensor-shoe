@@ -1,28 +1,26 @@
 {
     "error_string": "Success.",
-    "export_time": 531,
+    "export_time": 896,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
-    "prepare_time": 34,
+    "prepare_time": 84,
     "return_code": 0,
     "sliced_plates": [
         {
             "feature_type_times": {
-                "Bottom surface": 78.69981384277344,
-                "Bridge": 4.700943470001221,
-                "Brim": 277.2913513183594,
-                "Custom": 1.0026185512542725,
-                "Inner wall": 1328.9154052734375,
-                "Internal solid infill": 209.43154907226563,
-                "Outer wall": 1401.56884765625,
-                "Overhang wall": 22.34291648864746,
-                "Skirt": 12.339179039001465,
-                "Sparse infill": 526.5245971679688,
-                "Support": 428.13653564453125,
-                "Support interface": 16.235441207885742,
-                "Top surface": 79.1802978515625,
-                "Travel": 287.62847900390625,
-                "Undefined": 287.37188720703125
+                "Bridge": 3.670217275619507,
+                "Custom": 0.951090931892395,
+                "Inner wall": 1101.14990234375,
+                "Internal solid infill": 142.82081604003906,
+                "Outer wall": 1207.2677001953125,
+                "Overhang wall": 100.51425170898438,
+                "Skirt": 10.520360946655273,
+                "Sparse infill": 394.7928466796875,
+                "Support": 1630.38720703125,
+                "Support interface": 146.59165954589844,
+                "Top surface": 11.956432342529297,
+                "Travel": 744.7578735351563,
+                "Undefined": 744.5496215820313
             },
             "filament_change_times": 0,
             "filaments": [
@@ -33,45 +31,45 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 229,
+            "generate_support_material_time": 979,
             "id": 1,
-            "infill_time": 28,
+            "infill_time": 76,
             "layer_filament_change": 0,
-            "main_predication": 4673.11328125,
-            "make_perimeters_time": 100,
+            "main_predication": 5494.5234375,
+            "make_perimeters_time": 149,
             "obj_cached_cnt": 0,
             "objects": [
                 {
                     "bbox": {
-                        "depth": 91.20000457763672,
-                        "height": 14.0,
-                        "width": 108.44991302490234,
-                        "x": 112.3372573852539,
-                        "y": 134.92071533203125,
-                        "z": 0.0
-                    },
-                    "id": 38,
-                    "name": "talon_heel_strap_v9f.stl",
-                    "triangle_count": 2480
-                },
-                {
-                    "bbox": {
-                        "depth": 141.17381286621094,
-                        "height": 14.0,
-                        "width": 141.17381286621094,
-                        "x": 34.244754791259766,
-                        "y": 29.8792781829834,
+                        "depth": 84.48637390136719,
+                        "height": 35.0,
+                        "width": 75.19338989257813,
+                        "x": 149.9757080078125,
+                        "y": 90.52059936523438,
                         "z": 0.0
                     },
                     "id": 49,
-                    "name": "talon_heel_strap_v9f_L.stl",
-                    "triangle_count": 2480
+                    "name": "talon_heel_strap_v9g_L.stl",
+                    "triangle_count": 26852
+                },
+                {
+                    "bbox": {
+                        "depth": 87.85606384277344,
+                        "height": 35.0,
+                        "width": 79.00077056884766,
+                        "x": 47.47526931762695,
+                        "y": 80.93096923828125,
+                        "z": 0.0
+                    },
+                    "id": 38,
+                    "name": "talon_heel_strap_v9g.stl",
+                    "triangle_count": 26852
                 }
             ],
-            "sliced_time": 653,
-            "sliced_time_with_cache": 271,
-            "total_predication": 4673.859375,
-            "triangle_count": 4960,
+            "sliced_time": 1835,
+            "sliced_time_with_cache": 581,
+            "total_predication": 5495.26611328125,
+            "triangle_count": 53704,
             "warning_message": ""
         }
     ],
