@@ -32,8 +32,8 @@
    "process_preset": "0.20mm TALON TPU fast",
    "hours": 6.4,
    "cooldown_min": 15,
-   "status": "next",
-   "started": null,
+   "status": "printing",
+   "started": "2026-12-04T11:28",
    "finished": null
   },
   {
