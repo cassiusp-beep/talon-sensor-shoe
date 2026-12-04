@@ -308,3 +308,11 @@ Every agent reads this before starting work. Newest first. Entries are never del
 - **Harm to the team:** none yet; it would have wasted 1.4 h of printing and a part.
 - **Root cause:** treated "pair" as "two copies" for a handed part.
 - **Rule added:** every part that goes into a pair job is either the R file + its Y-mirrored L file, or proven symmetric by its bounds; name jobs "R_L", never "x2".
+
+## 2026-12-04: Wrote the housing's slide direction backwards
+- **Who:** Claude Code (housing v9c)
+- **What I did:** Wrote "slides on from the toe end" in the script and told Cassius so.
+- **The truth:** print-engineer simulated the slide: the slot is open at the toe end, so the housing goes on from the HEEL side, moving toe-ward to the blind stop, and comes off toward the heel. Corrected in v9d, the guide and here before any assembly.
+- **Harm to the team:** none yet; a teammate following my words would have forced the housing against the stop.
+- **Root cause:** reasoned about "open end" without simulating the motion.
+- **Rule added:** any assembly motion I describe (slide, snap, insert) is checked by moving the parts in the model first (overlap along the path).

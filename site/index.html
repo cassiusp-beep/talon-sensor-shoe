@@ -76,16 +76,16 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 </div>
 <figure style="margin:0"><img src="exploded.jpg" alt="Exploded view of the TALON shoe: sole halves at the bottom, FSR plates, FSRs and ToF board with their wires, insert, upper, tongue, cage with the wire trunk, tray and board stack at the top" width="1500" height="1545"><figcaption>The whole stack, bottom to top in assembly order. Grey lines join the same wire across layers.</figcaption></figure>
 </div>
-<nav class="nav wrap" aria-label="Steps"><a href="#before">Before you start</a><a href="#s1">1 Sole</a><a href="#s2">2 FSRs</a><a href="#s3">3 ToF</a><a href="#s4">4 Sole wiring</a><a href="#s5">5 Insert</a><a href="#s6">6 Upper and toe</a><a href="#s7">7 Cage climb</a><a href="#s8">8 Cradle</a><a href="#s9">9 Test</a><a href="#open">Open items</a></nav>
+<nav class="nav wrap" aria-label="Steps"><a href="#before">Before you start</a><a href="#s1">1 Sole</a><a href="#s2">2 FSRs</a><a href="#s3">3 ToF</a><a href="#s4">4 Sole wiring</a><a href="#s5">5 Insert</a><a href="#s6">6 Upper and toe</a><a href="#s7">7 Cage climb</a><a href="#s8">8 Housing</a><a href="#s9">9 Test</a><a href="#open">Open items</a></nav>
 </section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="step" id="before"><div class="num">0</div><div>
 <h2>Before you start</h2>
 <ul>
-<li><b>Printed parts:</b> sole heel and front halves (95A), four FSR frame plates (95A, two per shoe), front and heel inserts (90A), upper front and rear, tongue, cage (90A), tray (PLA).</li>
+<li><b>Printed parts:</b> sole heel and front halves, four FSR frame plates, front and heel inserts, upper front and rear, tongue and cage (all TPU 95A); electronics housing, four FSR discs and two lock pins (PLA). The print tracker lists every file: <a href="prints/">prints</a>.</li>
 <li><b>Bought parts:</b> two FSR 402s, one VL53L1X board, XIAO ESP32-C6, MPU-6050 on a right-angle header, 170-point mini breadboard, 5 mm conductive tape, 10 kΩ and 1 MΩ resistors.</li>
-<li><b>Also:</b> four PLA discs Ø18.9 mm (two per shoe), thin double-sided transfer tape, 11 jumpers of 40 cm per shoe, masking tape for labels, tweezers, waxed thread or small zip ties, a round elastic cord or hair tie, a right-angle USB-C cable.</li>
+<li><b>Also:</b> thin double-sided transfer tape, 11 jumpers of 40 cm per shoe, masking tape for labels, tweezers, waxed thread or small zip ties, two hair ties per shoe (no metal clasp), a right-angle USB-C cable.</li>
 <li><b>Measure one jumper with calipers.</b> It must be 1.4 mm or thinner, or all 11 will not fit in the cage groove.</li>
 <li><b>Label every jumper at both ends</b> with a masking-tape flag: B+ and B-sig (ball), H+ and H-sig (heel), T-VIN, T-GND, T-SDA, T-SCL, T-XS (ToF), TOE. Jumper colours are random; the flags are what you follow.</li>
 </ul>
@@ -151,14 +151,17 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 </div></div>
 
 <div class="step" id="s8"><div class="num">8</div><div>
-<h2>Wire the board in the cradle</h2>
+<h2>Fit the electronics housing</h2>
 <ol>
-<li>Put the PLA tray in the cradle, then the breadboard (XIAO on male headers with the 2.5 mm spacer, USB end at the heel end; MPU-6050 flat at the toe end).</li>
-<li>The bundle enters the cradle at its <b>toe end</b>, away from the XIAO antenna. Plug each flagged wire into its XIAO pin row as in the wire list and engineering's Tinkercad circuit, including the two 10 kΩ pull-downs and the 1 MΩ touch resistor.</li>
-<li>Keep the middle breadboard columns (7 to 10) flat or empty: the elastic cord crosses there. Loop the cord over the board onto the two hooks.</li>
-<li>Plug the right-angle USB-C cable in with the cable leaving to the outer (lateral) side, and tie it to the post at the heel-outer corner.</li>
+<li>Peel the breadboard's sticky back and press it onto the floor of the PLA housing: XIAO (on male headers with the 2.5 mm spacer) at the heel end, MPU-6050 flat at the toe end.</li>
+<li><b>Slide the housing onto the cage rail from the heel side, pushing toward the toe</b>, until the closed end of its slot stops against the rail and the small bump clicks in.</li>
+<li>Push a PLA lock pin through the small cross-hole in the side of the housing base (it passes through the rail). A 2 mm zip tie also works.</li>
+<li>Wires: from the cage groove, lay the bundle in the shallow groove on the saddle and up through the notch in the housing's inner long wall. Leave a 15–20 mm slack loop below the top tie post so the housing can slide off for repairs.</li>
+<li>Plug each flagged wire into its XIAO pin row as in the wire list and engineering's Tinkercad circuit, including the two 10 kΩ pull-downs and the 1 MΩ touch resistor. Run wires along the long edges of the board and keep about 5 mm clear above the XIAO's toe end (its antenna).</li>
+<li>Hair ties: one across the board between the two posts on the long sides (keep breadboard columns 7 to 10 flat or empty there), a second diagonally from the heel-outer post to the inner post, over the XIAO. Use ties without a metal clasp.</li>
+<li>Plug the right-angle USB-C cable in with the cable leaving to the outer (lateral) side and tie it to the heel-outer post, leaving at least 20 mm of slack between post and plug.</li>
 </ol>
-<div class="warn">The cradle is being redesigned as a separate hard-edged housing. This step will change when that part is ready; the wire list and pins stay the same.</div>
+<div class="check"><b>Check:</b> tug the housing gently toward the heel; the lock pin should hold it. Tug the USB cable; the post, not the XIAO, should take the pull.</div>
 </div></div>
 
 <div class="step" id="s9"><div class="num">9</div><div>
@@ -180,7 +183,7 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 <li><b>Pull-down positions.</b> The parts list (heel 12e–16e, ball 13d–17d) and the Tinkercad notes (heel 16c, ball 17b) differ. Use the Tinkercad circuit and confirm with engineering.</li>
 <li><b>PLA disc thickness.</b> 0.7 mm (comfort) or 1.2 mm (original): test one FSR with each.</li>
 <li><b>ToF board size.</b> The pocket assumes 26 × 19 mm; measure the real board before step 3.</li>
-<li><b>Cradle.</b> Step 8 changes when the separate housing is designed.</li>
+<li><b>Housing slide fit.</b> Test-fit one housing on the first printed cage: if it binds on the rail, the housing (not the cage) is reprinted with more clearance.</li>
 </ul>
 <p class="small">Drawings are rendered from the v9e models (sole, plates, inserts), v9a upper and v9b cage and tongue. Wire routes follow the modelled channels; the board layout in the cradle is schematic.</p>
 </div></section>

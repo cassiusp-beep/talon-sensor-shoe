@@ -1,25 +1,25 @@
 {
     "error_string": "Success.",
-    "export_time": 412,
+    "export_time": 438,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
-    "prepare_time": 92,
+    "prepare_time": 110,
     "return_code": 0,
     "sliced_plates": [
         {
             "feature_type_times": {
-                "Bottom surface": 244.87106323242188,
-                "Bridge": 220.24346923828125,
-                "Custom": 1.0357458591461182,
-                "Inner wall": 197.37478637695313,
-                "Internal solid infill": 386.3070068359375,
-                "Outer wall": 278.44720458984375,
-                "Overhang wall": 12.216338157653809,
-                "Skirt": 6.910615921020508,
-                "Sparse infill": 293.4108581542969,
-                "Top surface": 181.76864624023438,
-                "Travel": 172.5478057861328,
-                "Undefined": 172.27928161621094
+                "Bottom surface": 239.9164276123047,
+                "Bridge": 229.68783569335938,
+                "Custom": 1.0438991785049438,
+                "Inner wall": 206.5022430419922,
+                "Internal solid infill": 391.343017578125,
+                "Outer wall": 301.6145935058594,
+                "Overhang wall": 13.658132553100586,
+                "Skirt": 7.1511993408203125,
+                "Sparse infill": 296.0815734863281,
+                "Top surface": 201.2749786376953,
+                "Travel": 190.63433837890625,
+                "Undefined": 190.36033630371094
             },
             "filament_change_times": 0,
             "filaments": [
@@ -30,50 +30,50 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 5,
+            "generate_support_material_time": 6,
             "id": 1,
-            "infill_time": 59,
+            "infill_time": 58,
             "layer_filament_change": 0,
-            "main_predication": 1994.094482421875,
-            "make_perimeters_time": 65,
+            "main_predication": 2077.89697265625,
+            "make_perimeters_time": 68,
             "obj_cached_cnt": 0,
             "objects": [
                 {
                     "bbox": {
                         "depth": 51.79826354980469,
                         "height": 12.649999618530273,
-                        "width": 52.20000457763672,
-                        "x": 122.59491729736328,
+                        "width": 52.20000076293945,
+                        "x": 128.06919860839844,
                         "y": 128.64593505859375,
                         "z": 0.0
                     },
-                    "id": 112,
-                    "name": "talon_pod_housing_v9c.stl",
-                    "triangle_count": 4318
+                    "id": 146,
+                    "name": "talon_pod_housing_v9d.stl",
+                    "triangle_count": 5440
                 },
                 {
                     "bbox": {
                         "depth": 51.79825973510742,
                         "height": 12.649999618530273,
-                        "width": 52.20000457763672,
-                        "x": 122.59491729736328,
+                        "width": 52.20000076293945,
+                        "x": 128.06919860839844,
                         "y": 75.55577850341797,
                         "z": 0.0
                     },
-                    "id": 123,
-                    "name": "talon_pod_housing_v9c_L.stl",
-                    "triangle_count": 4318
+                    "id": 157,
+                    "name": "talon_pod_housing_v9d_L.stl",
+                    "triangle_count": 5440
                 },
                 {
                     "bbox": {
                         "depth": 19.50830078125,
                         "height": 0.699999988079071,
-                        "width": 19.508304595947266,
-                        "x": 104.3348159790039,
+                        "width": 19.508302688598633,
+                        "x": 109.80909729003906,
                         "y": 117.47608947753906,
                         "z": 0.0
                     },
-                    "id": 134,
+                    "id": 168,
                     "name": "talon_fsr_disc_v9e_0p7.stl",
                     "triangle_count": 384
                 },
@@ -81,12 +81,12 @@
                     "bbox": {
                         "depth": 26.714317321777344,
                         "height": 0.699999988079071,
-                        "width": 26.71432113647461,
-                        "x": 97.79283142089844,
+                        "width": 26.714326858520508,
+                        "x": 103.26710510253906,
                         "y": 134.5562744140625,
                         "z": 0.0
                     },
-                    "id": 145,
+                    "id": 179,
                     "name": "talon_fsr_disc_v9e_0p7.stl",
                     "triangle_count": 384
                 },
@@ -94,12 +94,12 @@
                     "bbox": {
                         "depth": 26.714326858520508,
                         "height": 0.699999988079071,
-                        "width": 26.71432113647461,
-                        "x": 97.79283142089844,
+                        "width": 26.714326858520508,
+                        "x": 103.26710510253906,
                         "y": 93.18989562988281,
                         "z": 0.0
                     },
-                    "id": 156,
+                    "id": 190,
                     "name": "talon_fsr_disc_v9e_0p7.stl",
                     "triangle_count": 384
                 },
@@ -107,20 +107,46 @@
                     "bbox": {
                         "depth": 26.714324951171875,
                         "height": 0.699999988079071,
-                        "width": 26.71432113647461,
-                        "x": 97.79283142089844,
+                        "width": 26.714326858520508,
+                        "x": 103.26710510253906,
                         "y": 155.44610595703125,
                         "z": 0.0
                     },
-                    "id": 167,
+                    "id": 201,
                     "name": "talon_fsr_disc_v9e_0p7.stl",
                     "triangle_count": 384
+                },
+                {
+                    "bbox": {
+                        "depth": 47.0,
+                        "height": 1.2000000476837158,
+                        "width": 4.000001907348633,
+                        "x": 102.23072814941406,
+                        "y": 111.52864074707031,
+                        "z": 0.0
+                    },
+                    "id": 212,
+                    "name": "talon_pod_lockpin_v9d.stl",
+                    "triangle_count": 28
+                },
+                {
+                    "bbox": {
+                        "depth": 47.000003814697266,
+                        "height": 1.2000000476837158,
+                        "width": 4.000003814697266,
+                        "x": 96.23076629638672,
+                        "y": 111.39045715332031,
+                        "z": 0.0
+                    },
+                    "id": 223,
+                    "name": "talon_pod_lockpin_v9d.stl",
+                    "triangle_count": 28
                 }
             ],
-            "sliced_time": 383,
-            "sliced_time_with_cache": 235,
-            "total_predication": 1994.8616943359375,
-            "triangle_count": 10172,
+            "sliced_time": 625,
+            "sliced_time_with_cache": 472,
+            "total_predication": 2078.666748046875,
+            "triangle_count": 12472,
             "warning_message": ""
         }
     ],

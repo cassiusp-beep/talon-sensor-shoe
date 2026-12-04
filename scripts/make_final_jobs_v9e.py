@@ -22,12 +22,17 @@ def sl(outdir, stls, export, preset):
     return r["error_string"], [(round(q["total_predication"] / 3600, 2), q.get("warning_message") or "no warnings") for q in r.get("sliced_plates", [])]
 
 
-stale = os.path.join(ROOT, "export", "_stale_slices"); os.makedirs(stale, exist_ok=True)
-for n, f in (("2_R_heel", "talon_sole_v9e_heel"), ("3_R_front", "talon_sole_v9e_front"), ("4_L_heel", "talon_sole_v9e_L_heel"), ("5_L_front", "talon_sole_v9e_L_front")):
-    d = os.path.join(S, n); old = [x for x in os.listdir(d) if x.endswith(".3mf")]
-    for x in old:
-        shutil.move(os.path.join(d, x), os.path.join(stale, x.replace(".3mf", "_generic_cli.3mf")))
-    print(n, sl(d, [os.path.join(M, f + ".stl")], f"{n.split('_')[0]}_talon_v9e_{n.split('_', 1)[1]}_fast.3mf", FAST))
-print("11_cage_R", sl(os.path.join(S, "11_cage_R"), [os.path.join(M, "talon_cage_pod_v9c.stl")], "11_talon_v9c_cage_R.3mf", FAST))
-print("12_cage_L", sl(os.path.join(S, "12_cage_L"), [os.path.join(M, "talon_cage_pod_v9c_L.stl")], "12_talon_v9c_cage_L.3mf", FAST))
-print("13_PLA_housings_discs", sl(os.path.join(S, "13_PLA_housings_discs"), [os.path.join(M, "talon_pod_housing_v9c.stl"), os.path.join(M, "talon_pod_housing_v9c_L.stl")] + [os.path.join(M, "talon_fsr_disc_v9e_0p7.stl")] * 4, "13_talon_v9c_housings_R_L_and_discs_PLA.3mf", PLA))
+def main():
+    stale = os.path.join(ROOT, "export", "_stale_slices"); os.makedirs(stale, exist_ok=True)
+    for n, f in (("2_R_heel", "talon_sole_v9e_heel"), ("3_R_front", "talon_sole_v9e_front"), ("4_L_heel", "talon_sole_v9e_L_heel"), ("5_L_front", "talon_sole_v9e_L_front")):
+        d = os.path.join(S, n); old = [x for x in os.listdir(d) if x.endswith(".3mf")]
+        for x in old:
+            shutil.move(os.path.join(d, x), os.path.join(stale, x.replace(".3mf", "_generic_cli.3mf")))
+        print(n, sl(d, [os.path.join(M, f + ".stl")], f"{n.split('_')[0]}_talon_v9e_{n.split('_', 1)[1]}_fast.3mf", FAST))
+    print("11_cage_R", sl(os.path.join(S, "11_cage_R"), [os.path.join(M, "talon_cage_pod_v9c.stl")], "11_talon_v9c_cage_R.3mf", FAST))
+    print("12_cage_L", sl(os.path.join(S, "12_cage_L"), [os.path.join(M, "talon_cage_pod_v9c_L.stl")], "12_talon_v9c_cage_L.3mf", FAST))
+    print("13_PLA_housings_discs", sl(os.path.join(S, "13_PLA_housings_discs"), [os.path.join(M, "talon_pod_housing_v9c.stl"), os.path.join(M, "talon_pod_housing_v9c_L.stl")] + [os.path.join(M, "talon_fsr_disc_v9e_0p7.stl")] * 4, "13_talon_v9c_housings_R_L_and_discs_PLA.3mf", PLA))
+
+
+if __name__ == "__main__":
+    main()

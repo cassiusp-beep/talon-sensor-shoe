@@ -37,7 +37,7 @@ fil = {
     "filament_max_volumetric_speed": six(2.8),
 }
 
-base = json.load(open(os.path.join(ROOT, "export", "slice_v9a", "process_talon_sole_95A_v9a.json")))
+base = json.load(open(os.path.join(ROOT, "export", "archive", "slice_v9a", "process_talon_sole_95A_v9a.json")))  # archived 2026-12-04 10:37
 proc = copy.deepcopy(base)
 for k in ("description",):
     proc.pop(k, None)
@@ -69,7 +69,15 @@ fast.update({"name": FAST, "filament_settings_id": [FAST], "filament_max_volumet
 fproc = copy.deepcopy(base); fproc.pop("description", None)
 fproc.update({"name": "0.20mm TALON TPU fast @BBL X2D", "print_settings_id": "0.20mm TALON TPU fast @BBL X2D", "version": VERSION,
               "support_top_z_distance": "0.25", "support_bottom_z_distance": "0.25", "elefant_foot_compensation": "0.15"})
-for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc)):
+# PLA housing (print-engineer, v9c review): no brim (the dovetail slot makes the first layer a U) + elephant-foot 0.15
+# Full copy of Bambu's system "0.20mm Standard @BBL X2D" (a thin user preset that only inherits it slices ~3x slower in
+# the CLI: its speeds are not resolved, measured 2026-12-04), with only brim + elephant-foot changed.
+SYSP = os.path.expanduser("~/Library/Application Support/BambuStudio/system/BBL/process/0.20mm Standard @BBL X2D.json")
+pla = copy.deepcopy(json.load(open(SYSP)))
+pla.update({"name": "0.20mm TALON PLA housing @BBL X2D", "print_settings_id": "0.20mm TALON PLA housing @BBL X2D", "from": "User",
+            "brim_type": "no_brim", "elefant_foot_compensation": "0.15"})
+pla.pop("setting_id", None); pla.pop("instantiation", None)
+for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc), ("process", pla)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     p = os.path.join(OUT, sub, d["name"] + ".json")
     json.dump(d, open(p, "w"), indent=4)
