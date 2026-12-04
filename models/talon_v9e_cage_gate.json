@@ -1,0 +1,79 @@
+{
+  "printer_bed_xy": [
+    256,
+    256
+  ],
+  "printer_max_z": 260,
+  "meshes": [
+    {
+      "file": "models/talon_cage_pod_v9e.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 161460,
+      "faces": 323000,
+      "volume_cm3": 60.73,
+      "extents_mm": [
+        137.3,
+        111.71,
+        100.05
+      ],
+      "bounds_mm": [
+        [
+          77.31,
+          -55.93,
+          16.0
+        ],
+        [
+          214.61,
+          55.79,
+          116.05
+        ]
+      ],
+      "min_rect_xy_mm": [
+        137.27,
+        111.73
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 14.29
+    },
+    {
+      "file": "models/talon_cage_pod_v9e_L.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 161460,
+      "faces": 323000,
+      "volume_cm3": 60.73,
+      "extents_mm": [
+        137.3,
+        111.71,
+        100.05
+      ],
+      "bounds_mm": [
+        [
+          77.31,
+          -55.79,
+          16.0
+        ],
+        [
+          214.61,
+          55.93,
+          116.05
+        ]
+      ],
+      "min_rect_xy_mm": [
+        137.27,
+        111.73
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 14.29
+    }
+  ]
+}

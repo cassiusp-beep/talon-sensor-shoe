@@ -6,7 +6,7 @@
  "printer": "Bambu Lab X2D, 0.4 mm nozzle, Textured PEI plate, TPU on the main nozzle (external spool)",
  "planned_next_start": "2026-12-04T11:58",
  "notes": [
-  "Hours: job 2 from the Bambu app; others are command-line estimates x1.47 (job 2 lean calibration) until replaced by the app's number. Job 8 (tongues) merged into job 4.",
+  "Hours: job 2 from the Bambu app; TPU jobs are command-line estimates x1.65 (job 2 calibration, supports on) and PLA jobs as sliced, until replaced by the app's number. Job 8 merged into job 4. Swap TPU -> PLA spool before job 11.",
   "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file)."
  ],
  "jobs": [
@@ -30,12 +30,12 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 7.57,
+   "hours": 8.5,
    "cooldown_min": 15,
    "status": "printing",
-   "started": "2026-12-04T11:51",
+   "started": "2026-12-04T11:57",
    "finished": null,
-   "hours_source": "Bambu app 7 h 34 m (lean preset)",
+   "hours_source": "Bambu app 8 h 30 m (lean, supports on)",
    "hours_cli": 5.15
   },
   {
@@ -45,13 +45,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 10.11,
+   "hours": 11.35,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 6.88,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 4,
@@ -60,13 +60,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 11.77,
+   "hours": 13.22,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.01,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 5,
@@ -75,13 +75,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 10.14,
+   "hours": 11.38,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 6.9,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 6,
@@ -90,13 +90,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 7.73,
+   "hours": 8.68,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.26,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 7,
@@ -105,13 +105,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 7.7,
+   "hours": 8.65,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.24,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 9,
@@ -120,13 +120,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 12.98,
+   "hours": 14.57,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.83,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 10,
@@ -135,43 +135,43 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 13.07,
+   "hours": 14.67,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.89,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 11,
-   "name": "Cage, right (dovetail rail, lock hole)",
-   "file": "export/slice_v9e/11_cage_R/11_talon_v9d_cage_R_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours": 8.33,
-   "cooldown_min": 15,
+   "name": "Cage, right (PLA, open wire groove, lock hole)",
+   "file": "export/slice_v9e/11_cage_R/11_talon_v9e_cage_R_PLA.3mf",
+   "material": "PLA",
+   "filament_preset": "Bambu PLA Basic",
+   "process_preset": "0.20mm TALON PLA cage",
+   "hours": 3.88,
+   "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
-   "hours_cli": 5.67,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_cli": 3.88,
+   "hours_source": "CLI (full Bambu PLA preset copy); replace with the app time"
   },
   {
    "id": 12,
-   "name": "Cage, left (dovetail rail, lock hole)",
-   "file": "export/slice_v9e/12_cage_L/12_talon_v9d_cage_L_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours": 8.29,
-   "cooldown_min": 15,
+   "name": "Cage, left (PLA, open wire groove, lock hole)",
+   "file": "export/slice_v9e/12_cage_L/12_talon_v9e_cage_L_PLA.3mf",
+   "material": "PLA",
+   "filament_preset": "Bambu PLA Basic",
+   "process_preset": "0.20mm TALON PLA cage",
+   "hours": 3.88,
+   "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
-   "hours_cli": 5.64,
-   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
+   "hours_cli": 3.88,
+   "hours_source": "CLI (full Bambu PLA preset copy); replace with the app time"
   },
   {
    "id": 13,

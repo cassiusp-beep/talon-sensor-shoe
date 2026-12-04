@@ -80,7 +80,13 @@ pla.pop("setting_id", None); pla.pop("instantiation", None)
 # lean (Cassius 2026-12-04, deadline): fast + 2 walls + 6% infill; measured -14% on the R front sole (8.07 -> ~6.9 h, CLI)
 lean = copy.deepcopy(fproc)
 lean.update({"name": "0.20mm TALON TPU lean @BBL X2D", "print_settings_id": "0.20mm TALON TPU lean @BBL X2D", "wall_loops": "2", "sparse_infill_density": "6%"})
-for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc), ("process", pla), ("process", lean)):
+# PLA cage (Cassius 2026-12-04): full copy of Bambu's 0.20mm Standard @BBL X2D + tree supports + 5 mm outer brim + EF 0.15
+plac = copy.deepcopy(json.load(open(SYSP)))
+plac.update({"name": "0.20mm TALON PLA cage @BBL X2D", "print_settings_id": "0.20mm TALON PLA cage @BBL X2D", "from": "User",
+             "enable_support": "1", "support_type": "tree(auto)", "support_threshold_angle": "45", "brim_type": "outer_only",
+             "brim_width": "5", "elefant_foot_compensation": "0.15"})
+plac.pop("setting_id", None); plac.pop("instantiation", None)
+for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc), ("process", pla), ("process", lean), ("process", plac)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     p = os.path.join(OUT, sub, d["name"] + ".json")
     json.dump(d, open(p, "w"), indent=4)
