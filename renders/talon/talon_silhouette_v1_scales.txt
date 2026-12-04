@@ -1,0 +1,11 @@
+Authored scale list (one side). name | head x,z | length x width | tilt | job
+H3 heel crown    | 16,60 | 30x20 | 20 deg | top of the heel talon, holds the collar
+H2 heel mid      | 12,39 | 38x26 | 10 deg | heel grip, middle tier
+H1 heel tip      | 18,15 | 46x30 | -4 deg | heel strike; FSR heel pad sits above
+R1 rear          | 56,12 | 40x24 | -3 deg | rear tread
+R2 into window   | 86,9 | 28x17 | -2 deg | last scale before the window, smaller
+M1 strap root    | 182,9 | 22x14 | 0 deg | first scale after the window; front strap root
+B1 ball          | 210,12 | 36x24 | 3 deg | ball pad tread; FSR ball pad above
+B2 forefoot      | 238,18 | 38x26 | 10 deg | forefoot tread, rising with toe spring
+T1 toe tip       | 263,29 | 38x28 | 24 deg | toe talon tip, biggest at the front
+T2 toe crown     | 252,45 | 28x19 | 34 deg | wraps over the toe; touch stripe on its crest

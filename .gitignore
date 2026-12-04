@@ -1,0 +1,24 @@
+# --- never published ---
+.venv/
+TUIFab/
+.DS_Store
+*.pdf
+references/pinterest/
+references/v7j/
+docs/teammate-v7j.md
+__pycache__/
+# --- print exports: only the slicer presets and the current numbered print jobs ---
+export/*
+!export/profiles/
+!export/slice_v9e/
+export/slice_v9e/**/*.gcode
+export/slice_v9e/**/assemble_list.json
+# --- models: only the current print set (sole/inserts/plates v9e, cage/tongue/tray v9b, uppers v9a, frames) ---
+models/*
+!models/*v9e*
+!models/*v9b*
+!models/talon_upper_v9a_front.stl
+!models/talon_upper_v9a_rear.stl
+!models/talon_upper_v9a_L_front.stl
+!models/talon_upper_v9a_L_rear.stl
+!models/frames/

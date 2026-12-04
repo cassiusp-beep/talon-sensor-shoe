@@ -1,0 +1,1150 @@
+{
+  "_about": "Single source of truth for dimensions (mm). Scripts read this; nobody hard-codes numbers. Each value has a source: measured, datasheet, decision, or assumed (assumed = starting guess, the swatches test it).",
+  "printer": {
+    "name": "Bambu X2D",
+    "bed_xy": [
+      256,
+      256
+    ],
+    "max_z": 260,
+    "_source": "Bambu X2D spec, single-nozzle mode (print-engineer.md)"
+  },
+  "electronics": {
+    "fsr402_pad_dia": 18.3,
+    "fsr402_thickness": 0.5,
+    "fsr402_tail_width_assumed": 7.6,
+    "_fsr_source": "pad and thickness from datasheets (bom.md); tail width assumed until measured",
+    "conductive_tape_width": 5.0,
+    "_conductive_tape_source": "Amazon B0F4MQ9LQK title: 5 mm x 10 m conductive nylon tape (read 2026-12-03)",
+    "transfer_tape_width": 12.7,
+    "transfer_tape_thickness": 0.05,
+    "_transfer_tape_source": "3M ATG 924, Amazon B00FFDUG9M title (read 2026-12-03)",
+    "breadboard_mini": [
+      47,
+      35,
+      8.5
+    ],
+    "_breadboard_source": "Cassius 2026-12-03: small breadboard on top, 35 x 47 x 8.5 mm (stored as length x width x height)",
+    "xiao_esp32c6": [
+      21,
+      17.8,
+      7
+    ],
+    "_xiao": "bom.md: 21 x 17.8 mm, ~7 mm above the breadboard incl. shield can",
+    "mpu6050_gy521": [
+      21,
+      16
+    ],
+    "_mpu": "bom.md: ~21 x 16 mm; right-angle header, lies flat (decision 2026-12-03)",
+    "usb_c_opening": [
+      13,
+      7
+    ],
+    "wire_type": "Dupont jumper wires (Cassius 2026-12-03); plug housing ~2.5x2.5x14 mm (typical, measure)"
+  },
+  "swatches": {
+    "_status": "round 1, starting guesses; results go in swatches/RESULTS.md",
+    "label_text_height": 4.0,
+    "label_depth": 0.6,
+    "wall_ladder": {
+      "walls": [
+        0.8,
+        1.2,
+        1.6,
+        2.0,
+        2.4
+      ],
+      "fin_height": 12,
+      "fin_length": 18,
+      "base_t": 1.6
+    },
+    "hex_mesh": {
+      "plate": [
+        25,
+        25
+      ],
+      "thickness": 2.0,
+      "border": 2.0,
+      "variants": [
+        [
+          6,
+          1.2
+        ],
+        [
+          8,
+          1.6
+        ],
+        [
+          10,
+          1.6
+        ],
+        [
+          10,
+          2.0
+        ]
+      ],
+      "_variants": "[cell across flats, bar width]"
+    },
+    "hex_fade": {
+      "plate": [
+        50,
+        25
+      ],
+      "thickness": 2.0,
+      "cell": 8,
+      "bar_min": 1.6,
+      "_why": "mesh that fades into solid, the look we want instead of framed windows"
+    },
+    "peg_joint": {
+      "peg_dias": [
+        4,
+        6
+      ],
+      "clearances": [
+        0.2,
+        0.4,
+        0.6
+      ],
+      "peg_len": 5,
+      "hole_depth": 6,
+      "block_t": 7,
+      "plate_t": 3
+    },
+    "fsr_pocket": {
+      "pla_disc_t": 1.2,
+      "pockets": [
+        [
+          19.0,
+          1.8
+        ],
+        [
+          19.4,
+          2.2
+        ]
+      ],
+      "_pockets": "[diameter, depth]: depth = PLA disc + FSR + two tape layers, then one looser variant",
+      "disc_clearance": 0.4,
+      "tail_channel": [
+        9.0,
+        1.0
+      ],
+      "block_t": 6
+    },
+    "puck": {
+      "domes": [
+        [
+          10,
+          1.5
+        ],
+        [
+          8,
+          1.5
+        ],
+        [
+          10,
+          2.5
+        ]
+      ],
+      "_domes": "[diameter, height]; bom.md: <= 80% of the FSR active area",
+      "plate_t": 3
+    },
+    "touch_pad": {
+      "widths": [
+        6.0,
+        6.5
+      ],
+      "depth": 0.4,
+      "length": 30,
+      "wire_hole": 2.0,
+      "plate_t": 2.5,
+      "_why": "5 mm tape + clearance, sits flush"
+    },
+    "strap": {
+      "width_assumed": 15,
+      "thickness_assumed": 2.5,
+      "length": 60,
+      "slot_clearances": [
+        0.3,
+        0.5,
+        0.8
+      ],
+      "slot_plate_t": 4
+    },
+    "tread": {
+      "plate": [
+        40,
+        30
+      ],
+      "plate_t": 3,
+      "lug_ellipse": [
+        8,
+        5
+      ],
+      "lug_heights": [
+        1.5,
+        2.5
+      ],
+      "_why": "oval pods from Pinterest pin 07; printed tread-up and tread-down to pick the outsole orientation"
+    },
+    "jigsaw": {
+      "neck_w": 8,
+      "head_d": 12,
+      "neck_len": 4,
+      "plate": [
+        30,
+        30
+      ],
+      "t": 8,
+      "clearances": [
+        0.15,
+        0.3
+      ],
+      "_why": "puzzle-piece joint for the sole halves at the arch split; presses in from above, no glue (Cassius 2026-12-03)"
+    },
+    "snap_peg": {
+      "shaft_d": 5,
+      "shaft_len": 3.2,
+      "head_ds": [
+        7,
+        8
+      ],
+      "head_h": 3.5,
+      "hole_d": 5.3,
+      "lip_t": 3,
+      "_why": "retention pegs connect the cage/pod (95A for pair 1, was 90A) to the 95A sole, no glue"
+    }
+  },
+  "shoe": {
+    "_source": "docs/spec-pair1.md, approved 2026-12-03. assumed = starting value",
+    "last_scale": 1.06,
+    "insole_len_wid": [
+      269,
+      99
+    ],
+    "insole_t_assumed": 4,
+    "stack_heel": 30,
+    "stack_forefoot": 20,
+    "toe_spring_assumed": 15,
+    "heel_bevel_assumed": 8,
+    "cage_wall_above_footbed": [
+      30,
+      40
+    ],
+    "midsole_split_offset_assumed": 20,
+    "hex_cell_range": [
+      6,
+      10
+    ],
+    "hex_bar_range": [
+      1.2,
+      2.0
+    ],
+    "wall_mesh_shell": 2.0,
+    "wall_min_95A": 1.6,
+    "wall_min_90A": 2.0,
+    "wall_reinforced_assumed": 2.4,
+    "collar_edge_assumed": 8,
+    "pod_inside": [
+      50,
+      39,
+      25
+    ],
+    "pod_outside_height_assumed": 31,
+    "usb_c_opening": [
+      13,
+      7
+    ],
+    "strap_section_assumed": [
+      15,
+      2.5
+    ],
+    "strap_count": 4,
+    "peg_xs_assumed": [
+      84,
+      180,
+      208
+    ],
+    "peg_y_inset_assumed": 4.5,
+    "wire_lanes_x140_assumed": {
+      "ch_b_y": -17,
+      "tof_y": 6,
+      "main_ch_y": 32
+    },
+    "touch_channel_width": [
+      6.0,
+      6.5
+    ],
+    "touch_channel_depth": 0.4,
+    "tof_lens_recess": [
+      1,
+      2
+    ],
+    "tof_fov_deg": 27,
+    "tof_lens_height_assumed": [
+      12,
+      15
+    ],
+    "colour": "white",
+    "sole_margin_assumed": 5,
+    "ball_x": 190,
+    "_ball_x_source": "widest point of the scaled insole outline, measured (prep_last.py)",
+    "heel_bevel_len_assumed": 35,
+    "heel_flat_until_assumed": 60,
+    "sole_edge_fillet_assumed": [
+      3,
+      4
+    ],
+    "_fillet": "[bottom, top] edge radii",
+    "_sdf": "sole_v2b: implicit (distance-field) model, smooth blends; all below assumed unless noted",
+    "footbed_cup_assumed": 5,
+    "body_blend_r_assumed": [
+      2.5,
+      3.0
+    ],
+    "arch_lift_assumed": 12,
+    "arch_x_assumed": [
+      80,
+      165
+    ],
+    "arch_ramp_assumed": 22,
+    "cage_wall_t": 2.4,
+    "cage_H_base_assumed": 12,
+    "cage_H_peak_assumed": 24,
+    "cage_peak_x_assumed": 120,
+    "cage_peak_width_assumed": 60,
+    "cage_hex_pitch_assumed": 11,
+    "cage_hex_bar_min": 1.6,
+    "lug_pitch_assumed": 17,
+    "lug_radii_assumed": [
+      7.5,
+      4.5,
+      9
+    ],
+    "lug_out_assumed": 0.5,
+    "lug_blend_assumed": 3.0,
+    "lug_end_scale_assumed": 1.15,
+    "sidewall_bulge_assumed": 2.0,
+    "hex_min_fraction_assumed": 0.5,
+    "_hex_min": "openings smaller than this fraction of full size are closed, so no tiny holes (cad-builder: holes >= 3 mm)",
+    "_tof_note": "measured from sole_v2d arch underside (12 mm); earlier 30-35 was wrong",
+    "wire_channel_assumed": [
+      6,
+      4
+    ],
+    "_v2e": "Cassius 2026-12-03: F3 claws tilted, two rows full height at toe and heel, dense small-cell sidewall mesh, bold ~10 mm flare",
+    "flare_side_assumed": 6,
+    "flare_end_assumed": 10,
+    "claw_pitch_assumed": 13,
+    "claw_row1": {
+      "root": [
+        -5,
+        8
+      ],
+      "tip": [
+        4.5,
+        3.5
+      ],
+      "r": [
+        7.0,
+        3.6
+      ]
+    },
+    "claw_row2": {
+      "root": [
+        -5,
+        19
+      ],
+      "tip": [
+        3.5,
+        13
+      ],
+      "r": [
+        6.5,
+        3.2
+      ]
+    },
+    "_claw": "root/tip = [outward n mm, height above sole bottom mm], r = [root, tip] radius; row2 only at toe and heel",
+    "claw_lean_assumed": [
+      1.5,
+      4
+    ],
+    "end_zone_x_assumed": [
+      55,
+      215
+    ],
+    "side_hex_pitch_assumed": 5.0,
+    "side_hex_bar": 1.4,
+    "side_hex_depth_assumed": 3.5,
+    "fsr_heel_xy_assumed": [
+      40,
+      0
+    ],
+    "fsr_ball_xy_assumed": [
+      190,
+      12
+    ],
+    "_fsr_xy": "[X, Y offset from the outline centre line, +Y = medial]",
+    "fsr_pocket": [
+      19.0,
+      1.8
+    ],
+    "fsr_tail_channel": [
+      9,
+      1.0
+    ],
+    "wire_groove_offset_assumed": 7.5,
+    "wire_groove_x_assumed": [
+      35,
+      255
+    ],
+    "tof_x_assumed": 120,
+    "tof_board_pocket_assumed": [
+      26,
+      19
+    ],
+    "tof_floor_t": 1.5,
+    "tof_hole_d": 8,
+    "talon": {
+      "_source": "TALON silhouette v4 (2026-12-03). Cassius: ~10 big scales + small fillers; open arch bridge; side scoop + pinched waist; ~20 cells; components and wire tubing shown.",
+      "bulge": 5.0,
+      "heel_climb_assumed": 12,
+      "_heel_climb": "heel sidewall rises this much above footbed+3 (top ~45 mm from floor); scales add the rest to ~40 mm climb",
+      "toe_climb_assumed": 9,
+      "arch_x_assumed": [
+        92,
+        176
+      ],
+      "arch_clear_assumed": 12,
+      "_arch": "open arch bridge: underside lifts to this clearance (mm above floor) between heel and ball",
+      "split_x_assumed": 124,
+      "tof_x_assumed": 140,
+      "strap_band_w_assumed": 8,
+      "_v3": "silhouette v3 tables. Scales: [name, head x, head z, length, width, tilt deg (+ = tail down), job]. mm. Tails point to the heel (Cassius 2026-12-03).",
+      "side_big": [
+        [
+          "T2 toe crown",
+          246,
+          35,
+          30,
+          13,
+          -9,
+          "lies back on the toe cap; touch stripe on its crest"
+        ],
+        [
+          "T1 toe tip",
+          262,
+          24,
+          50,
+          21,
+          -14,
+          "toe talon tip, biggest at the front"
+        ],
+        [
+          "B2 forefoot",
+          236,
+          14,
+          44,
+          19,
+          -8,
+          "forefoot tread, rising with toe spring"
+        ],
+        [
+          "B1 ball",
+          212,
+          11,
+          40,
+          17,
+          -3,
+          "ball tread; FSR ball pad above"
+        ],
+        [
+          "M1 strap root",
+          180,
+          9,
+          30,
+          13,
+          0,
+          "last scale before the arch; front strap root"
+        ],
+        [
+          "R2 strap root",
+          84,
+          9,
+          32,
+          13,
+          0,
+          "first scale behind the arch; rear strap root"
+        ],
+        [
+          "R1 rear",
+          60,
+          10,
+          42,
+          18,
+          1,
+          "rear tread"
+        ],
+        [
+          "H1 heel tip",
+          36,
+          12,
+          44,
+          21,
+          -4,
+          "heel strike; FSR heel pad above"
+        ],
+        [
+          "H2 heel wrap",
+          17,
+          24,
+          30,
+          15,
+          -40,
+          "wraps up the heel curve"
+        ],
+        [
+          "H3 heel crown",
+          12,
+          36,
+          20,
+          10,
+          -62,
+          "closes on the collar, top at ~45 mm"
+        ]
+      ],
+      "side_fill": [
+        [
+          "f1",
+          72,
+          19,
+          20,
+          8,
+          -2,
+          "tucked under R1's head"
+        ],
+        [
+          "f5",
+          200,
+          15,
+          18,
+          8,
+          -3,
+          "tucked under B1's head"
+        ],
+        [
+          "f6",
+          226,
+          20,
+          18,
+          8,
+          -7,
+          "tucked under B2's head"
+        ]
+      ],
+      "_cells": "[x, z, long, short, tilt]: recessed cells in the skin above the scale row, stretched along the scales, shrinking toward the arch until they fade to solid",
+      "side_cells": [
+        [
+          20,
+          38,
+          6,
+          2.2,
+          -40
+        ],
+        [
+          28,
+          33,
+          7,
+          2.4,
+          -20
+        ],
+        [
+          38,
+          30,
+          8,
+          2.6,
+          -8
+        ],
+        [
+          48,
+          27,
+          8,
+          2.4,
+          -5
+        ],
+        [
+          58,
+          25,
+          7.5,
+          2.3,
+          -3
+        ],
+        [
+          68,
+          27,
+          7,
+          2.2,
+          -2
+        ],
+        [
+          78,
+          24,
+          6,
+          2.0,
+          -1
+        ],
+        [
+          88,
+          22,
+          5,
+          1.7,
+          0
+        ],
+        [
+          96,
+          25,
+          4,
+          1.4,
+          0
+        ],
+        [
+          44,
+          33,
+          6,
+          2.0,
+          -10
+        ],
+        [
+          56,
+          31,
+          5,
+          1.8,
+          -6
+        ],
+        [
+          102,
+          21,
+          3.5,
+          1.3,
+          0
+        ],
+        [
+          172,
+          20,
+          3.5,
+          1.3,
+          0
+        ],
+        [
+          178,
+          23,
+          4.5,
+          1.5,
+          -1
+        ],
+        [
+          186,
+          21,
+          5,
+          1.7,
+          -2
+        ],
+        [
+          194,
+          24,
+          5.5,
+          1.9,
+          -2
+        ],
+        [
+          206,
+          25,
+          6.5,
+          2.1,
+          -3
+        ],
+        [
+          216,
+          22,
+          7,
+          2.2,
+          -4
+        ],
+        [
+          222,
+          27,
+          7,
+          2.3,
+          -6
+        ],
+        [
+          232,
+          25,
+          7,
+          2.3,
+          -8
+        ],
+        [
+          240,
+          29,
+          7,
+          2.4,
+          -10
+        ],
+        [
+          248,
+          30,
+          6,
+          2.2,
+          -14
+        ],
+        [
+          256,
+          33,
+          5.5,
+          2.0,
+          -18
+        ],
+        [
+          262,
+          38,
+          5,
+          1.8,
+          -24
+        ],
+        [
+          212,
+          28,
+          5,
+          1.7,
+          -4
+        ],
+        [
+          196,
+          27,
+          4,
+          1.5,
+          -2
+        ],
+        [
+          30,
+          40,
+          5,
+          1.8,
+          -30
+        ],
+        [
+          64,
+          32,
+          5,
+          1.8,
+          -4
+        ],
+        [
+          76,
+          30,
+          4.5,
+          1.6,
+          -2
+        ],
+        [
+          90,
+          28,
+          4,
+          1.4,
+          -1
+        ],
+        [
+          50,
+          36,
+          4.5,
+          1.6,
+          -8
+        ],
+        [
+          38,
+          38,
+          4.5,
+          1.6,
+          -14
+        ],
+        [
+          84,
+          31,
+          3.5,
+          1.3,
+          0
+        ],
+        [
+          106,
+          23.5,
+          4,
+          1.4,
+          0
+        ],
+        [
+          116,
+          23.5,
+          4.5,
+          1.5,
+          0
+        ],
+        [
+          128,
+          23.5,
+          5,
+          1.6,
+          0
+        ],
+        [
+          140,
+          23.5,
+          5,
+          1.6,
+          0
+        ],
+        [
+          152,
+          23.5,
+          4.5,
+          1.5,
+          0
+        ],
+        [
+          162,
+          23.5,
+          4,
+          1.4,
+          0
+        ],
+        [
+          186,
+          26,
+          4,
+          1.4,
+          -2
+        ],
+        [
+          230,
+          31,
+          5,
+          1.7,
+          -8
+        ],
+        [
+          244,
+          34,
+          4.5,
+          1.6,
+          -12
+        ],
+        [
+          26,
+          42,
+          4,
+          1.4,
+          -34
+        ],
+        [
+          66,
+          35,
+          4.5,
+          1.5,
+          -3
+        ],
+        [
+          98,
+          29,
+          3.5,
+          1.2,
+          0
+        ],
+        [
+          200,
+          30,
+          4,
+          1.4,
+          -3
+        ],
+        [
+          252,
+          40,
+          4,
+          1.4,
+          -18
+        ],
+        [
+          70,
+          28.6,
+          4,
+          1.4,
+          -2
+        ],
+        [
+          82,
+          27.7,
+          4,
+          1.4,
+          -1
+        ],
+        [
+          94,
+          26.5,
+          3.5,
+          1.2,
+          0
+        ],
+        [
+          60,
+          29.3,
+          4,
+          1.4,
+          -4
+        ],
+        [
+          208,
+          19.4,
+          4,
+          1.3,
+          -3
+        ],
+        [
+          218,
+          20.9,
+          4,
+          1.4,
+          -5
+        ],
+        [
+          236,
+          27.1,
+          4,
+          1.4,
+          -10
+        ],
+        [
+          190,
+          19.0,
+          3.5,
+          1.2,
+          -2
+        ]
+      ],
+      "plan_lat": [
+        [
+          "toe tip",
+          "toe",
+          21,
+          46
+        ],
+        [
+          "T1 lat",
+          252,
+          19,
+          42
+        ],
+        [
+          "B2",
+          236,
+          17,
+          40
+        ],
+        [
+          "B1",
+          214,
+          16,
+          38
+        ],
+        [
+          "M1",
+          188,
+          12,
+          28
+        ],
+        [
+          "R2",
+          84,
+          12,
+          30
+        ],
+        [
+          "R1",
+          60,
+          16,
+          38
+        ],
+        [
+          "H1",
+          34,
+          19,
+          44
+        ],
+        [
+          "heel tip",
+          "heel",
+          20,
+          40
+        ]
+      ],
+      "plan_med": [
+        [
+          "T1 med",
+          250,
+          17,
+          38
+        ],
+        [
+          "B1 med",
+          222,
+          15,
+          34
+        ],
+        [
+          "R1 med",
+          64,
+          13,
+          32
+        ],
+        [
+          "H1 med",
+          36,
+          17,
+          40
+        ]
+      ],
+      "_plan": "[name, x along the edge or 'toe'/'heel', width, length]; medial is quieter and has nothing under the arch",
+      "pod_side": [
+        194,
+        58,
+        28,
+        0
+      ],
+      "_pod": "[head x, length, height, tilt]: outer size from pod_inside 50x39x20 + walls; seated on the tongue line",
+      "straps": [
+        [
+          84,
+          20,
+          118
+        ],
+        [
+          174,
+          18,
+          160
+        ]
+      ],
+      "_straps": "fixed straps (slip-on, nothing unclips): [root x, root z, end x on the pod]",
+      "upper": {
+        "tongue_x": 165,
+        "tongue_h": 40,
+        "tongue_w": 52,
+        "collar_h": 24,
+        "throat_x_start_assumed": 18,
+        "throat_length_decided": 135,
+        "throat_width_decided": 65,
+        "_throat": "135 x 65 mm minimum throat approved by Cassius 2026-12-03; model and verify the clear opening, not just the input values",
+        "_about": "ghost upper for the silhouette only: tongue bump at x, height, width; heel collar height"
+      },
+      "waist_pinch_assumed": 3.5,
+      "_waist": "mm the plan outline is pinched in at the arch, out of the 5 mm bulge (foot stays supported)",
+      "scoop_assumed": {
+        "x": [
+          100,
+          170
+        ],
+        "depth_mm": 10,
+        "_about": "concave side-wall scoop above the arch, rolled rim (deepened for v6)"
+      },
+      "wire_tube_id_assumed": 4.0,
+      "junction_cavity_assumed": [
+        20,
+        5
+      ],
+      "junction_x_assumed": 105,
+      "junction_y_assumed": -10,
+      "_junction": "[length, height] organic cavity in heel half lateral column (x=105, y=-10) where FSR, ToF and toe-touch wires meet before the medial tube to the pod",
+      "fsr_tail_len_assumed": 25,
+      "medial_tube_id_assumed": 6.0,
+      "touch_wire_port_d": 2.0,
+      "pod_wall_assumed": 2.5,
+      "pod_center_x_assumed": 136,
+      "_pod_layout": "Cassius confirmed x=136 mm on 2026-12-03; XIAO + USB-C opening at the pod's heel end (cable toward the ankle); wire tube enters at the toe end, away from the antenna (bom.md)",
+      "wire_route": "printed channels: FSR/ToF/touch -> junction cavity at the bridge -> medial tube -> along the tongue edge -> pod toe end (Cassius 2026-12-03)",
+      "_v5": "v5 (2026-12-03): built from Cassius's answers in decisions.md. TO CONFIRM items are marked in the drawing.",
+      "pod_seat_t": 3.5,
+      "pod_recess_assumed": 5.0,
+      "lateral_arch_lift_assumed": 2.0,
+      "_lateral": "outer (lateral) column stays solid and carries load (Cassius); only a 2 mm lift so the waist still reads",
+      "window_medial": {
+        "x": [
+          92,
+          176
+        ],
+        "top_z_assumed": 13.0,
+        "_about": "arch window opens on the inner side only (Cassius); void also open underneath so the ToF sees the floor"
+      },
+      "dorsum_h_assumed": [
+        [
+          60,
+          58
+        ],
+        [
+          90,
+          68
+        ],
+        [
+          120,
+          64
+        ],
+        [
+          140,
+          58
+        ],
+        [
+          165,
+          48
+        ],
+        [
+          190,
+          36
+        ],
+        [
+          215,
+          28
+        ],
+        [
+          240,
+          22
+        ],
+        [
+          258,
+          14
+        ],
+        [
+          270,
+          6
+        ]
+      ],
+      "_dorsum": "foot-top height above the footbed (mm) at x, men's 9, rule-of-thumb shape (ergonomics-fit); assumed until checked on a real foot",
+      "collar_above_insole": 20,
+      "waist_pinch_lat_assumed": 1.5,
+      "waist_pinch_med_assumed": 3.5,
+      "main_channel_assumed": [
+        8,
+        6
+      ],
+      "_main_channel": "open-top, Dupont plugs pass (8 wide x 6 deep), closed by insert / snap-on cover strip",
+      "tof_tube_assumed": 4.5,
+      "knobs_assumed": [
+        [
+          24,
+          -1
+        ],
+        [
+          24,
+          1
+        ]
+      ],
+      "_knobs": "puzzle knobs at the arch split: [y offset from edge in mm, side -1 lat / +1 med]; size from swatch jigsaw (neck 8, head 12, neck_len 4)"
+    },
+      "_pod_inside": "25 mm inside height (Cassius 2026-12-03): tray 1.6 + breadboard 8.5 + XIAO 7 + Dupont bend clearance"
+  }
+}

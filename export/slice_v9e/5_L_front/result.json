@@ -1,0 +1,67 @@
+{
+    "error_string": "Success.",
+    "export_time": 4554,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 430,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 179.43817138671875,
+                "Bridge": 1459.7908935546875,
+                "Brim": 48.918338775634766,
+                "Custom": 1.0306514501571655,
+                "Inner wall": 4951.54638671875,
+                "Internal solid infill": 4201.568359375,
+                "Outer wall": 2526.54638671875,
+                "Overhang wall": 1735.530029296875,
+                "Skirt": 11.382298469543457,
+                "Sparse infill": 8302.564453125,
+                "Support": 4894.185546875,
+                "Support interface": 701.0819702148438,
+                "Top surface": 769.5081176757813,
+                "Travel": 1890.5296630859375,
+                "Undefined": 1890.2252197265625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 9012,
+            "id": 1,
+            "infill_time": 1092,
+            "layer_filament_change": 0,
+            "main_predication": 31710.41015625,
+            "make_perimeters_time": 780,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 132.4733428955078,
+                        "height": 46.9691276550293,
+                        "width": 155.0445556640625,
+                        "x": 60.72771072387695,
+                        "y": 61.76301193237305,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "talon_sole_v9e_L_front.stl",
+                    "triangle_count": 645452
+                }
+            ],
+            "sliced_time": 14765,
+            "sliced_time_with_cache": 3739,
+            "total_predication": 31711.13671875,
+            "triangle_count": 645452,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 10.0,
+    "wall_loops": 3
+}

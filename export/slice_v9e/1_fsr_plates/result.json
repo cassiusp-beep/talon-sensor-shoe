@@ -1,0 +1,104 @@
+{
+    "error_string": "Success.",
+    "export_time": 380,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 35,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 148.89942932128906,
+                "Bridge": 121.87042236328125,
+                "Brim": 184.16502380371094,
+                "Custom": 0.9549907445907593,
+                "Inner wall": 268.3741760253906,
+                "Internal solid infill": 431.5987548828125,
+                "Outer wall": 155.91737365722656,
+                "Overhang wall": 0.4273255467414856,
+                "Skirt": 8.741148948669434,
+                "Sparse infill": 26.679277420043945,
+                "Top surface": 150.3199920654297,
+                "Travel": 30.71498680114746,
+                "Undefined": 30.51021957397461
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 6,
+            "id": 1,
+            "infill_time": 54,
+            "layer_filament_change": 0,
+            "main_predication": 1527.715087890625,
+            "make_perimeters_time": 44,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 40.5,
+                        "height": 1.7999999523162842,
+                        "width": 33.5,
+                        "x": 150.24996948242188,
+                        "y": 133.0,
+                        "z": 0.0
+                    },
+                    "id": 74,
+                    "name": "talon_fsr_plate_v9e_ball.stl",
+                    "triangle_count": 1274
+                },
+                {
+                    "bbox": {
+                        "depth": 40.5,
+                        "height": 1.7999999523162842,
+                        "width": 33.499996185302734,
+                        "x": 92.74999237060547,
+                        "y": 133.0,
+                        "z": 0.0
+                    },
+                    "id": 96,
+                    "name": "talon_fsr_plate_v9e_L_ball.stl",
+                    "triangle_count": 1274
+                },
+                {
+                    "bbox": {
+                        "depth": 26.5,
+                        "height": 1.7999999523162842,
+                        "width": 30.500003814697266,
+                        "x": 153.24998474121094,
+                        "y": 82.5,
+                        "z": 0.0
+                    },
+                    "id": 85,
+                    "name": "talon_fsr_plate_v9e_heel.stl",
+                    "triangle_count": 1272
+                },
+                {
+                    "bbox": {
+                        "depth": 26.500001907348633,
+                        "height": 1.7999999523162842,
+                        "width": 30.5,
+                        "x": 98.75,
+                        "y": 82.50000762939453,
+                        "z": 0.0
+                    },
+                    "id": 107,
+                    "name": "talon_fsr_plate_v9e_L_heel.stl",
+                    "triangle_count": 1272
+                }
+            ],
+            "sliced_time": 261,
+            "sliced_time_with_cache": 147,
+            "total_predication": 1528.46533203125,
+            "triangle_count": 5092,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 10.0,
+    "wall_loops": 3
+}

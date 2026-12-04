@@ -1,0 +1,20 @@
+TALON v2 authored scales (side view, lateral). name | head x,z | length x width | tilt (+ = tail down) | job
+T2 toe crown     | 250,42 | 30x20 | -14 | lies back over the toe cap; touch stripe on its crest
+T1 toe tip       | 262,28 | 46x31 | -16 | toe talon tip, biggest at the front
+B2 forefoot      | 238,17 | 36x23 | -9 | forefoot tread, rising with toe spring
+B1 ball          | 212,12 | 38x25 | -3 | ball tread; FSR ball pad above
+M1 strap root    | 186,10 | 26x16 | 0 | last scale before the arch; front strap root
+R2 strap root    | 86,10 | 30x19 | 0 | first scale behind the arch; rear strap root
+R1 rear          | 58,12 | 42x27 | 2 | rear tread
+H1 heel tip      | 26,15 | 46x32 | -8 | heel strike spur; FSR heel pad above
+H2 heel wrap     | 14,30 | 36x24 | -20 | wraps up the heel curve
+H3 heel crown    | 12,40 | 26x17 | -30 | top of the talon, closes on the collar
+f1               | 74,25 | 18x11 | -2 | skin between R1 and R2
+f2               | 102,25 | 14x9 | 0 | arch rim, rear
+f3               | 116,26 | 11x7 | 0 | arch rim, fades out
+f4               | 166,24 | 12x8 | 0 | arch rim, front
+f5               | 196,24 | 15x10 | -2 | skin between M1 and B1
+f6               | 224,28 | 16x10 | -6 | skin between B1 and B2
+
+Top view, lateral: toe tip 31x44, T1/B2 26x38, B1 24x36, M1 15x24, f4 9x13, f2 9x13, R2 18x28, R1 26x40, H1 30x46, heel tip 30x42
+Top view, medial:  T1 med 24x34, B1 med 22x32, f med 10x14, R1 med 20x30, H2 med 26x38

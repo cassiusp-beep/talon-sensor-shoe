@@ -1,0 +1,3 @@
+A_TPU95A: 20 parts, footprint 224 x 162 mm, max height 13.6 mm, solid-volume weight 114 g (upper bound; slicer infill lowers it)
+B_TPU90A: 20 parts, footprint 240 x 141 mm, max height 13.6 mm, solid-volume weight 105 g (upper bound; slicer infill lowers it)
+C_PLA: 4 parts, footprint 91 x 19 mm, max height 1.2 mm, solid-volume weight 2 g (upper bound; slicer infill lowers it)

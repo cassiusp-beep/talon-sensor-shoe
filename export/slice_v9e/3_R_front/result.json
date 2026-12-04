@@ -1,0 +1,67 @@
+{
+    "error_string": "Success.",
+    "export_time": 4564,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 422,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 179.81512451171875,
+                "Bridge": 1456.166259765625,
+                "Brim": 48.29425811767578,
+                "Custom": 1.0319623947143555,
+                "Inner wall": 4953.93896484375,
+                "Internal solid infill": 4202.017578125,
+                "Outer wall": 2526.31591796875,
+                "Overhang wall": 1736.2158203125,
+                "Skirt": 11.317793846130371,
+                "Sparse infill": 8303.69921875,
+                "Support": 4806.14208984375,
+                "Support interface": 709.9404907226563,
+                "Top surface": 773.2021484375,
+                "Travel": 1849.53125,
+                "Undefined": 1849.2265625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 8005,
+            "id": 1,
+            "infill_time": 1060,
+            "layer_filament_change": 0,
+            "main_predication": 31593.185546875,
+            "make_perimeters_time": 830,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 132.4733428955078,
+                        "height": 46.9691276550293,
+                        "width": 155.0445556640625,
+                        "x": 60.72771072387695,
+                        "y": 61.76352310180664,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "talon_sole_v9e_front.stl",
+                    "triangle_count": 645452
+                }
+            ],
+            "sliced_time": 12766,
+            "sliced_time_with_cache": 2730,
+            "total_predication": 31593.912109375,
+            "triangle_count": 645452,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 10.0,
+    "wall_loops": 3
+}

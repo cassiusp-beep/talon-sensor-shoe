@@ -1,0 +1,21 @@
+TALON v3 authored scales, side view, lateral (from params.json shoe.talon).
+name | head x, z (mm) | length x width (mm) | tilt (deg, + = tail down) | job
+T2 toe crown     | 246, 35 | 30 x 13 | -9 | lies back on the toe cap; touch stripe on its crest
+T1 toe tip       | 262, 24 | 50 x 21 | -14 | toe talon tip, biggest at the front
+B2 forefoot      | 236, 14 | 44 x 19 | -8 | forefoot tread, rising with toe spring
+B1 ball          | 212, 11 | 40 x 17 | -3 | ball tread; FSR ball pad above
+M1 strap root    | 188, 9 | 30 x 13 | 0 | last scale before the arch; front strap root
+R2 strap root    | 84, 9 | 32 x 13 | 0 | first scale behind the arch; rear strap root
+R1 rear          | 60, 10 | 42 x 18 | 1 | rear tread
+H1 heel tip      | 36, 12 | 50 x 21 | -4 | heel strike; FSR heel pad above
+H2 heel wrap     | 17, 24 | 30 x 15 | -40 | wraps up the heel curve
+H3 heel crown    | 12, 36 | 20 x 10 | -62 | closes on the collar, top at ~45 mm
+f1               | 72, 23 | 20 x 8 | -2 | tucked under R1's head
+f5               | 200, 22 | 18 x 8 | -3 | tucked under B1's head
+f6               | 226, 27 | 18 x 8 | -7 | tucked under B2's head
+
+Top view, lateral (width x length mm): toe tip 21x46, T1 lat 19x42, B2 17x40, B1 16x38, M1 12x28, R2 12x30, R1 16x38, H1 19x44, heel tip 20x40
+Top view, medial (width x length mm):  T1 med 17x38, B1 med 15x34, R1 med 13x32, H1 med 17x40
+
+Pod outer (side): 58 x 28 mm, from pod_inside [50, 39, 20] + walls.
+Arch clearance 12 mm; footbed above it ~22.1 mm, so the roof over the arch is ~10.1 mm (before the 4 mm insert).

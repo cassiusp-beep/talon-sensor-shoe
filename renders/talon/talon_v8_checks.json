@@ -1,0 +1,65 @@
+{
+ "window_height_above_floor_mm": 13.0,
+ "roof_over_arch_mm": 9.1,
+ "roof_plus_insert_over_arch_mm": 13.1,
+ "pod_shell_holds_inside_25(usb opening counted as shell)": true,
+ "side_inside_holds_tray": true,
+ "side_inside_holds_bb": true,
+ "side_inside_holds_xiao": true,
+ "side_inside_holds_mpu": true,
+ "side_inside_holds_res": true,
+ "side_inside_holds_res1m": true,
+ "pod_seat_clears_dorsum": true,
+ "usb_shroud_open_upward": true,
+ "stack_height_mm": 17.1,
+ "usb_plug_reach_needed_mm": 3.0,
+ "usb_plug_reach_ok(<=6.5)": true,
+ "usb_opening_centre_above_inside_floor_mm": 15.2,
+ "pod_outer_side_mm": [
+  78.5,
+  56.5
+ ],
+ "pod_top_above_floor_mm": 127.2,
+ "pod_span_x": [
+  107.1,
+  185.6
+ ],
+ "pod_clear_of_flex_line(x<185)": true,
+ "plan_sole_covers_foot+1mm": true,
+ "split_clears_junction": true,
+ "medial_knob_clears_tof": true,
+ "medial_knob_clears_junction": true,
+ "heel_fsr_tail_reach_mm": 20.9,
+ "ball_fsr_tail_reach_mm": 19.3,
+ "heel_fsr_tail_ok(<=25)": true,
+ "ball_fsr_tail_ok(<=25)": true,
+ "plan_inside_holds_breadboard": true,
+ "plan_inside_holds_xiao": true,
+ "plan_inside_holds_mpu": true,
+ "plan_mpu_over_breadboard": true,
+ "plan_xiao_mpu_no_overlap": true,
+ "cells_visible_lat_xray": 32,
+ "tof_fits_soldered(<=roof+insert)": true,
+ "cells_visible_med": 32,
+ "cells_visible_lat": 32,
+ "mm_per_inch_all_panels": [
+  20.9
+ ],
+ "heel_half_height_mm": 45.9,
+ "front_half_height_mm": 46.2,
+ "heights_fit_max_z": true,
+ "bed_fit": true,
+ "bed_gap_between_halves_mm": 80.3,
+ "bed_rotations_deg": [
+  175,
+  170
+ ],
+ "heel_half_plan_mm": [
+  143.9,
+  79.6
+ ],
+ "front_half_plan_mm": [
+  150.7,
+  108.5
+ ]
+}

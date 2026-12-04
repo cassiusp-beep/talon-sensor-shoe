@@ -1,0 +1,366 @@
+{
+  "printer_bed_xy": [
+    256,
+    256
+  ],
+  "printer_max_z": 260,
+  "meshes": [
+    {
+      "file": "models/talon_sole_v5_heel.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 230043,
+      "faces": 460094,
+      "volume_cm3": 294.8,
+      "extents_mm": [
+        150.84,
+        102.53,
+        44.99
+      ],
+      "bounds_mm": [
+        [
+          -11.84,
+          -50.99,
+          -0.0
+        ],
+        [
+          139.0,
+          51.54,
+          44.99
+        ]
+      ],
+      "min_rect_xy_mm": [
+        150.8,
+        102.42
+      ],
+      "min_rect_angle_deg": -90.1,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 16.07
+    },
+    {
+      "file": "models/talon_sole_v5_front.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 288860,
+      "faces": 577760,
+      "volume_cm3": 296.49,
+      "extents_mm": [
+        159.19,
+        132.73,
+        46.99
+      ],
+      "bounds_mm": [
+        [
+          124.0,
+          -65.88,
+          -0.0
+        ],
+        [
+          283.19,
+          66.85,
+          46.99
+        ]
+      ],
+      "min_rect_xy_mm": [
+        159.18,
+        132.46
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 25.43
+    },
+    {
+      "file": "models/talon_insert_v5_heel.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 60747,
+      "faces": 121490,
+      "volume_cm3": 26.84,
+      "extents_mm": [
+        114.83,
+        70.0,
+        9.12
+      ],
+      "bounds_mm": [
+        [
+          1.17,
+          -34.33,
+          24.88
+        ],
+        [
+          116.0,
+          35.67,
+          34.0
+        ]
+      ],
+      "min_rect_xy_mm": [
+        114.83,
+        70.0
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 43.59
+    },
+    {
+      "file": "models/talon_insert_v5_front.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 116376,
+      "faces": 232748,
+      "volume_cm3": 48.91,
+      "extents_mm": [
+        152.33,
+        96.67,
+        18.95
+      ],
+      "bounds_mm": [
+        [
+          116.0,
+          -48.33,
+          20.0
+        ],
+        [
+          268.33,
+          48.33,
+          38.95
+        ]
+      ],
+      "min_rect_xy_mm": [
+        152.33,
+        96.67
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 29.02
+    },
+    {
+      "file": "models/talon_tongue_v5.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 61220,
+      "faces": 122436,
+      "volume_cm3": 17.67,
+      "extents_mm": [
+        81.49,
+        52.83,
+        40.9
+      ],
+      "bounds_mm": [
+        [
+          102.21,
+          -25.23,
+          60.99
+        ],
+        [
+          183.7,
+          27.6,
+          101.9
+        ]
+      ],
+      "min_rect_xy_mm": [
+        81.63,
+        52.63
+      ],
+      "min_rect_angle_deg": -179.8,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 42.15
+    },
+    {
+      "file": "models/talon_upper_v5_front.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 336534,
+      "faces": 673064,
+      "volume_cm3": 62.62,
+      "extents_mm": [
+        148.15,
+        103.03,
+        73.46
+      ],
+      "bounds_mm": [
+        [
+          124.0,
+          -51.61,
+          20.19
+        ],
+        [
+          272.15,
+          51.42,
+          93.65
+        ]
+      ],
+      "min_rect_xy_mm": [
+        148.15,
+        103.0
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 31.87
+    },
+    {
+      "file": "models/talon_upper_v5_rear.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 273690,
+      "faces": 547376,
+      "volume_cm3": 68.2,
+      "extents_mm": [
+        125.77,
+        77.66,
+        82.87
+      ],
+      "bounds_mm": [
+        [
+          -1.77,
+          -38.18,
+          20.04
+        ],
+        [
+          124.0,
+          39.48,
+          102.91
+        ]
+      ],
+      "min_rect_xy_mm": [
+        125.77,
+        77.63
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 15.8
+    },
+    {
+      "file": "models/talon_cage_pod_v5.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 201296,
+      "faces": 402592,
+      "volume_cm3": 65.3,
+      "extents_mm": [
+        135.93,
+        107.14,
+        110.5
+      ],
+      "bounds_mm": [
+        [
+          77.15,
+          -53.75,
+          18.21
+        ],
+        [
+          213.09,
+          53.38,
+          128.71
+        ]
+      ],
+      "min_rect_xy_mm": [
+        135.88,
+        107.13
+      ],
+      "min_rect_angle_deg": -90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 12.23
+    },
+    {
+      "file": "models/talon_pod_lid_v5.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 14052,
+      "faces": 28100,
+      "volume_cm3": 8.1,
+      "extents_mm": [
+        52.0,
+        41.0,
+        4.65
+      ],
+      "bounds_mm": [
+        [
+          -26.0,
+          -20.5,
+          -0.05
+        ],
+        [
+          26.0,
+          20.5,
+          4.6
+        ]
+      ],
+      "min_rect_xy_mm": [
+        52.0,
+        41.0
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 9.24
+    },
+    {
+      "file": "models/talon_pod_tray_v5.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 24,
+      "faces": 44,
+      "volume_cm3": 3.2,
+      "extents_mm": [
+        49.0,
+        38.0,
+        3.6
+      ],
+      "bounds_mm": [
+        [
+          -24.5,
+          -19.0,
+          0.0
+        ],
+        [
+          24.5,
+          19.0,
+          3.6
+        ]
+      ],
+      "min_rect_xy_mm": [
+        49.0,
+        38.0
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 0.0
+    }
+  ],
+  "wire_continuity_open": {
+    "heel_fsr_to_ch_h(x=50,y=-1,z=28.5)": true,
+    "heel_splice(x=70,y=-2,z=28.0)": true,
+    "junction(x=105,y=-10,z=23.0)": true,
+    "ball_fsr_to_ch_b(x=180,y=8,z=20.0)": true,
+    "tof_cone_exit(x=140,y=6,z=6.0)": true
+  }
+}

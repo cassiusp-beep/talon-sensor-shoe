@@ -1,0 +1,114 @@
+{
+  "printer_bed_xy": [
+    256,
+    256
+  ],
+  "printer_max_z": 260,
+  "meshes": [
+    {
+      "file": "models/talon_cage_pod_v9b.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 172979,
+      "faces": 346034,
+      "volume_cm3": 65.04,
+      "extents_mm": [
+        137.3,
+        111.71,
+        103.05
+      ],
+      "bounds_mm": [
+        [
+          77.31,
+          -55.93,
+          16.0
+        ],
+        [
+          214.61,
+          55.79,
+          119.05
+        ]
+      ],
+      "min_rect_xy_mm": [
+        137.27,
+        111.73
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 13.94
+    },
+    {
+      "file": "models/talon_tongue_v9b.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 107328,
+      "faces": 214668,
+      "volume_cm3": 17.63,
+      "extents_mm": [
+        71.61,
+        52.47,
+        24.36
+      ],
+      "bounds_mm": [
+        [
+          96.19,
+          -25.19,
+          85.54
+        ],
+        [
+          167.79,
+          27.28,
+          109.9
+        ]
+      ],
+      "min_rect_xy_mm": [
+        71.93,
+        52.14
+      ],
+      "min_rect_angle_deg": -179.2,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 36.54
+    },
+    {
+      "file": "models/talon_pod_tray_v9b.stl",
+      "watertight": true,
+      "winding_consistent": true,
+      "components": 1,
+      "vertices": 480,
+      "faces": 956,
+      "volume_cm3": 3.12,
+      "extents_mm": [
+        49.0,
+        38.4,
+        3.6
+      ],
+      "bounds_mm": [
+        [
+          -24.5,
+          -19.2,
+          -0.0
+        ],
+        [
+          24.5,
+          19.2,
+          3.6
+        ]
+      ],
+      "min_rect_xy_mm": [
+        49.0,
+        38.4
+      ],
+      "min_rect_angle_deg": 90.0,
+      "fits_bed_aligned": true,
+      "fits_bed_rotated": true,
+      "fits_max_z": true,
+      "overhang_gt45_pct": 0.0
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+    "error_string": "Success.",
+    "export_time": 2633,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 821,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 0.5867744088172913,
+                "Bridge": 2201.2001953125,
+                "Brim": 42.406005859375,
+                "Custom": 1.0640738010406494,
+                "Inner wall": 718.1780395507813,
+                "Internal solid infill": 884.827880859375,
+                "Outer wall": 538.0377807617188,
+                "Overhang wall": 1597.21142578125,
+                "Skirt": 12.67030143737793,
+                "Sparse infill": 4092.23876953125,
+                "Support": 3993.63671875,
+                "Support interface": 1850.819580078125,
+                "Top surface": 1437.764404296875,
+                "Travel": 1484.0843505859375,
+                "Undefined": 1483.77294921875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 4294,
+            "id": 1,
+            "infill_time": 686,
+            "layer_filament_change": 0,
+            "main_predication": 18866.173828125,
+            "make_perimeters_time": 335,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 96.74059295654297,
+                        "height": 19.753448486328125,
+                        "width": 152.375,
+                        "x": 62.0624885559082,
+                        "y": 124.4181137084961,
+                        "z": 5.683594039851414e-08
+                    },
+                    "id": 5,
+                    "name": "talon_insert_v9e_L_front.stl",
+                    "triangle_count": 477228
+                },
+                {
+                    "bbox": {
+                        "depth": 70.54124450683594,
+                        "height": 9.124982833862305,
+                        "width": 116.88500213623047,
+                        "x": 88.38936614990234,
+                        "y": 34.841285705566406,
+                        "z": -6.325683443719754e-08
+                    },
+                    "id": 9,
+                    "name": "talon_insert_v9e_L_heel.stl",
+                    "triangle_count": 255286
+                }
+            ],
+            "sliced_time": 8014,
+            "sliced_time_with_cache": 2474,
+            "total_predication": 18866.92578125,
+            "triangle_count": 732514,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 18.0,
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

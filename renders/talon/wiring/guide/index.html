@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TALON Wiring Assembly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a kit manual teammates follow with the parts on the bench
+   IDEA the printed assembly sheet that comes in a hardware kit: big drawings, numbered steps, one check per step
+   PICTURE the three drawings rendered from the v9e models (exploded stack, sole wiring, climb up the cage)
+   COLOUR white ground, near-black ink; the wire colours themselves (red, orange, blue, gold) are the only accents
+   TYPE Archivo 800 for titles and step numbers, Archivo 400 for text
+   LAYOUT laptop: title + wire table left, exploded stack right; then one full-width band per step. Phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15171b,#eef0f3);--mute:light-dark(#5d636c,#a7adb6);--rule:light-dark(#dcdfe4,#2d3238);--panel:light-dark(#f4f5f7,#1b1e22);--red:#d0312d;--org:#ee8a17;--blu:#2464d6;--gld:#b8901f;--grn:#2e8a57;--warn:light-dark(#fff4d6,#3a3118)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,4.4vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1.1;letter-spacing:-.01em;margin:0 0 10px}
+h3{font-weight:600;font-size:18px;margin:18px 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.lead{font-size:18px;max-width:60ch}
+.top{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,3vw,44px);align-items:start}
+.top img{width:100%;height:auto;border-radius:6px}
+img{max-width:100%;display:block}
+figure{margin:18px 0 0}
+figure img{width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;background:#fff}
+figcaption{color:var(--mute);font-size:14px;margin-top:8px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:14px}
+td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}
+.figs{display:flex;flex-wrap:wrap;gap:10px 22px;margin:16px 0 0}
+.figs div{font-size:15px}.figs b{display:block;font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1}
+.step{display:grid;grid-template-columns:64px minmax(0,1fr);gap:18px;border-top:1px solid var(--rule);padding-top:22px;margin-top:26px}
+.num{width:52px;height:52px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800;font-size:24px}
+ol,ul{margin:6px 0 12px;padding-left:22px}li{margin:4px 0;max-width:72ch}
+.check{background:var(--panel);border-radius:6px;padding:10px 14px;margin:10px 0 0;font-size:15.5px}
+.check b{color:var(--grn)}
+.warn{background:var(--warn);border-radius:6px;padding:10px 14px;margin:10px 0 0;font-size:15.5px}
+.nav{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:15px;margin:18px 0 0}
+.nav a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.small{color:var(--mute);font-size:14px}
+@media(max-width:860px){.top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.step{grid-template-columns:minmax(0,1fr)}.num{width:44px;height:44px;font-size:20px}table{font-size:13.5px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-size:13px}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap top">
+<div>
+<h1>TALON shoe: how the wires go in</h1>
+<p class="lead">Each shoe has <b>four sensors</b>: two pressure pads (FSRs), a distance sensor under the arch (ToF) and a touch electrode on the toe. Their <b>11 wires</b> all lie in printed channels in the sole, meet at one junction, leave the sole on the inner (medial) side, climb the cage in one groove and plug into the breadboard in the cradle. Follow steps 1 to 9 in order. Drawings show the <b>right</b> foot; the left is a mirror image.</p>
+<div class="figs">
+<div><b>11</b>wires per shoe</div>
+<div><b>4</b>sensors</div>
+<div><b>40 cm</b>jumper length</div>
+<div><b>1.4 mm</b>max wire thickness</div>
+</div>
+<h3>Wire list (per shoe)</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Sensor</th><th>Wires and XIAO pins</th><th>Route</th><th class="n">Length</th></tr></thead>
+<tbody>
+<tr><td data-l="Sensor"><span class="sw" style="background:var(--red)"></span>Ball FSR</td><td data-l="Wires">2: 3.3 V and D0 (10 kΩ pull-down to GND on the breadboard)</td><td data-l="Route">outer lane → junction → bundle</td><td class="n" data-l="Length">≈ 31 cm</td></tr>
+<tr><td data-l="Sensor"><span class="sw" style="background:var(--org)"></span>Heel FSR</td><td data-l="Wires">2: 3.3 V and D1 (10 kΩ pull-down to GND)</td><td data-l="Route">heel channel → junction → bundle</td><td class="n" data-l="Length">≈ 27 cm</td></tr>
+<tr><td data-l="Sensor"><span class="sw" style="background:var(--blu)"></span>ToF (VL53L1X)</td><td data-l="Wires">5: VIN → 3.3 V, GND, SDA → D4, SCL → D5, XSHUT → D3</td><td data-l="Route">ToF lane → junction → bundle</td><td class="n" data-l="Length">≈ 28 cm</td></tr>
+<tr><td data-l="Sensor"><span class="sw" style="background:var(--gld)"></span>Toe electrode</td><td data-l="Wires">to D6 (receive); D2 sends through a 1 MΩ resistor on the breadboard</td><td data-l="Route">inside the upper → joins the bundle at the exit</td><td class="n" data-l="Length">≈ 22 cm</td></tr>
+</tbody></table></div>
+<p class="small">Lengths are measured along the modelled channels from each sensor to the breadboard, without slack. Add about 8 cm for slack and the plug, so one 40 cm female-to-male jumper per wire covers every run. Pins from <code>docs/bom.md</code>; breadboard holes from engineering's Tinkercad circuit "Swanky Tumelo".</p>
+</div>
+<figure style="margin:0"><img src="exploded.jpg" alt="Exploded view of the TALON shoe: sole halves at the bottom, FSR plates, FSRs and ToF board with their wires, insert, upper, tongue, cage with the wire trunk, tray and board stack at the top" width="1500" height="1545"><figcaption>The whole stack, bottom to top in assembly order. Grey lines join the same wire across layers.</figcaption></figure>
+</div>
+<nav class="nav wrap" aria-label="Steps"><a href="#before">Before you start</a><a href="#s1">1 Sole</a><a href="#s2">2 FSRs</a><a href="#s3">3 ToF</a><a href="#s4">4 Sole wiring</a><a href="#s5">5 Insert</a><a href="#s6">6 Upper and toe</a><a href="#s7">7 Cage climb</a><a href="#s8">8 Cradle</a><a href="#s9">9 Test</a><a href="#open">Open items</a></nav>
+</section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="step" id="before"><div class="num">0</div><div>
+<h2>Before you start</h2>
+<ul>
+<li><b>Printed parts:</b> sole heel and front halves (95A), four FSR frame plates (95A, two per shoe), front and heel inserts (90A), upper front and rear, tongue, cage (90A), tray (PLA).</li>
+<li><b>Bought parts:</b> two FSR 402s, one VL53L1X board, XIAO ESP32-C6, MPU-6050 on a right-angle header, 170-point mini breadboard, 5 mm conductive tape, 10 kΩ and 1 MΩ resistors.</li>
+<li><b>Also:</b> four PLA discs Ø18.9 mm (two per shoe), thin double-sided transfer tape, 11 jumpers of 40 cm per shoe, masking tape for labels, tweezers, waxed thread or small zip ties, a round elastic cord or hair tie, a right-angle USB-C cable.</li>
+<li><b>Measure one jumper with calipers.</b> It must be 1.4 mm or thinner, or all 11 will not fit in the cage groove.</li>
+<li><b>Label every jumper at both ends</b> with a masking-tape flag: B+ and B-sig (ball), H+ and H-sig (heel), T-VIN, T-GND, T-SDA, T-SCL, T-XS (ToF), TOE. Jumper colours are random; the flags are what you follow.</li>
+</ul>
+</div></div>
+
+<div class="step" id="s1"><div class="num">1</div><div>
+<h2>Join the two sole halves</h2>
+<p>Lay the heel half and the front half on the table, footbed up. Press the puzzle knobs at the arch together from above until the top surfaces are level. No glue.</p>
+<div class="check"><b>Check:</b> the footbed is flush across the join, and the ToF pocket (the rectangle at midfoot) is one clean opening across both halves.</div>
+</div></div>
+
+<div class="step" id="s2"><div class="num">2</div><div>
+<h2>Fit the FSRs in their bays</h2>
+<ol>
+<li>Drop each <b>frame plate</b> into its bay. One corner of each plate is cut off; it only fits one way. Heel plate: cut corner to the heel and outer side. Ball plate: the hole sits toward the big toe, the slot points back and outward.</li>
+<li>Put a <b>PLA disc</b> in the plate's hole, then the <b>FSR</b> on top of it, sensing face up. Fix each with a small piece of transfer tape.</li>
+<li>Lay the FSR's flat <b>tail</b> in the plate's slot, then straight along its channel. Tape it to the slot floor just before the ramp.</li>
+</ol>
+<div class="warn"><b>Never</b> bend the tail sideways or fold it where it joins the pad. It runs dead straight; the channel is cut on that line (37.7 mm tail plus 10 mm for its plug).</div>
+<div class="check"><b>Check:</b> both plates sit flush with the footbed, and each tail lies flat in its channel with no part riding on a wall.</div>
+</div></div>
+
+<div class="step" id="s3"><div class="num">3</div><div>
+<h2>Fit the ToF sensor</h2>
+<p>Plug the five ToF jumpers (T-VIN, T-GND, T-SDA, T-SCL, T-XS) onto the board's header. Place the board in the midfoot pocket with the <b>sensor chip facing down</b>, over the round window in the bottom of the sole. The wires leave from the heel end of the board.</p>
+<div class="check"><b>Check:</b> look up through the window from below. You should see the sensor lens, nothing covering it, recessed 1 to 2 mm.</div>
+</div></div>
+
+<div class="step" id="s4"><div class="num">4</div><div>
+<h2>Lay the sensor wires in the sole</h2>
+<ol>
+<li><b>Ball FSR:</b> plug B+ and B-sig onto the end of its tail. The plugs sit in the wider part of the channel past the tail end (P in the drawing), never in the bay. Run both wires along the outer lane to the junction J.</li>
+<li><b>Heel FSR:</b> plug H+ and H-sig onto its tail end, then run them along the heel channel to J.</li>
+<li><b>ToF:</b> run the five wires along the ToF lane to J. Twist SDA with GND and SCL with GND loosely as you go.</li>
+<li>From J, the nine wires run together as <b>one bundle</b> along the main channel to the medial exit E.</li>
+</ol>
+<figure><img src="sole.jpg" alt="Top view of the sole with the insert removed: heel FSR tail and orange wires, ball FSR tail and red wires, ToF board and blue wires meeting at junction J, then one dark bundle to the medial exit E" width="2200" height="1773"><figcaption>Drawing 1. Sole wiring, top view, toe to the right, big-toe side up. Black strips are the FSRs' own tails; coloured lines are jumpers.</figcaption></figure>
+<div class="check"><b>Check:</b> every wire sits below the footbed surface, with no plug housing in a bay and nothing crossing the FSR holes.</div>
+</div></div>
+
+<div class="step" id="s5"><div class="num">5</div><div>
+<h2>Lay the insert on top</h2>
+<p>Place the heel insert, then the front insert, into the footbed. The small domes on their underside (the pucks) must land on the two FSRs. Press the insert down along every channel.</p>
+<div class="check"><b>Check:</b> press the heel and the ball by hand. You should feel one small firm spot at each FSR and no lumps from wires anywhere else.</div>
+</div></div>
+
+<div class="step" id="s6"><div class="num">6</div><div>
+<h2>Fit the upper, tongue and toe electrode</h2>
+<p>Fit the upper rear and front and the tongue. Stick the 5 mm conductive tape into the shallow pad on top of the toe. Push the TOE wire through the small hole at the back of the pad and along the groove inside the upper to the medial side, where it meets the bundle at the exit E.</p>
+<p class="small">The toe wire's path inside the upper is drawn approximately; follow the groove you find in the printed part.</p>
+</div></div>
+
+<div class="step" id="s7"><div class="num">7</div><div>
+<h2>Fit the cage and run the bundle up it</h2>
+<ol>
+<li>Fit the cage: push its pins into the sockets in the sole sides.</li>
+<li>Take the 10 bare wires (bundle plus TOE) up the cage's <b>lipped groove</b> on the medial side. Press the wires into the lips <b>one at a time</b>; they snap behind the lips and stay put. Plug housings never go in the groove.</li>
+<li>Tie the bundle at the two <b>tie posts</b> higher up (red rings in the drawing) with waxed thread or a small zip tie: snug, not tight.</li>
+<li>Also tie the two short bare stretches by hand: from the exit up to where the lips start, and from the end of the lips up to the first post.</li>
+</ol>
+<figure><img src="cage.jpg" alt="Medial side view of the assembled shoe: the wire bundle leaves the sole at the medial exit, climbs the cage in the lipped groove, passes two tie posts and enters the cradle; the toe wire runs inside the upper from the toe pad to the exit" width="2400" height="1468"><figcaption>Drawing 2. Medial side, toe to the left. Solid = visible outside; dashed = inside the sole or the upper.</figcaption></figure>
+<div class="check"><b>Check:</b> tug the bundle gently at the cradle end. Nothing should slide at the sole exit, and no wire should pop out of the lips.</div>
+</div></div>
+
+<div class="step" id="s8"><div class="num">8</div><div>
+<h2>Wire the board in the cradle</h2>
+<ol>
+<li>Put the PLA tray in the cradle, then the breadboard (XIAO on male headers with the 2.5 mm spacer, USB end at the heel end; MPU-6050 flat at the toe end).</li>
+<li>The bundle enters the cradle at its <b>toe end</b>, away from the XIAO antenna. Plug each flagged wire into its XIAO pin row as in the wire list and engineering's Tinkercad circuit, including the two 10 kΩ pull-downs and the 1 MΩ touch resistor.</li>
+<li>Keep the middle breadboard columns (7 to 10) flat or empty: the elastic cord crosses there. Loop the cord over the board onto the two hooks.</li>
+<li>Plug the right-angle USB-C cable in with the cable leaving to the outer (lateral) side, and tie it to the post at the heel-outer corner.</li>
+</ol>
+<div class="warn">The cradle is being redesigned as a separate hard-edged housing. This step will change when that part is ready; the wire list and pins stay the same.</div>
+</div></div>
+
+<div class="step" id="s9"><div class="num">9</div><div>
+<h2>Test before you walk</h2>
+<ul>
+<li><b>FSRs:</b> with a multimeter on each FSR's two wires: very high resistance with no load, falling clearly when you press the heel or ball through the insert.</li>
+<li><b>ToF:</b> continuity from each of its 5 wires to the right XIAO pin; nothing shorted to its neighbour.</li>
+<li><b>Toe:</b> continuity from the conductive tape to the TOE wire at the breadboard.</li>
+<li>The project has no firmware yet; repeat these checks with live readings once it does.</li>
+</ul>
+</div></div>
+</div></section>
+
+<section class="band" id="open" style="background:var(--panel)"><div class="wrap">
+<h2>Still open (ask Cassius or engineering before assembly)</h2>
+<ul>
+<li><b>How the FSR tails connect.</b> The team does not solder. If the FSR tails end in bare tabs rather than pins, engineering needs to choose a plug-on connector (crimp clinchers or a pin header) that fits the 9 × 4 mm channel.</li>
+<li><b>Toe electrode wire count.</b> The send/receive method needs one wire to the toe (the 1 MΩ resistor is on the breadboard); the parts list counts two. One wire is shown here.</li>
+<li><b>Pull-down positions.</b> The parts list (heel 12e–16e, ball 13d–17d) and the Tinkercad notes (heel 16c, ball 17b) differ. Use the Tinkercad circuit and confirm with engineering.</li>
+<li><b>PLA disc thickness.</b> 0.7 mm (comfort) or 1.2 mm (original): test one FSR with each.</li>
+<li><b>ToF board size.</b> The pocket assumes 26 × 19 mm; measure the real board before step 3.</li>
+<li><b>Cradle.</b> Step 8 changes when the separate housing is designed.</li>
+</ul>
+<p class="small">Drawings are rendered from the v9e models (sole, plates, inserts), v9a upper and v9b cage and tongue. Wire routes follow the modelled channels; the board layout in the cradle is schematic.</p>
+</div></section>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+ "plan": {
+  "cx": 137.0,
+  "cy": 0.0,
+  "scale": 330.0,
+  "res": [
+   3300,
+   1500
+  ],
+  "axis": "x->right, y->up"
+ },
+ "medial": {
+  "cx": 135.0,
+  "cz": 62.0,
+  "scale": 320.0,
+  "res": [
+   3300,
+   1750
+  ],
+  "axis": "-x->right (toe on the left), z->up"
+ }
+}

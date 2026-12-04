@@ -1,0 +1,79 @@
+{
+    "error_string": "Success.",
+    "export_time": 7949,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 1026,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 65.17964935302734,
+                "Brim": 38.97526931762695,
+                "Custom": 1.033284068107605,
+                "Inner wall": 11107.974609375,
+                "Internal solid infill": 1252.78369140625,
+                "Outer wall": 7088.10205078125,
+                "Overhang wall": 744.3375854492188,
+                "Skirt": 13.53817081451416,
+                "Sparse infill": 1010.2356567382813,
+                "Support": 9000.0673828125,
+                "Support interface": 370.30926513671875,
+                "Top surface": 45.809783935546875,
+                "Travel": 4637.59228515625,
+                "Undefined": 4637.30810546875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 13674,
+            "id": 1,
+            "infill_time": 950,
+            "layer_filament_change": 0,
+            "main_predication": 35368.23828125,
+            "make_perimeters_time": 3264,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 104.68769836425781,
+                        "height": 77.45089721679688,
+                        "width": 148.64999389648438,
+                        "x": 63.92499923706055,
+                        "y": 124.4920425415039,
+                        "z": 0.0
+                    },
+                    "id": 38,
+                    "name": "talon_upper_v9a_L_front.stl",
+                    "triangle_count": 1023330
+                },
+                {
+                    "bbox": {
+                        "depth": 79.94898986816406,
+                        "height": 83.40869903564453,
+                        "width": 125.82499694824219,
+                        "x": 86.74996948242188,
+                        "y": 27.024944305419922,
+                        "z": 0.0
+                    },
+                    "id": 49,
+                    "name": "talon_upper_v9a_L_rear.stl",
+                    "triangle_count": 608268
+                }
+            ],
+            "sliced_time": 22809,
+            "sliced_time_with_cache": 4492,
+            "total_predication": 35368.98828125,
+            "triangle_count": 1631598,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 10.0,
+    "wall_loops": 3
+}

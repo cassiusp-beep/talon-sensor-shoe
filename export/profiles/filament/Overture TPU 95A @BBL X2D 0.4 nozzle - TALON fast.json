@@ -1,0 +1,49 @@
+{
+    "type": "filament",
+    "name": "Overture TPU 95A @BBL X2D 0.4 nozzle - TALON fast",
+    "inherits": "Generic TPU @BBL X2D 0.4 nozzle",
+    "from": "User",
+    "filament_settings_id": [
+        "Overture TPU 95A @BBL X2D 0.4 nozzle - TALON fast"
+    ],
+    "filament_vendor": [
+        "Overture"
+    ],
+    "version": "2.8.0.6",
+    "nozzle_temperature": [
+        "225",
+        "225",
+        "225",
+        "225",
+        "225",
+        "225"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "230",
+        "230",
+        "230",
+        "230",
+        "230",
+        "230"
+    ],
+    "textured_plate_temp": [
+        "40"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "45"
+    ],
+    "hot_plate_temp": [
+        "40"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "45"
+    ],
+    "filament_max_volumetric_speed": [
+        "3.6",
+        "3.6",
+        "3.6",
+        "3.6",
+        "3.6",
+        "3.6"
+    ]
+}
