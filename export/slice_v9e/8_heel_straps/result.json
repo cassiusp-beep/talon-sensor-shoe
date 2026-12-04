@@ -1,26 +1,26 @@
 {
     "error_string": "Success.",
-    "export_time": 896,
+    "export_time": 813,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
-    "prepare_time": 84,
+    "prepare_time": 59,
     "return_code": 0,
     "sliced_plates": [
         {
             "feature_type_times": {
-                "Bridge": 3.670217275619507,
-                "Custom": 0.951090931892395,
-                "Inner wall": 1101.14990234375,
-                "Internal solid infill": 142.82081604003906,
-                "Outer wall": 1207.2677001953125,
-                "Overhang wall": 100.51425170898438,
-                "Skirt": 10.520360946655273,
-                "Sparse infill": 394.7928466796875,
-                "Support": 1630.38720703125,
-                "Support interface": 146.59165954589844,
-                "Top surface": 11.956432342529297,
-                "Travel": 744.7578735351563,
-                "Undefined": 744.5496215820313
+                "Bridge": 21.268327713012695,
+                "Custom": 0.8957132697105408,
+                "Inner wall": 1089.1104736328125,
+                "Internal solid infill": 116.95423889160156,
+                "Outer wall": 1207.56982421875,
+                "Overhang wall": 92.22174072265625,
+                "Skirt": 10.488001823425293,
+                "Sparse infill": 440.3107604980469,
+                "Support": 1535.419189453125,
+                "Support interface": 118.58951568603516,
+                "Top surface": 22.3391170501709,
+                "Travel": 708.9442138671875,
+                "Undefined": 708.786865234375
             },
             "filament_change_times": 0,
             "filaments": [
@@ -31,45 +31,45 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 979,
+            "generate_support_material_time": 1013,
             "id": 1,
-            "infill_time": 76,
+            "infill_time": 68,
             "layer_filament_change": 0,
-            "main_predication": 5494.5234375,
-            "make_perimeters_time": 149,
+            "main_predication": 5363.09765625,
+            "make_perimeters_time": 148,
             "obj_cached_cnt": 0,
             "objects": [
                 {
                     "bbox": {
-                        "depth": 84.48637390136719,
+                        "depth": 75.17329406738281,
                         "height": 35.0,
-                        "width": 75.19338989257813,
-                        "x": 149.9757080078125,
-                        "y": 90.52059936523438,
+                        "width": 83.56281280517578,
+                        "x": 131.0047607421875,
+                        "y": 129.42428588867188,
                         "z": 0.0
                     },
                     "id": 49,
-                    "name": "talon_heel_strap_v9g_L.stl",
-                    "triangle_count": 26852
+                    "name": "talon_heel_strap_v9h_L.stl",
+                    "triangle_count": 14324
                 },
                 {
                     "bbox": {
-                        "depth": 87.85606384277344,
+                        "depth": 112.3973159790039,
                         "height": 35.0,
-                        "width": 79.00077056884766,
-                        "x": 47.47526931762695,
-                        "y": 80.93096923828125,
+                        "width": 111.8535385131836,
+                        "x": 45.937538146972656,
+                        "y": 32.47273635864258,
                         "z": 0.0
                     },
                     "id": 38,
-                    "name": "talon_heel_strap_v9g.stl",
-                    "triangle_count": 26852
+                    "name": "talon_heel_strap_v9h.stl",
+                    "triangle_count": 14324
                 }
             ],
-            "sliced_time": 1835,
-            "sliced_time_with_cache": 581,
-            "total_predication": 5495.26611328125,
-            "triangle_count": 53704,
+            "sliced_time": 1869,
+            "sliced_time_with_cache": 592,
+            "total_predication": 5363.8359375,
+            "triangle_count": 28648,
             "warning_message": ""
         }
     ],

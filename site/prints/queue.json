@@ -10,8 +10,8 @@
   "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file).",
   "Jobs 9 and 10 (uppers R and L) cut for pair 1 (Cassius 2026-12-04): printer time."
  ],
- "generated": "2026-12-04T12:17-08:00",
- "all_done_eta": "2026-12-07T16:15",
+ "generated": "2026-12-04T12:26-08:00",
+ "all_done_eta": "2026-12-07T16:12",
  "buffer_hours_before_deadline": 15.8,
  "jobs": [
   {
@@ -155,21 +155,21 @@
   {
    "id": 8,
    "name": "Heel straps, right + left (slingback)",
-   "file": "export/slice_v9e/8_heel_straps/8_talon_v9g_heel_straps_R_L_lean.3mf",
+   "file": "export/slice_v9e/8_heel_straps/8_talon_v9h_heel_straps_R_L_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours_cli": 1.53,
-   "hours": 2.52,
+   "hours_cli": 1.49,
+   "hours": 2.46,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_source": "CLI x1.65; replace with the app time",
    "start_eta": "2026-12-07T04:04",
-   "end_eta": "2026-12-07T06:35",
-   "remove_after": "2026-12-07T06:45",
-   "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/8_heel_straps/8_talon_v9g_heel_straps_R_L_lean.3mf",
+   "end_eta": "2026-12-07T06:32",
+   "remove_after": "2026-12-07T06:42",
+   "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/8_heel_straps/8_talon_v9h_heel_straps_R_L_lean.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_8.png"
   },
   {
@@ -186,9 +186,9 @@
    "finished": null,
    "hours_cli": 3.98,
    "hours_source": "CLI (full Bambu PLA preset copy); replace with the app time",
-   "start_eta": "2026-12-07T06:55",
-   "end_eta": "2026-12-07T10:54",
-   "remove_after": "2026-12-07T11:04",
+   "start_eta": "2026-12-07T06:52",
+   "end_eta": "2026-12-07T10:51",
+   "remove_after": "2026-12-07T11:01",
    "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/11_cage_R/11_talon_v9g_cage_R_PLA.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_11.png"
   },
@@ -206,9 +206,9 @@
    "finished": null,
    "hours_cli": 3.93,
    "hours_source": "CLI (full Bambu PLA preset copy); replace with the app time",
-   "start_eta": "2026-12-07T11:14",
-   "end_eta": "2026-12-07T15:10",
-   "remove_after": "2026-12-07T15:20",
+   "start_eta": "2026-12-07T11:11",
+   "end_eta": "2026-12-07T15:07",
+   "remove_after": "2026-12-07T15:17",
    "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/12_cage_L/12_talon_v9g_cage_L_PLA.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_12.png"
   },
@@ -224,9 +224,9 @@
    "status": "queued",
    "started": null,
    "finished": null,
-   "start_eta": "2026-12-07T15:30",
-   "end_eta": "2026-12-07T16:05",
-   "remove_after": "2026-12-07T16:15",
+   "start_eta": "2026-12-07T15:27",
+   "end_eta": "2026-12-07T16:02",
+   "remove_after": "2026-12-07T16:12",
    "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon_v9d_housings_R_L_discs_pins_PLA.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_13.png"
   }
