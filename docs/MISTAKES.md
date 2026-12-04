@@ -316,3 +316,12 @@ Every agent reads this before starting work. Newest first. Entries are never del
 - **Harm to the team:** none yet; a teammate following my words would have forced the housing against the stop.
 - **Root cause:** reasoned about "open end" without simulating the motion.
 - **Rule added:** any assembly motion I describe (slide, snap, insert) is checked by moving the parts in the model first (overlap along the path).
+
+## 2026-12-04: Built the print schedule on command-line slicer times without checking one in the app
+- **Who:** Claude Code (print tracker)
+- **What I did:** Took Bambu Studio CLI estimates as the schedule's hours and told Cassius "all off the plate Monday ~7 PM, ~13 h spare".
+- **The truth:** the app gave 8.0 h for job 2 (with supports) vs my 6.4 h; I had already seen the CLI differ 3x on a thin preset an hour earlier. With x1.25 the plan was 6 h past the deadline.
+- **Harm to the team:** a false sense of slack on print day; caught by Cassius re-slicing in the app.
+- **Caught by:** Cassius.
+- **Root cause:** the CLI does not resolve user presets exactly like the app, and I never compared one job against the app.
+- **Rule added:** schedule hours come from the Bambu app for each file (Cassius reads it when he opens the job; the tracker marks CLI-derived hours as provisional and shows the calibration factor).

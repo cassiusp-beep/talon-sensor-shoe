@@ -1,28 +1,28 @@
 {
     "error_string": "Success.",
-    "export_time": 3819,
+    "export_time": 4715,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
-    "prepare_time": 335,
+    "prepare_time": 659,
     "return_code": 0,
     "sliced_plates": [
         {
             "feature_type_times": {
-                "Bottom surface": 246.58074951171875,
-                "Bridge": 1127.868896484375,
-                "Brim": 26.963972091674805,
-                "Custom": 0.9459405541419983,
-                "Inner wall": 4171.91259765625,
-                "Internal solid infill": 2559.789306640625,
-                "Outer wall": 2308.203857421875,
-                "Overhang wall": 811.7111206054688,
-                "Skirt": 8.918618202209473,
-                "Sparse infill": 7513.3701171875,
-                "Support": 2069.606689453125,
-                "Support interface": 304.36529541015625,
-                "Top surface": 688.6881103515625,
-                "Travel": 1163.6417236328125,
-                "Undefined": 1163.4644775390625
+                "Bottom surface": 251.75772094726563,
+                "Bridge": 2068.968994140625,
+                "Brim": 32.01284408569336,
+                "Custom": 1.026052474975586,
+                "Inner wall": 3081.45166015625,
+                "Internal solid infill": 3976.37744140625,
+                "Outer wall": 3626.75390625,
+                "Overhang wall": 1304.2222900390625,
+                "Skirt": 12.982612609863281,
+                "Sparse infill": 5358.02490234375,
+                "Support": 5048.52490234375,
+                "Support interface": 769.8779907226563,
+                "Top surface": 1022.6976928710938,
+                "Travel": 2283.065673828125,
+                "Undefined": 2282.761962890625
             },
             "filament_change_times": 0,
             "filaments": [
@@ -33,35 +33,61 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 4074,
+            "generate_support_material_time": 8242,
             "id": 1,
-            "infill_time": 1546,
+            "infill_time": 2259,
             "layer_filament_change": 0,
-            "main_predication": 22999.36328125,
-            "make_perimeters_time": 1010,
+            "main_predication": 28850.873046875,
+            "make_perimeters_time": 1357,
             "obj_cached_cnt": 0,
             "objects": [
                 {
                     "bbox": {
-                        "depth": 102.70157623291016,
+                        "depth": 104.42335510253906,
                         "height": 45.73821258544922,
-                        "width": 148.54611206054688,
-                        "x": 63.9769401550293,
-                        "y": 76.64918518066406,
+                        "width": 149.73126220703125,
+                        "x": 72.66921997070313,
+                        "y": 114.21952056884766,
                         "z": 0.0
                     },
-                    "id": 5,
+                    "id": 57,
                     "name": "talon_sole_v9e_L_heel.stl",
                     "triangle_count": 539114
+                },
+                {
+                    "bbox": {
+                        "depth": 52.469417572021484,
+                        "height": 24.360916137695313,
+                        "width": 71.60813903808594,
+                        "x": 150.2435302734375,
+                        "y": 38.54138946533203,
+                        "z": 0.0
+                    },
+                    "id": 68,
+                    "name": "talon_tongue_v9b.stl",
+                    "triangle_count": 214668
+                },
+                {
+                    "bbox": {
+                        "depth": 52.469417572021484,
+                        "height": 24.360916137695313,
+                        "width": 71.6081314086914,
+                        "x": 54.6483154296875,
+                        "y": 43.338165283203125,
+                        "z": 0.0
+                    },
+                    "id": 79,
+                    "name": "talon_tongue_v9b_L.stl",
+                    "triangle_count": 214668
                 }
             ],
-            "sliced_time": 8360,
-            "sliced_time_with_cache": 1629,
-            "total_predication": 23000.1328125,
-            "triangle_count": 539114,
+            "sliced_time": 15436,
+            "sliced_time_with_cache": 3269,
+            "total_predication": 28851.595703125,
+            "triangle_count": 968450,
             "warning_message": ""
         }
     ],
-    "sparse_infill_density": 10.0,
-    "wall_loops": 3
+    "sparse_infill_density": 6.0,
+    "wall_loops": 2
 }

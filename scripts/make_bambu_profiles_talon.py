@@ -77,7 +77,10 @@ pla = copy.deepcopy(json.load(open(SYSP)))
 pla.update({"name": "0.20mm TALON PLA housing @BBL X2D", "print_settings_id": "0.20mm TALON PLA housing @BBL X2D", "from": "User",
             "brim_type": "no_brim", "elefant_foot_compensation": "0.15"})
 pla.pop("setting_id", None); pla.pop("instantiation", None)
-for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc), ("process", pla)):
+# lean (Cassius 2026-12-04, deadline): fast + 2 walls + 6% infill; measured -14% on the R front sole (8.07 -> ~6.9 h, CLI)
+lean = copy.deepcopy(fproc)
+lean.update({"name": "0.20mm TALON TPU lean @BBL X2D", "print_settings_id": "0.20mm TALON TPU lean @BBL X2D", "wall_loops": "2", "sparse_infill_density": "6%"})
+for sub, d in (("filament", fil), ("filament", fast), ("process", proc), ("process", flat), ("process", fproc), ("process", pla), ("process", lean)):
     os.makedirs(os.path.join(OUT, sub), exist_ok=True)
     p = os.path.join(OUT, sub, d["name"] + ".json")
     json.dump(d, open(p, "w"), indent=4)
