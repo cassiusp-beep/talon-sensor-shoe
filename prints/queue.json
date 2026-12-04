@@ -6,7 +6,7 @@
  "printer": "Bambu Lab X2D, 0.4 mm nozzle, Textured PEI plate, TPU on the main nozzle (external spool)",
  "planned_next_start": "2026-12-04T11:58",
  "notes": [
-  "Hours: job 2 from the Bambu app; others are command-line slicer estimates x1.25 (calibrated on job 2) until replaced by the app's own number. Job 8 (tongues) is merged into job 4.",
+  "Hours: job 2 from the Bambu app; others are command-line estimates x1.47 (job 2 lean calibration) until replaced by the app's number. Job 8 (tongues) merged into job 4.",
   "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file)."
  ],
  "jobs": [
@@ -30,12 +30,12 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 6.44,
+   "hours": 7.57,
    "cooldown_min": 15,
-   "status": "next",
-   "started": null,
+   "status": "printing",
+   "started": "2026-12-04T11:51",
    "finished": null,
-   "hours_source": "CLI x1.25 (calibrated: app 8.0 h vs CLI 6.4 h on the fast preset); replace with the app time",
+   "hours_source": "Bambu app 7 h 34 m (lean preset)",
    "hours_cli": 5.15
   },
   {
@@ -45,13 +45,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 8.6,
+   "hours": 10.11,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 6.88,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 4,
@@ -60,13 +60,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 10.01,
+   "hours": 11.77,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.01,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 5,
@@ -75,13 +75,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 8.62,
+   "hours": 10.14,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 6.9,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 6,
@@ -90,13 +90,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 6.57,
+   "hours": 7.73,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.26,
-   "hours_source": "CLI x1.25 (calibrated on job 2: app 8.0 h vs CLI 6.4 h); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 7,
@@ -105,13 +105,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 6.55,
+   "hours": 7.7,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.24,
-   "hours_source": "CLI x1.25 (calibrated on job 2: app 8.0 h vs CLI 6.4 h); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 9,
@@ -120,13 +120,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 11.04,
+   "hours": 12.98,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.83,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 10,
@@ -135,13 +135,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 11.11,
+   "hours": 13.07,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 8.89,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 11,
@@ -150,13 +150,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 7.09,
+   "hours": 8.33,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.67,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 12,
@@ -165,13 +165,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 7.05,
+   "hours": 8.29,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.64,
-   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
+   "hours_source": "CLI x1.47 (calibrated on job 2 lean: app 7.57 h vs CLI 5.15 h); replace with the app time"
   },
   {
    "id": 13,
