@@ -6,8 +6,8 @@
  "printer": "Bambu Lab X2D, 0.4 mm nozzle, Textured PEI plate, TPU on the main nozzle (external spool)",
  "planned_next_start": "2026-12-04T11:30",
  "notes": [
-  "Hours are Bambu Studio slicer estimates for these exact files and presets.",
-  "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send next file)."
+  "Hours: job 2 from the Bambu app; others are command-line slicer estimates x1.25 (calibrated on job 2) until replaced by the app's own number. Job 8 (tongues) is merged into job 4.",
+  "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file)."
  ],
  "jobs": [
   {
@@ -30,50 +30,57 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU fast",
-   "hours": 6.4,
+   "hours": 8.0,
    "cooldown_min": 15,
    "status": "printing",
-   "started": "2026-12-04T11:28",
-   "finished": null
+   "started": "2026-12-04T11:39",
+   "finished": null,
+   "hours_source": "Bambu app (restarted with supports)"
   },
   {
    "id": 3,
    "name": "Sole, right front",
-   "file": "export/slice_v9e/3_R_front/3_talon_v9e_R_front_fast.3mf",
+   "file": "export/slice_v9e/3_R_front/3_talon_v9e_R_front_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 8.12,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 8.6,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 6.88,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 4,
-   "name": "Sole, left heel",
-   "file": "export/slice_v9e/4_L_heel/4_talon_v9e_L_heel_fast.3mf",
+   "name": "Sole, left heel + both tongues",
+   "file": "export/slice_v9e/4_L_heel/4_talon_v9e_L_heel_plus_tongues_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 6.39,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 10.01,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 8.01,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 5,
    "name": "Sole, left front",
-   "file": "export/slice_v9e/5_L_front/5_talon_v9e_L_front_fast.3mf",
+   "file": "export/slice_v9e/5_L_front/5_talon_v9e_L_front_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 8.1,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 8.62,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 6.9,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 6,
@@ -82,11 +89,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 5.26,
+   "hours": 6.57,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 5.26,
+   "hours_source": "CLI x1.25 (calibrated on job 2: app 8.0 h vs CLI 6.4 h); replace with the app's time when you open the file"
   },
   {
    "id": 7,
@@ -95,76 +104,73 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 5.24,
+   "hours": 6.55,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
-   "finished": null
-  },
-  {
-   "id": 8,
-   "name": "Tongues, right + left (cored)",
-   "file": "export/slice_v9e/8_tongue_x2/8_talon_v9b_tongues_R_L_cored.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU cored",
-   "hours": 2.74,
-   "cooldown_min": 10,
-   "status": "queued",
-   "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 5.24,
+   "hours_source": "CLI x1.25 (calibrated on job 2: app 8.0 h vs CLI 6.4 h); replace with the app's time when you open the file"
   },
   {
    "id": 9,
    "name": "Upper, right (front + rear)",
-   "file": "export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R.3mf",
+   "file": "export/slice_v9e/9_uppers_R/9_talon_v9a_uppers_R_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 9.77,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 11.04,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 8.83,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 10,
    "name": "Upper, left (front + rear)",
-   "file": "export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L.3mf",
+   "file": "export/slice_v9e/10_uppers_L/10_talon_v9a_uppers_L_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 9.82,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 11.11,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 8.89,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 11,
    "name": "Cage, right (dovetail rail, lock hole)",
-   "file": "export/slice_v9e/11_cage_R/11_talon_v9d_cage_R.3mf",
+   "file": "export/slice_v9e/11_cage_R/11_talon_v9d_cage_R_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 6.44,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 7.09,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 5.67,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 12,
    "name": "Cage, left (dovetail rail, lock hole)",
-   "file": "export/slice_v9e/12_cage_L/12_talon_v9d_cage_L.3mf",
+   "file": "export/slice_v9e/12_cage_L/12_talon_v9d_cage_L_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 6.44,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 7.05,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 5.64,
+   "hours_source": "CLI x1.25 (calibrated on job 2); replace with the app's time when you open the file"
   },
   {
    "id": 13,
