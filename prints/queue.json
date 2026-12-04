@@ -4,7 +4,7 @@
  "timezone": "America/Los_Angeles",
  "changeover_min": 10,
  "printer": "Bambu Lab X2D, 0.4 mm nozzle, Textured PEI plate, TPU on the main nozzle (external spool)",
- "planned_next_start": "2026-12-04T11:30",
+ "planned_next_start": "2026-12-04T11:58",
  "notes": [
   "Hours: job 2 from the Bambu app; others are command-line slicer estimates x1.25 (calibrated on job 2) until replaced by the app's own number. Job 8 (tongues) is merged into job 4.",
   "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file)."
@@ -26,16 +26,17 @@
   {
    "id": 2,
    "name": "Sole, right heel",
-   "file": "export/slice_v9e/2_R_heel/2_talon_v9e_R_heel_fast.3mf",
+   "file": "export/slice_v9e/2_R_heel/2_talon_v9e_R_heel_lean.3mf",
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A \u2026 TALON fast",
-   "process_preset": "0.20mm TALON TPU fast",
-   "hours": 8.0,
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 6.44,
    "cooldown_min": 15,
-   "status": "printing",
-   "started": "2026-12-04T11:39",
+   "status": "next",
+   "started": null,
    "finished": null,
-   "hours_source": "Bambu app (restarted with supports)"
+   "hours_source": "CLI x1.25 (calibrated: app 8.0 h vs CLI 6.4 h on the fast preset); replace with the app time",
+   "hours_cli": 5.15
   },
   {
    "id": 3,
