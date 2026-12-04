@@ -10,3 +10,4 @@ TUIFab/
 .venv/
 .claude/
 *.pdf
+!site/prints/*.pdf
