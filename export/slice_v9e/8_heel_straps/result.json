@@ -1,0 +1,80 @@
+{
+    "error_string": "Success.",
+    "export_time": 531,
+    "layer_height": 0.20000000298023224,
+    "plate_index": 0,
+    "prepare_time": 34,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 78.69981384277344,
+                "Bridge": 4.700943470001221,
+                "Brim": 277.2913513183594,
+                "Custom": 1.0026185512542725,
+                "Inner wall": 1328.9154052734375,
+                "Internal solid infill": 209.43154907226563,
+                "Outer wall": 1401.56884765625,
+                "Overhang wall": 22.34291648864746,
+                "Skirt": 12.339179039001465,
+                "Sparse infill": 526.5245971679688,
+                "Support": 428.13653564453125,
+                "Support interface": 16.235441207885742,
+                "Top surface": 79.1802978515625,
+                "Travel": 287.62847900390625,
+                "Undefined": 287.37188720703125
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "",
+                    "id": 1,
+                    "main_used_g": 0.0,
+                    "total_used_g": 0.0
+                }
+            ],
+            "generate_support_material_time": 229,
+            "id": 1,
+            "infill_time": 28,
+            "layer_filament_change": 0,
+            "main_predication": 4673.11328125,
+            "make_perimeters_time": 100,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 91.20000457763672,
+                        "height": 14.0,
+                        "width": 108.44991302490234,
+                        "x": 112.3372573852539,
+                        "y": 134.92071533203125,
+                        "z": 0.0
+                    },
+                    "id": 38,
+                    "name": "talon_heel_strap_v9f.stl",
+                    "triangle_count": 2480
+                },
+                {
+                    "bbox": {
+                        "depth": 141.17381286621094,
+                        "height": 14.0,
+                        "width": 141.17381286621094,
+                        "x": 34.244754791259766,
+                        "y": 29.8792781829834,
+                        "z": 0.0
+                    },
+                    "id": 49,
+                    "name": "talon_heel_strap_v9f_L.stl",
+                    "triangle_count": 2480
+                }
+            ],
+            "sliced_time": 653,
+            "sliced_time_with_cache": 271,
+            "total_predication": 4673.859375,
+            "triangle_count": 4960,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 6.0,
+    "wall_loops": 2
+}

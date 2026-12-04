@@ -1,6 +1,6 @@
 {
     "error_string": "Success.",
-    "export_time": 3965,
+    "export_time": 3817,
     "layer_height": 0.20000000298023224,
     "plate_index": 0,
     "prepare_time": 193,
@@ -9,19 +9,19 @@
         {
             "feature_type_times": {
                 "Bottom surface": 1.3458577394485474,
-                "Bridge": 149.80224609375,
-                "Custom": 0.969642162322998,
-                "Inner wall": 1129.3291015625,
-                "Internal solid infill": 754.5783081054688,
-                "Outer wall": 2000.8662109375,
-                "Overhang wall": 402.302978515625,
-                "Skirt": 9.761536598205566,
-                "Sparse infill": 1273.606201171875,
-                "Support": 4632.5654296875,
-                "Support interface": 217.72210693359375,
-                "Top surface": 546.615234375,
-                "Travel": 2842.58154296875,
-                "Undefined": 2842.350830078125
+                "Bridge": 149.76251220703125,
+                "Custom": 0.9669034481048584,
+                "Inner wall": 1138.3330078125,
+                "Internal solid infill": 757.5059814453125,
+                "Outer wall": 2013.4398193359375,
+                "Overhang wall": 403.68865966796875,
+                "Skirt": 9.909930229187012,
+                "Sparse infill": 1275.525390625,
+                "Support": 4820.72216796875,
+                "Support interface": 223.09466552734375,
+                "Top surface": 546.6156616210938,
+                "Travel": 2919.36474609375,
+                "Undefined": 2919.134033203125
             },
             "filament_change_times": 0,
             "filaments": [
@@ -32,12 +32,12 @@
                     "total_used_g": 0.0
                 }
             ],
-            "generate_support_material_time": 12610,
+            "generate_support_material_time": 12266,
             "id": 1,
-            "infill_time": 986,
+            "infill_time": 837,
             "layer_filament_change": 0,
-            "main_predication": 13959.56640625,
-            "make_perimeters_time": 1167,
+            "main_predication": 14257.744140625,
+            "make_perimeters_time": 968,
             "obj_cached_cnt": 0,
             "objects": [
                 {
@@ -50,14 +50,14 @@
                         "z": 0.0
                     },
                     "id": 5,
-                    "name": "talon_cage_pod_v9e.stl",
-                    "triangle_count": 323000
+                    "name": "talon_cage_pod_v9f.stl",
+                    "triangle_count": 323606
                 }
             ],
-            "sliced_time": 16960,
-            "sliced_time_with_cache": 2047,
-            "total_predication": 13960.3056640625,
-            "triangle_count": 323000,
+            "sliced_time": 16060,
+            "sliced_time_with_cache": 1848,
+            "total_predication": 14258.48046875,
+            "triangle_count": 323606,
             "warning_message": ""
         }
     ],
