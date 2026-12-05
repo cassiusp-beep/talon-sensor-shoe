@@ -9,7 +9,7 @@
 <style>
 /* VOICE work: a kit manual teammates follow with the parts on the bench
    IDEA the printed assembly sheet that comes in a hardware kit: big drawings, numbered steps, one check per step
-   PICTURE the three drawings rendered from the v9e models (exploded stack, sole wiring, climb up the cage)
+   PICTURE the drawings rendered from the v9e models (exploded stack, sole wiring) + the v13e cage render (climb up the cage)
    COLOUR white ground, near-black ink; the wire colours themselves (red, orange, blue, gold) are the only accents
    TYPE Archivo 800 for titles and step numbers, Archivo 400 for text
    LAYOUT laptop: title + wire table left, exploded stack right; then one full-width band per step. Phone: one column */
@@ -56,12 +56,12 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 <section class="band"><div class="wrap top">
 <div>
 <h1>TALON shoe: how the wires go in</h1>
-<p class="lead">Each shoe has <b>four sensors</b>: two pressure pads (FSRs), a distance sensor under the arch (ToF) and a touch electrode on the toe. Their <b>11 wires</b> all lie in printed channels in the sole, meet at one junction, leave the sole on the inner (medial) side, climb the cage in one groove and plug into the breadboard in the cradle. Follow steps 1 to 9 in order. Drawings show the <b>right</b> foot; the left is a mirror image.</p>
+<p class="lead">Each shoe has <b>four sensors</b>: two pressure pads (FSRs), a distance sensor under the arch (ToF) and a touch electrode on the toe. Their <b>11 wires</b> all lie in printed channels in the sole, meet at one junction, leave the sole on the inner (medial) side, climb the cage in one channel and plug into the breadboard in the cradle on top of the cage. Follow steps 1 to 9 in order. Drawings show the <b>right</b> foot; the left is a mirror image.</p>
 <div class="figs">
 <div><b>11</b>wires per shoe</div>
 <div><b>4</b>sensors</div>
 <div><b>40 cm</b>jumper length</div>
-<div><b>1.4 mm</b>max wire thickness</div>
+<div><b>1.5 mm</b>max wire thickness</div>
 </div>
 <h3>Wire list (per shoe)</h3>
 <div class="scroll"><table class="stack">
@@ -76,17 +76,17 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 </div>
 <figure style="margin:0"><img src="exploded.jpg" alt="Exploded view of the TALON shoe: sole halves at the bottom, FSR plates, FSRs and ToF board with their wires, insert, upper, tongue, cage with the wire trunk, tray and board stack at the top" width="1500" height="1545"><figcaption>The whole stack, bottom to top in assembly order. Grey lines join the same wire across layers.</figcaption></figure>
 </div>
-<nav class="nav wrap" aria-label="Steps"><a href="#before">Before you start</a><a href="#s1">1 Sole</a><a href="#s2">2 FSRs</a><a href="#s3">3 ToF</a><a href="#s4">4 Sole wiring</a><a href="#s5">5 Insert</a><a href="#s6">6 Uppers (cut)</a><a href="#s7">7 Cage climb</a><a href="#s8">8 Housing</a><a href="#s9">9 Test</a><a href="#open">Open items</a></nav>
+<nav class="nav wrap" aria-label="Steps"><a href="#before">Before you start</a><a href="#s1">1 Sole</a><a href="#s2">2 FSRs</a><a href="#s3">3 ToF</a><a href="#s4">4 Sole wiring</a><a href="#s5">5 Insert</a><a href="#s6">6 Uppers (cut)</a><a href="#s7">7 Cage climb</a><a href="#s8">8 Board</a><a href="#s9">9 Test</a><a href="#open">Open items</a></nav>
 </section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="step" id="before"><div class="num">0</div><div>
 <h2>Before you start</h2>
 <ul>
-<li><b>Printed parts:</b> sole heel and front halves, four FSR frame plates, front and heel inserts, tongue and heel straps (TPU 95A), cage (PLA); electronics housing, four FSR discs and two lock pins (PLA). The print tracker lists every file: <a href="prints/">prints</a>.</li>
+<li><b>Printed parts:</b> sole heel and front halves, four FSR frame plates, front and heel inserts, tongue and heel straps (TPU 95A), cage v13e with its built-in cradle (PLA); board tray and four FSR discs (PLA). The print tracker lists every file: <a href="prints/">prints</a>.</li>
 <li><b>Bought parts:</b> two FSR 402s, one VL53L1X board, XIAO ESP32-C6, MPU-6050 on a right-angle header, 170-point mini breadboard, 5 mm conductive tape, 10 kΩ and 1 MΩ resistors.</li>
-<li><b>Also:</b> thin double-sided transfer tape, 11 jumpers of 40 cm per shoe, masking tape for labels, tweezers, waxed thread or small zip ties, two hair ties per shoe (no metal clasp), a right-angle USB-C cable.</li>
-<li><b>Measure one jumper with calipers.</b> It must be 1.4 mm or thinner, or all 11 will not fit in the cage groove.</li>
+<li><b>Also:</b> thin double-sided transfer tape, 11 jumpers of 40 cm per shoe, masking tape for labels, tweezers, waxed thread or small zip ties, three hair ties per shoe (no metal clasp), a right-angle USB-C cable.</li>
+<li><b>Measure one jumper with calipers.</b> It must be 1.5 mm or thinner, or the 10 wires will not fit in the cage channel (8 mm wide, 4.5 mm deep).</li>
 <li><b>Label every jumper at both ends</b> with a masking-tape flag: B+ and B-sig (ball), H+ and H-sig (heel), T-VIN, T-GND, T-SDA, T-SCL, T-XS (ToF), TOE. Jumper colours are random; the flags are what you follow.</li>
 </ul>
 </div></div>
@@ -134,34 +134,34 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 
 <div class="step" id="s6"><div class="num">6</div><div>
 <h2>Uppers: not in pair 1</h2>
-<p>The perforated uppers are cut from pair 1 to make the deadline (decision 2026-12-04). The shoe is the sole, insert, tongue, cage and electronics housing: the cage straps hold the foot over the midfoot. The toe touch electrode lived on the upper's toe pad; where it goes now is still to be decided, so skip it until then.</p>
+<p>The perforated uppers are cut from pair 1 to make the deadline (decision 2026-12-04). The shoe is the sole, insert, tongue, heel strap and the PLA cage with its built-in cradle: the cage and its rail along the sole edge hold the foot over the midfoot. The toe touch electrode lived on the upper's toe pad; where it goes now is still to be decided, so skip it until then.</p>
 </div></div>
 
 <div class="step" id="s7"><div class="num">7</div><div>
 <h2>Fit the cage and run the bundle up it</h2>
 <ol>
-<li>Fit the cage: push its pins into the sockets in the sole sides.</li>
-<li>Take the 10 bare wires (bundle plus TOE) up the cage's <b>lipped groove</b> on the medial side. Press the wires into the lips <b>one at a time</b>; they snap behind the lips and stay put. Plug housings never go in the groove.</li>
+<li>Fit the cage: push its three pins into the sockets in the sole sides (two at the heel, one on the outer side of the forefoot). The pins are a tight press fit; push straight down. To take the cage off, pull straight up, never pry it sideways: the pin roots are the weak point.</li>
+<li>Find the <b>wire channel</b>: it runs inside the cage's front leg on the medial (inner) side, from just above the sole's medial exit up to the cradle. It is open on the outside, 8 mm wide and 4.5 mm deep.</li>
+<li>Lay the 10 bare wires (bundle plus TOE) into the channel from the outside, flat and side by side (about 5 across, 2 layers). Plug housings never go in the channel; they stay below the exit and above the cradle.</li>
+<li>Tie the bundle in at the <b>five pairs of slots</b> along the leg: thread waxed thread or a small zip tie in through one slot, over the wires and out through the slot on the other side of the channel. Snug, not tight. The lowest pair sits right at the sole exit: tie that one first, it takes any pull off the sole.</li>
 <li><b>Heel strap:</b> put the TPU strap around the back of the heel (its high part sits in the hollow above the heel). Loop a hair tie through the eyelet at each end and over the mushroom post on the cage's rear leg on that side. The hair ties keep it snug and stretch enough to step in.</li>
-<li>Tie the bundle at the two <b>tie posts</b> higher up (red rings in the drawing) with waxed thread or a small zip tie: snug, not tight.</li>
-<li>Also tie the two short bare stretches by hand: from the exit up to where the lips start, and from the end of the lips up to the first post.</li>
 </ol>
-<figure><img src="cage.jpg" alt="Medial side view of the assembled shoe: the wire bundle leaves the sole at the medial exit, climbs the cage in the lipped groove, passes two tie posts and enters the cradle; the toe wire runs inside the upper from the toe pad to the exit" width="2400" height="1468"><figcaption>Drawing 2. Medial side, toe to the left. Solid = visible outside; dashed = inside the sole or the upper.</figcaption></figure>
-<div class="check"><b>Check:</b> tug the bundle gently at the cradle end. Nothing should slide at the sole exit, and no wire should pop out of the lips.</div>
+<figure><img src="cage_v13e.jpg" alt="Medial side view of the shoe with the v13e cage: the front leg on the inner side carries the wire channel with five pairs of tie slots, rising from the sole exit to the cradle on top" width="2200" height="1250"><figcaption>Drawing 2. Cage v13e, medial side, toe to the left. The wire channel is the groove down the middle of the front leg; the small holes beside it are the tie slots.</figcaption></figure>
+<div class="check"><b>Check:</b> tug the bundle gently at the cradle end. Nothing should slide at the sole exit, and no wire should stand proud of the channel.</div>
 </div></div>
 
 <div class="step" id="s8"><div class="num">8</div><div>
-<h2>Fit the electronics housing</h2>
+<h2>Fit the board in the cradle</h2>
+<p>The cradle is part of the cage (no separate housing, no rail, no lock pin). It is an open box on top of the instep with a low notch in the heel wall for the USB-C plug, a notch at the toe end of the inner (medial) wall for the wires, and a small lip along the top of each long wall.</p>
 <ol>
-<li>Peel the breadboard's sticky back and press it onto the floor of the PLA housing: XIAO (on male headers with the 2.5 mm spacer) at the heel end, MPU-6050 flat at the toe end.</li>
-<li><b>Slide the housing onto the cage rail from the heel side, pushing toward the toe</b>, until the closed end of its slot stops against the rail and the small bump clicks in.</li>
-<li>Push a PLA lock pin through the small cross-hole in the side of the housing base (it passes through the rail). A 2 mm zip tie also works.</li>
-<li>Wires: from the cage groove, lay the bundle in the shallow groove on the saddle and up through the notch in the housing's inner long wall. Leave a 15–20 mm slack loop below the top tie post so the housing can slide off for repairs.</li>
+<li>Peel the breadboard's sticky back and press it onto the PLA tray: XIAO (on male headers with the 2.5 mm spacer) at the heel end, MPU-6050 flat at the toe end.</li>
+<li>Drop the tray into the cradle, XIAO end to the heel, so the XIAO's USB-C port faces the heel-wall notch.</li>
+<li>Wires: from the top of the channel, bring the bundle in through the notch at the toe end of the medial wall. Leave a 15–20 mm slack loop between the top tie slot and the notch so the tray can lift out for repairs.</li>
 <li>Plug each flagged wire into its XIAO pin row as in the wire list and engineering's Tinkercad circuit, including the two 10 kΩ pull-downs and the 1 MΩ touch resistor. Run wires along the long edges of the board and keep about 5 mm clear above the XIAO's toe end (its antenna).</li>
-<li>Hair ties: one across the board between the two posts on the long sides (keep breadboard columns 7 to 10 flat or empty there), a second diagonally from the heel-outer post to the inner post, over the XIAO. Use ties without a metal clasp.</li>
-<li>Plug the right-angle USB-C cable in with the cable leaving to the outer (lateral) side and tie it to the heel-outer post, leaving at least 20 mm of slack between post and plug.</li>
+<li><b>Hair tie over the board:</b> stretch one hair tie (no metal clasp) across the middle of the board and hook it under the lip on each long wall. Keep the wires flat where the tie crosses.</li>
+<li>Plug the right-angle USB-C cable in through the heel-wall notch with the cable leaving to the outer (lateral) side. Leave at least 20 mm of slack and tape the cable to the cage so a tug pulls on the cage, not the XIAO.</li>
 </ol>
-<div class="check"><b>Check:</b> tug the housing gently toward the heel; the lock pin should hold it. Tug the USB cable; the post, not the XIAO, should take the pull.</div>
+<div class="check"><b>Check:</b> tip the shoe on its side: the tray and board stay put under the hair tie. Tug the USB cable; the tape, not the XIAO, should take the pull.</div>
 </div></div>
 
 <div class="step" id="s9"><div class="num">9</div><div>
@@ -183,9 +183,10 @@ code{font-size:14px;background:var(--panel);padding:1px 5px;border-radius:4px;ov
 <li><b>Pull-down positions.</b> The parts list (heel 12e–16e, ball 13d–17d) and the Tinkercad notes (heel 16c, ball 17b) differ. Use the Tinkercad circuit and confirm with engineering.</li>
 <li><b>PLA disc thickness.</b> 0.7 mm (comfort) or 1.2 mm (original): test one FSR with each.</li>
 <li><b>ToF board size.</b> The pocket assumes 26 × 19 mm; measure the real board before step 3.</li>
-<li><b>Housing slide fit.</b> Test-fit one housing on the first printed cage: if it binds on the rail, the housing (not the cage) is reprinted with more clearance.</li>
+<li><b>USB cable strain relief.</b> Cage v13e has no tie-down post for the cable; tape is the stopgap. Check after the first wear whether the plug works loose.</li>
+<li><b>Board fit.</b> Measure the breadboard with the XIAO on its headers before assembly and check the USB-C plug lines up with the heel-wall notch; the cradle was sized from the parts list, not the real board.</li>
 </ul>
-<p class="small">Drawings are rendered from the v9e models (sole, plates, inserts), v9a upper and v9b cage and tongue. Wire routes follow the modelled channels; the board layout in the cradle is schematic.</p>
+<p class="small">The exploded stack and sole wiring drawings are rendered from the v9e models (sole, plates, inserts) and still show the older cage and the upper (not in pair 1). Drawing 2 is the v13e cage itself. Wire routes follow the modelled channels; the board layout in the cradle is schematic.</p>
 </div></section>
 </body>
 </html>

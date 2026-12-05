@@ -10,9 +10,9 @@
   "Each slot = print hours + cool-down before removal + changeover (remove part, clean plate, send the next file).",
   "Jobs 9 and 10 (uppers R and L) cut for pair 1 (Cassius 2026-12-04): printer time."
  ],
- "generated": "2026-12-05T06:03-08:00",
- "all_done_eta": "2026-12-07T17:14",
- "buffer_hours_before_deadline": 14.8,
+ "generated": "2026-12-05T06:43-08:00",
+ "all_done_eta": "2026-12-07T16:53",
+ "buffer_hours_before_deadline": 15.1,
  "jobs": [
   {
    "id": 1,
@@ -214,20 +214,22 @@
   },
   {
    "id": 13,
-   "name": "Housings R + L, 4 FSR discs (0.7 mm), 2 lock pins",
-   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v9d_housings_R_L_discs_pins_PLA.3mf",
+   "name": "Board trays R + L (sit in the cage cradle), 4 FSR discs (0.7 mm)",
+   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v13e_trays_x2_discs_PLA.3mf",
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA housing",
-   "hours": 0.58,
+   "hours": 0.24,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
+   "hours_cli": 0.24,
+   "hours_source": "CLI (0.20mm TALON PLA housing + Bambu PLA Basic); replace with the app time",
    "start_eta": "2026-12-07T16:29",
-   "end_eta": "2026-12-07T17:04",
-   "remove_after": "2026-12-07T17:14",
-   "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon_v9d_housings_R_L_discs_pins_PLA.3mf",
+   "end_eta": "2026-12-07T16:43",
+   "remove_after": "2026-12-07T16:53",
+   "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon_v13e_trays_x2_discs_PLA.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_13.png"
   }
  ]

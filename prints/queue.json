@@ -161,16 +161,18 @@
   },
   {
    "id": 13,
-   "name": "Housings R + L, 4 FSR discs (0.7 mm), 2 lock pins",
-   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v9d_housings_R_L_discs_pins_PLA.3mf",
+   "name": "Board trays R + L (sit in the cage cradle), 4 FSR discs (0.7 mm)",
+   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v13e_trays_x2_discs_PLA.3mf",
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA housing",
-   "hours": 0.58,
+   "hours": 0.24,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
-   "finished": null
+   "finished": null,
+   "hours_cli": 0.24,
+   "hours_source": "CLI (0.20mm TALON PLA housing + Bambu PLA Basic); replace with the app time"
   }
  ]
 }
