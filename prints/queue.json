@@ -33,9 +33,9 @@
    "process_preset": "0.20mm TALON TPU lean",
    "hours": 8.5,
    "cooldown_min": 15,
-   "status": "printing",
+   "status": "done",
    "started": "2026-12-04T11:57",
-   "finished": null,
+   "finished": "2026-12-04T21:07",
    "hours_source": "Bambu app 8 h 30 m (lean, supports on)",
    "hours_cli": 5.15
   },
@@ -48,8 +48,8 @@
    "process_preset": "0.20mm TALON TPU lean",
    "hours": 11.35,
    "cooldown_min": 15,
-   "status": "queued",
-   "started": null,
+   "status": "printing",
+   "started": "2026-12-04T21:07",
    "finished": null,
    "hours_cli": 6.88,
    "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
