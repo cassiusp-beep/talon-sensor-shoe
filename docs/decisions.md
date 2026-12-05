@@ -189,3 +189,12 @@ One line per decision: date, decision, why, who approved.
 - 2026-12-04 ~12:00 (Cassius): job 2 restarted WITH supports (the app showed supports off); app time 8.0 h vs my CLI 6.4 h. To make the deadline: **lean settings (2 walls, 6% infill) on all remaining TPU jobs except the cored inserts**; **merge small parts onto plates where they fit** (only fit: both tongues beside the left heel sole -> job 4; job 8 removed). Supports stay normal (build-plate-only saved 1% and risks internal overhangs).
 - 2026-12-04 (Cassius): **Cage in PLA** (risks accepted: rigid across the forefoot bend, no stretch). **Cut both uppers from pair 1** (printer time: honest schedule was ~11 h late). Pair 1 = sole + plates + insert + tongue + PLA cage + PLA housing. Open: where the toe touch electrode goes (it was on the upper's toe pad); heel retention without a heel cup.
 - 2026-12-04 (Cassius): toe touch electrode: **team will place it ad hoc**. **Add a heel strap** (no upper).
+
+## 2026-12-04 23:00 — PLA cage rebuild (after the v10 review round, all FAIL, none shown)
+- Base: v9 open cradle (v9a look), rebuilt as clean B-rep CAD (build123d), not the voxel SDF builder.
+- No upper on pair 1: add a continuous PLA rail along the sole edge + a heel counter at strap height, so the cage reads as one part on the sole.
+- Fit: +4-5 mm instep ease under the saddle; free the forefoot bend (PLA ends at x <= 186, front lateral pin dropped); pull forefoot and rear-leg inner edges 3 mm off the foot wall.
+- No PLA test print (no time); jobs 11/12 must be re-sliced from the new cage (v9g pins are a slip fit) before they print.
+
+## 2026-12-05 06:00 — cage v13e approved
+- Cassius: "approved, re-slice jobs 11 and 12 upside down". PLA cage = models/talon_cage_v13e.stl / _L.stl. Print upside down (flip 180° about x, tilt 13.4° about y: cradle rim flat on the bed), tree(auto) supports, "0.20mm TALON PLA cage" + Bambu PLA Basic, one cage per job (11 R, 12 L).

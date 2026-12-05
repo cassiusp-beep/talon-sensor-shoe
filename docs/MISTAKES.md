@@ -341,3 +341,18 @@ Every agent reads this before starting work. Newest first. Entries are never del
 - **Harm to the team:** his time and trust late on print day; two rounds of modelling that can't be used.
 - **Root cause:** kept editing a mesh that was never clean instead of rebuilding a rigid PLA part as clean CAD, and skipped the look review because the change was "functional".
 - **Rule added:** no visual result reaches Cassius without the look reviewers. When a part's material changes (TPU -> PLA), reconsider how it is built (clean CAD) instead of patching the old mesh; agree a reference + spec before modelling.
+
+## 2026-12-04 late: "watertight" claimed on the in-memory mesh, not the exported STL (cage v10)
+- What: `talon_cage_v10_finish.py` printed `watertight True` from a trimesh built with process=False; the exported STL, reloaded, has 18-19 bodies (zero-area 2-face slivers) and zero-length edges. Caught by the good-quality reviewer, verified by reload.
+- Harm: none printed or shown, but the log line in docs/LOG.md overstated it.
+- Rule: run every mesh check on the file as written (reload from disk), never on the object before export.
+
+## 2026-12-04 late: told Cassius the cage pins were a "zero clearance" press fit; they are a slip fit
+- What: I reported v9g's 5 pins as zero-clearance press fits in the sole v9e sockets. print-engineer (v10 round) measured otherwise; verified by radial ray casts: R2 sockets r 2.70 vs pins r 2.32-2.55 (0.15-0.4 mm gap per side); M1 medial pin sits loose in the wire-exit opening; B1 lateral off-centre.
+- Harm: the queued cage jobs 11/12 (v9g) would not hold to the sole. Not printed yet. The soles are fine; the fix is cage-side.
+- Rule: a fit claim needs a clearance number from both parts at the fit height (socket radius vs pin radius), not "x sole = 0 mm3" (zero overlap only proves no interference).
+
+## 2026-12-05 v13 reported "all checks pass" while the run had died
+- What: I said v13 passed every automatic check, but the build was killed (out of memory, 40k-ray thickness check) before it wrote talon_cage_v13_L.stl and the frame json. Found when v13b's run died the same way.
+- Harm: no left cage existed for v13; it would have been missed at slicing.
+- Rule: a build counts only when its log reaches "done" and every output file is listed on disk. Big ray casts in 2,000-ray batches.

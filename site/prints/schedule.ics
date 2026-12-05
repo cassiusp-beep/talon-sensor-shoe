@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:TALON prints
 BEGIN:VEVENT
 UID:talon-print-3@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261205T050700Z
 DTEND:20261205T164300Z
 SUMMARY:Print 3: Sole\, right front
@@ -30,8 +30,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-4@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261205T165300Z
 DTEND:20261206T062100Z
 SUMMARY:Print 4: Sole\, left heel + both tongues
@@ -55,8 +55,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-5@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261206T063100Z
 DTEND:20261206T180900Z
 SUMMARY:Print 5: Sole\, left front
@@ -80,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-6@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261206T181900Z
 DTEND:20261207T031000Z
 SUMMARY:Print 6: Inserts\, right (front + heel\, cored)
@@ -105,8 +105,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-7@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261207T032000Z
 DTEND:20261207T120900Z
 SUMMARY:Print 7: Inserts\, left (front + heel\, cored)
@@ -130,8 +130,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-8@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261207T121900Z
 DTEND:20261207T145700Z
 SUMMARY:Print 8: Heel straps\, right + left (slingback)
@@ -155,18 +155,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-11@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261207T150700Z
-DTEND:20261207T191600Z
-SUMMARY:Print 11: Cage\, right (PLA\, open groove\, lock hole\, heel-strap
-  post)
-DESCRIPTION:File: export/slice_v9e/11_cage_R/11_talon_v9g_cage_R_PLA.3mf\n
- Download: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/exp
- ort/slice_v9e/11_cage_R/11_talon_v9g_cage_R_PLA.3mf\nMaterial: PLA  Filam
- ent preset: Bambu PLA Basic  Process preset: 0.20mm TALON PLA cage\nSlice
- r time: 3.98 h. Let it cool 10 min before removing (remove after Mon Dec 
- 7\, 11:16 AM).\nTracker: https://talon-sensor-shoe.vercel.app/prints/
+DTEND:20261207T194200Z
+SUMMARY:Print 11: Cage\, right (PLA v13e\, printed upside down: cradle rim
+  on the bed\, tree supports)
+DESCRIPTION:File: export/slice_v9e/11_cage_R/11_talon_v13e_cage_R_PLA_inve
+ rted.3mf\nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/ra
+ w/main/export/slice_v9e/11_cage_R/11_talon_v13e_cage_R_PLA_inverted.3mf\n
+ Material: PLA  Filament preset: Bambu PLA Basic  Process preset: 0.20mm T
+ ALON PLA cage\nSlicer time: 4.42 h. Let it cool 10 min before removing (r
+ emove after Mon Dec 7\, 11:42 AM).\nTracker: https://talon-sensor-shoe.ve
+ rcel.app/prints/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Load print 11
@@ -180,18 +181,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-12@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
-DTSTART:20261207T192600Z
-DTEND:20261207T233200Z
-SUMMARY:Print 12: Cage\, left (PLA\, open groove\, lock hole\, heel-strap 
- post)
-DESCRIPTION:File: export/slice_v9e/12_cage_L/12_talon_v9g_cage_L_PLA.3mf\n
- Download: https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/exp
- ort/slice_v9e/12_cage_L/12_talon_v9g_cage_L_PLA.3mf\nMaterial: PLA  Filam
- ent preset: Bambu PLA Basic  Process preset: 0.20mm TALON PLA cage\nSlice
- r time: 3.93 h. Let it cool 10 min before removing (remove after Mon Dec 
- 7\, 3:32 PM).\nTracker: https://talon-sensor-shoe.vercel.app/prints/
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
+DTSTART:20261207T195200Z
+DTEND:20261208T001900Z
+SUMMARY:Print 12: Cage\, left (PLA v13e\, printed upside down: cradle rim 
+ on the bed\, tree supports)
+DESCRIPTION:File: export/slice_v9e/12_cage_L/12_talon_v13e_cage_L_PLA_inve
+ rted.3mf\nDownload: https://github.com/cassiusp-beep/talon-sensor-shoe/ra
+ w/main/export/slice_v9e/12_cage_L/12_talon_v13e_cage_L_PLA_inverted.3mf\n
+ Material: PLA  Filament preset: Bambu PLA Basic  Process preset: 0.20mm T
+ ALON PLA cage\nSlicer time: 4.28 h. Let it cool 10 min before removing (r
+ emove after Mon Dec 7\, 4:19 PM).\nTracker: https://talon-sensor-shoe.ver
+ cel.app/prints/
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Load print 12
@@ -205,17 +207,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-print-13@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
-DTSTART:20261207T234200Z
-DTEND:20261208T002700Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
+DTSTART:20261208T002900Z
+DTEND:20261208T011400Z
 SUMMARY:Print 13: Housings R + L\, 4 FSR discs (0.7 mm)\, 2 lock pins
 DESCRIPTION:File: export/slice_v9e/13_PLA_housings_discs/13_talon_v9d_hous
  ings_R_L_discs_pins_PLA.3mf\nDownload: https://github.com/cassiusp-beep/t
  alon-sensor-shoe/raw/main/export/slice_v9e/13_PLA_housings_discs/13_talon
  _v9d_housings_R_L_discs_pins_PLA.3mf\nMaterial: PLA  Filament preset: Bam
  bu PLA Basic  Process preset: 0.20mm TALON PLA housing\nSlicer time: 0.58
-  h. Let it cool 10 min before removing (remove after Mon Dec 7\, 4:27 PM)
+  h. Let it cool 10 min before removing (remove after Mon Dec 7\, 5:14 PM)
  .\nTracker: https://talon-sensor-shoe.vercel.app/prints/
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -230,8 +232,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:talon-deadline@talon-sensor-shoe
-SEQUENCE:29940787
-DTSTAMP:20261205T050745Z
+SEQUENCE:29941323
+DTSTAMP:20261205T140315Z
 DTSTART:20261208T160000Z
 DTEND:20261208T163000Z
 SUMMARY:TALON pair 1 due
