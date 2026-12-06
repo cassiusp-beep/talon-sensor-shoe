@@ -85,21 +85,6 @@
    "hours_source": "CLI (0.20mm TALON PLA cage + Bambu PLA Basic); replace with the app time"
   },
   {
-   "id": 5,
-   "name": "Sole, left front",
-   "file": "export/slice_v9e/5_L_front/5_talon_v9e_L_front_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A … TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours": 11.38,
-   "cooldown_min": 15,
-   "status": "queued",
-   "started": null,
-   "finished": null,
-   "hours_cli": 6.9,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
-  },
-  {
    "id": 6,
    "name": "Inserts, right (front + heel, cored)",
    "file": "export/slice_v9e/6_inserts_R/6_talon_v9e_inserts_R_cored.3mf",
@@ -112,6 +97,51 @@
    "started": null,
    "finished": null,
    "hours_cli": 5.26,
+   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
+  },
+  {
+   "id": 13,
+   "name": "Board trays R + L (sit in the cage cradle), 4 FSR discs (0.7 mm)",
+   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v13e_trays_x2_discs_PLA.3mf",
+   "material": "PLA",
+   "filament_preset": "Bambu PLA Basic",
+   "process_preset": "0.20mm TALON PLA housing",
+   "hours": 0.24,
+   "cooldown_min": 10,
+   "status": "queued",
+   "started": null,
+   "finished": null,
+   "hours_cli": 0.24,
+   "hours_source": "CLI (0.20mm TALON PLA housing + Bambu PLA Basic); replace with the app time"
+  },
+  {
+   "id": 8,
+   "name": "Heel straps, right + left (slingback)",
+   "file": "export/slice_v9e/8_heel_straps/8_talon_v9h_heel_straps_R_L_lean.3mf",
+   "material": "TPU 95A",
+   "filament_preset": "Overture TPU 95A … TALON fast",
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours_cli": 1.49,
+   "hours": 2.46,
+   "cooldown_min": 10,
+   "status": "queued",
+   "started": null,
+   "finished": null,
+   "hours_source": "CLI x1.65; replace with the app time"
+  },
+  {
+   "id": 5,
+   "name": "Sole, left front",
+   "file": "export/slice_v9e/5_L_front/5_talon_v9e_L_front_lean.3mf",
+   "material": "TPU 95A",
+   "filament_preset": "Overture TPU 95A … TALON fast",
+   "process_preset": "0.20mm TALON TPU lean",
+   "hours": 11.38,
+   "cooldown_min": 15,
+   "status": "queued",
+   "started": null,
+   "finished": null,
+   "hours_cli": 6.9,
    "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
@@ -130,21 +160,6 @@
    "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
   },
   {
-   "id": 8,
-   "name": "Heel straps, right + left (slingback)",
-   "file": "export/slice_v9e/8_heel_straps/8_talon_v9h_heel_straps_R_L_lean.3mf",
-   "material": "TPU 95A",
-   "filament_preset": "Overture TPU 95A … TALON fast",
-   "process_preset": "0.20mm TALON TPU lean",
-   "hours_cli": 1.49,
-   "hours": 2.46,
-   "cooldown_min": 10,
-   "status": "queued",
-   "started": null,
-   "finished": null,
-   "hours_source": "CLI x1.65; replace with the app time"
-  },
-  {
    "id": 12,
    "name": "Cage, left (PLA v13e, printed upside down: cradle rim on the bed, tree supports)",
    "file": "export/slice_v9e/12_cage_L/12_talon_v13e_cage_L_PLA_inverted.3mf",
@@ -158,21 +173,6 @@
    "finished": null,
    "hours_cli": 4.28,
    "hours_source": "CLI (0.20mm TALON PLA cage + Bambu PLA Basic); replace with the app time"
-  },
-  {
-   "id": 13,
-   "name": "Board trays R + L (sit in the cage cradle), 4 FSR discs (0.7 mm)",
-   "file": "export/slice_v9e/13_PLA_housings_discs/13_talon_v13e_trays_x2_discs_PLA.3mf",
-   "material": "PLA",
-   "filament_preset": "Bambu PLA Basic",
-   "process_preset": "0.20mm TALON PLA housing",
-   "hours": 0.24,
-   "cooldown_min": 10,
-   "status": "queued",
-   "started": null,
-   "finished": null,
-   "hours_cli": 0.24,
-   "hours_source": "CLI (0.20mm TALON PLA housing + Bambu PLA Basic); replace with the app time"
   }
  ]
 }
