@@ -198,3 +198,6 @@ One line per decision: date, decision, why, who approved.
 
 ## 2026-12-05 06:00 — cage v13e approved
 - Cassius: "approved, re-slice jobs 11 and 12 upside down". PLA cage = models/talon_cage_v13e.stl / _L.stl. Print upside down (flip 180° about x, tilt 13.4° about y: cradle rim flat on the bed), tree(auto) supports, "0.20mm TALON PLA cage" + Bambu PLA Basic, one cage per job (11 R, 12 L).
+- 2026-12-05 (Cassius): print order changed: cages 11 (R) and 12 (L) print right after job 4, then 5, 6, 7, 8, 13. Finish unchanged: Mon Dec 7 4:17 PM.
+- 2026-12-05 (Cassius): only the right cage (11) moves up after job 4; left cage (12) prints later, after job 8. Order: 4, 11, 5, 6, 7, 8, 12, 13.
+- 2026-12-05 (Cassius): right shoe first so the team can iterate on it: order 4, 11 (R cage), 6 (R inserts), 13 (trays + discs), 8 (straps), 5, 7, 12 (L cage).
