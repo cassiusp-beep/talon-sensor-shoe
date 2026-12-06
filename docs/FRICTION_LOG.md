@@ -25,6 +25,14 @@ A running account of what fought back while getting the TALON sensor shoe from C
 - The schedule went from "13 hours to spare" to "11 hours late" in an afternoon. The cage moved to PLA to win back 9 hours; it wasn't enough on its own.
 - Lesson: the app's time is the number of record; everything else is provisional and labelled as such on the tracker.
 
+## Act 6: the second nozzle
+- **Sat 21:21.** The right cage goes on the printer. The app says **8 h 16 m**; the command-line slice said **4 h 25 m**.
+- The app's own slice was still on the Mac. Comparing the two G-code files setting by setting found the cause: the app prints on the X2D's **nozzle 2**, which Bambu's profiles run as "Bowden Standard": walls at **50 mm/s instead of 200**, acceleration **1,000 instead of 10,000**. The command line has no switch for the nozzle and always times nozzle 1.
+- The app had also swapped the cage's custom preset for "0.20mm Standard".
+- `scripts/app_time_check.py` now copies nozzle 2's settings into nozzle 1's slot and re-slices. It reproduced the app's time to **2 seconds** (8 h 10 m 53 s against 8 h 10 m 51 s). TPU still reads short with it, so TPU jobs use the printer's measured rate from jobs 3 and 4 (x1.58).
+- The buffer before the deadline went from 15.7 h to **9.7 h**. The same cage slices to **4 h 38 m on nozzle 1**: loading filament for nozzle 1 would roughly halve PLA prints.
+- Lesson: one app-vs-command-line comparison on day one would have caught this. An unexplained correction factor is a question, not an answer.
+
 ## Side quests
 - A Rhino import script stalled, woke up twice later on its own, and renamed nine parts mid-session.
 - A tongue job shipped with two right tongues (caught before printing).
