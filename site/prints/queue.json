@@ -11,8 +11,8 @@
   "Jobs 9 and 10 (uppers R and L) cut for pair 1 (Cassius 2026-12-04): printer time."
  ],
  "generated": "2026-12-05T21:21-08:00",
- "all_done_eta": "2026-12-07T19:18",
- "buffer_hours_before_deadline": 12.7,
+ "all_done_eta": "2026-12-07T22:46",
+ "buffer_hours_before_deadline": 9.2,
  "jobs": [
   {
    "id": 1,
@@ -219,16 +219,16 @@
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA cage",
-   "hours": 4.28,
+   "hours": 7.75,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 4.28,
-   "hours_source": "CLI (0.20mm TALON PLA cage + Bambu PLA Basic); replace with the app time",
+   "hours_source": "assumed: job 11 app time 8.0 h scaled by CLI ratio 4.28/4.42; replace with the app time",
    "start_eta": "2026-12-07T14:51",
-   "end_eta": "2026-12-07T19:08",
-   "remove_after": "2026-12-07T19:18",
+   "end_eta": "2026-12-07T22:36",
+   "remove_after": "2026-12-07T22:46",
    "download": "https://github.com/cassiusp-beep/talon-sensor-shoe/raw/main/export/slice_v9e/12_cage_L/12_talon_v13e_cage_L_PLA_inverted.3mf",
    "thumbnail": "https://talon-sensor-shoe.vercel.app/prints/thumbs/job_12.png"
   }
