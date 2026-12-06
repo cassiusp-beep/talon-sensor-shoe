@@ -1,0 +1,117 @@
+{
+ "_note": "Single source of truth for the Shoe V3 strap-on sensor attachment. Axes: x heel->toe along the shoe, y + = lateral (outside of the foot), z up, floor z = 0. With y + lateral this frame is the LEFT foot; the right file is the mirror in y. mm. 'assumed' values need a measurement on the team's real shoes. Build constants not listed here live at the top of scripts/attach_v3i.py.",
+ "shoe_assumed": {
+  "model": "models/shoe_v3e_* (lofted CAD; widths from the measured v7j last s1.06 ~ men's US 9 + 3 mm upper; sneaker dorsum line; midsole 25 mm, toe spring 10)",
+  "length": 276.2,
+  "sole_thickness": 25,
+  "flex_line_x_lateral": 168,
+  "flex_line_x_medial": 191,
+  "flex_source": "0.61 / 0.69 x length (proportion, assumed; not measured on a foot)",
+  "lateral_edge_y_at_sensor": 54.4,
+  "instep_slope_deg_at_cradle": 10.6,
+  "note": "the attachment slides along the laces: place it so the sensor sits ~3 mm ahead of the wearer's little-toe ball joint"
+ },
+ "cradle": {
+  "from": "Shoe V2 talon_cage_v13e cradle",
+  "inside": [
+   43.2,
+   54.0
+  ],
+  "wall": 2.6,
+  "floor": 2.5,
+  "rim_height": 14.0,
+  "centre_x": 133.9,
+  "usb_c": "medial wall notch; XIAO at the medial end of the breadboard (Cassius 2026-12-06)",
+  "tray": "Shoe V2 talon_pod_tray_v9b (49 x 38.4 x 3.6)",
+  "breadboard": [
+   47,
+   35,
+   8.5
+  ],
+  "underside": "crosswise curve r 45 + 2-3 mm foam (ergonomics-fit)",
+  "tilt_deg": 6.0,
+  "contents": "tray + 170-pt breadboard + XIAO ESP32-C6 + MPU-6050 (Shoe V2 bom)",
+  "runners": {
+   "y": [
+    -18,
+    18
+   ],
+   "width": 4,
+   "height": 2.8,
+   "note": "sit on the lace sides over 2-3 mm foam"
+  },
+  "z0_runner_underside": 90.3,
+  "foam": 2.5,
+  "orientation": "crosswise; inside 43.2 (x) x 54 (y): the 35 x 47 breadboard + 2 mm per side for the dovetail nubs on every side (Cassius 2026-12-06) + clearance; tray v9b turned 90 deg sits loose: tape it to the floor",
+  "runner_wedge_deg": 4.6
+ },
+ "hooks": {
+  "count": 2,
+  "where": "curved hooks on the front (toe-end) and back (heel-end) walls, centred: a 12 x 3.5 band sweeps out of the wall and curls up (R5), 3.25 mm crook against the wall (Cassius 2026-12-06)",
+  "band": "flush band slots in the front and back rims (v3h, crosswise cradle). Each band sits in its slot and wraps the whole shoe; the front band must cross the lateral side behind the 5th-metatarsal head (front seat x <= F - 8). Band path modelled and checked in attach_v3h.py",
+  "band_seat_x_max": 160
+ },
+ "arm": {
+  "side": "lateral",
+  "width": 16,
+  "wire_channel": {
+   "type": "walled channel on the outer face: 6 wide x 3.2 under 0.8 lips, 3.5 mouth with a chamfered top, roof 3; ends 6 above the pocket in a round 4.4 tunnel that bends R4 into the bay; Kapton tape at the two concave bends + the top",
+   "width": 6,
+   "depth": 4,
+   "lip": 0.8,
+   "mouth": 3.5,
+   "roof": 3,
+   "tunnel_d": 4.4
+  },
+  "thickness": 7,
+  "sensor_centre": {
+   "x": 171,
+   "y": 75.7
+  },
+  "lens_z": 45,
+  "x_root": [
+   127.9,
+   143.9
+  ],
+  "notes": "Z arm kept from Veruzka's sketch, turned to the lateral side: leg 1 hugs the upper (<= 3 mm gap), leg 2 drops outboard, the pocket reaches forward to the lens; geometry is computed in attach_v3h.py from this file and the stand-in",
+  "sensor_centre_note": "y here is the MINIMUM from the cone rule (derive_placement.py); attach_v3i.py puts the leg and pocket on max(this, shoe side + 10.5 + 3.5) and records the built value in models/talon_v3_attach_v3i_frame.json",
+  "root_thickness": 10
+ },
+ "sensor": {
+  "part": "VL53L1X purple breakout",
+  "board_assumed": [
+   26,
+   19
+  ],
+  "pocket": [
+   26.8,
+   19.8
+  ],
+  "ledge": 1.0,
+  "lens_recess": [
+   1,
+   2
+  ],
+  "fov_deg": 27,
+  "min_accurate_range": 40,
+  "centre_x_max_ahead_of_lateral_flex": 15,
+  "out_from_sole_edge_min": 15,
+  "face": "down, parallel to the floor when standing",
+  "wires": "26 AWG soldered, no header (electronics-integration)",
+  "pocket_wall": 2.0
+ },
+ "gait_check": {
+  "heel_lift_deg_max": 50,
+  "min_clearance_at_max": 10
+ },
+ "units": {
+  "count": 4,
+  "left": 2,
+  "right": 2
+ },
+ "veruzka_reading": {
+  "tip_ahead_of_flex": 80,
+  "tip_height": 20,
+  "source": "estimated from the transcript (6 cm along x = forward, ends at the toenail) and the mock-up photo; not measured"
+ }
+}

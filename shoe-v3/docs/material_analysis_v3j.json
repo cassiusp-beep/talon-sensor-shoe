@@ -1,0 +1,37 @@
+{
+ "rows": [
+  {
+   "material": "PLA",
+   "orientation": "medial wall down",
+   "bed_contact_mm2": 461.7,
+   "height_mm": 118.6,
+   "hours_one": 3.25,
+   "source": "ESTIMATE: CLI nozzle-1 1.74 h x 1.87 (job 11 measured: app 8.27 h / CLI 4.42 h)"
+  },
+  {
+   "material": "PLA",
+   "orientation": "upright (cradle underside down)",
+   "bed_contact_mm2": 969.5,
+   "height_mm": 69.4,
+   "hours_one": 3.46,
+   "source": "ESTIMATE: CLI nozzle-1 1.85 h x 1.87 (job 11 measured: app 8.27 h / CLI 4.42 h)"
+  },
+  {
+   "material": "PLA",
+   "orientation": "toe down",
+   "bed_contact_mm2": 14.9,
+   "height_mm": 81.5,
+   "hours_one": 3.41,
+   "source": "ESTIMATE: CLI nozzle-1 1.82 h x 1.87 (job 11 measured: app 8.27 h / CLI 4.42 h)"
+  },
+  {
+   "material": "PLA",
+   "orientation": "heel down",
+   "bed_contact_mm2": 133.7,
+   "height_mm": 81.5,
+   "hours_one": 3.52,
+   "source": "ESTIMATE: CLI nozzle-1 1.88 h x 1.87 (job 11 measured: app 8.27 h / CLI 4.42 h)"
+  }
+ ],
+ "plates": []
+}

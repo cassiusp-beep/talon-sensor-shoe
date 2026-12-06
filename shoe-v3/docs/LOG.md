@@ -1,0 +1,72 @@
+# Shoe V3 log
+
+Newest at the bottom. Decisions are in decisions.md, mistakes in MISTAKES.md.
+
+- 2026-12-05 ~23:00: Folder assessed: the sketch PDF, the transcript (Veruzka's Z dimensions and the 2 h / 5 h print rule), 2 mock-up screenshots and 2 v13e renders.
+  - gap-questioner, ergonomics-fit and electronics-integration ran; their questions went to Cassius (decisions.md).
+- Sketch rounds:
+  - v3b: all 4 reviewers FAIL (mirrored views, hooks, pocket size, labels).
+  - v3d: design-critic PASS 4/5; good-quality, antislop and ergonomics FAIL (front band at the ball crease, 5 mm pocket joint).
+  - v3e: fixes applied (cradle back, beam joint drawn, front-band note). Not re-reviewed.
+- 3D:
+  - v3a–v3c: manifold boxes. Gate failures fixed, R/L handedness fixed. **Rejected by Cassius as crude.**
+  - v3d–v3f: rebuilt in build123d from the v13e cradle code.
+    - v3f: groove on the arm's inner face; the sneaker stand-in v3e is lofted from the v7j last widths; placement derived by scripts/derive_placement.py.
+    - v3f gate: L/R watertight, 1 body, 25.2 cm³; arm 10.3 mm off the shoe; cradle on 2.5 mm of foam; 14.3 mm clear at 50° of heel lift; horn ≤ x 170.2; cone 0/120 blocked; tray overlap 0.
+- Material analysis (on v3b geometry): PLA on its side, 1.54 h per unit / 5.84 h for 4 on nozzle 1, and 2.88 / 12.05 h on nozzle 2 (docs/material_analysis_v3b.md).
+- Rhino files, all in rhino/ (versioned, per Cassius): talon_v3_attach_v3b_rough_leftfoot.3dm and talon_v3_attach_v3f_rightfoot{,_b,_c,_d}.3dm.
+- 3D review round on v3f (design-critic, good-quality, antislop, print-engineer, ergonomics-fit, electronics-integration): running.
+- 2026-12-06 ~01:00: 3D review round 1 on v3f: all six FAIL (design-critic 2/5). Must-fixes: joints, horns, mesher noise, groove roof 1 mm, wire window beside the breadboard, groove end short of the bay, arm shelf, front band and vamp at toe-off, bed face, stale params and analysis.
+- 2026-12-06 ~02:00: v3g (scripts/attach_v3g.py) built against every must-fix:
+  - One G1 arm band, 20 × 8: down the wall, hugging the shoulder, then the drop.
+  - Groove 6 × 5 with snap lips; roof 3.0 mm, measured by rays.
+  - Rim slot above the breadboard; foot slot into the bay.
+  - One pocket/foot outline; integral hooks; filleted runners; required fillets; radius family.
+  - Placement: cradle at F − 45; front hook at F − 8.
+  - New checks: vamp fold, openings (bay and window), groove roof.
+  - Gate: watertight, 1 body, 27.4 cm³; all checks pass.
+  - Rhino: rhino/talon_v3_attach_v3g_rightfoot{,_b,_c}.3dm; renders/v3g_*.png.
+  - Print (docs/material_analysis_v3g.md): PLA, medial wall on the bed, 5 mm brim; 1.69 h per unit / 6.35 h for 4 on nozzle 1, 2.87 / 11.35 h on nozzle 2; four units need 2 plates.
+  - Review round 2: running.
+- 2026-12-06 (new session; the previous one froze during review round 2):
+  - **Round 2 on v3g:** 5 of 6 reviewers reported, all FAIL (summary in MISTAKES and the v3h plan). Print-engineer's report was lost in the freeze and it has been rerun on v3g.
+  - **Cassius:** breadboard crosswise, with the XIAO and USB-C at the medial end (decisions.md).
+  - **Next:** v3h (scripts/attach_v3h.py).
+- 2026-12-06: material analysis v3h re-sliced on the final 27.42 cm³ files (docs/material_analysis_v3h.md): PLA ~2.8 h/unit, plate of 4 ~9.9 h (estimate, x1.87). Review round 3 on v3h dispatched (6 agents). Rhino: rhino/talon_v3_attach_v3h_rightfoot.3dm; renders/v3h_RIGHT_*.png.
+- 2026-12-06 (v3h, continued):
+  - The six-agent round 3 on v3h failed, with mixed scores: design 2.5/5, good-quality 6/10, ergonomics 6/10, electronics 6/10, print 6/10.
+  - Curved hooks were added at Cassius's request.
+  - Cassius chose to keep the back hook (tip x 110, behind the throat rule) and asked for the form fixes in v3i.
+- 2026-12-06: v3i (scripts/attach_v3i.py):
+  - **Form:** one-curve arm (R16 arc, diagonal, R16 arc); a 10 mm root grown out of the wall with R5.5 flanks rolled into the underside.
+  - **Wires:** walled channel ending in a Ø4.4 tunnel with an R4 bend into the bay.
+  - **Fit:** bay corners r1.3 with R3.3 pocket corners; USB-C notch 16.5.
+  - **Ergonomics:** cradle at 6° on wedge runners, runners 6 mm short at the front; oblique-hinge toe-off and crease gates.
+  - **Dropped:** the multisection taper; it morphed the thickness from 2.6 to 11.9 mm.
+  - **Gate:** all gates PASS on the written files (30.55 cm³).
+  - **Bugs caught by my own probes on the way:**
+    - a tilted-frame lookup at z = 0 (rim and underside heights off by up to 17 mm along x);
+    - USB notch width on the wrong axis;
+    - the rim slot refilled by the root.
+  - **Review round 4:** 6 agents, model frozen. Offscreen images: renders/review_v3i/.
+- 2026-12-06 (after the crash, memory-guarded):
+  - **v3j built** (scripts/attach_v3j.py). frame.json: 17 gates, failing [].
+    - Files: models/talon_v3_attach_v3j_{L,R}.stl, 31.74 cm³, watertight, 1 body.
+    - Changes from v3i:
+      - no tunnel (Cassius): open foot channel with a 45° outer wall;
+      - leg-to-pocket blend R8.5;
+      - rim-exit fin removed; bay entry rounded r1.2;
+      - fit mark on the pocket's outer face, probed;
+      - crease gate on surface samples: 6.6 mm.
+    - **Not done:** the R8 root flare under the cradle (fillet failed at r 8/6/4).
+  - **Not reviewed** (Cassius waived the review round). Electronics, antislop and print-engineer did not review v3i or v3j.
+  - **Slice** (docs/material_analysis_v3j.json): PLA, medial wall down, 1 plate of 4 (2 L + 2 R) = 11.68 h. This is an ESTIMATE (CLI 6.24 h × 1.87). Job: export/analysis_v3j/plate4_PLA/job.3mf.
+  - **Not in Rhino:** Rhino was closed after the reset.
+- 2026-12-06 07:55: **v3j rebuilt with the cradle widened 2 mm per side** (inside 43.2 × 54) for the breadboard's dovetail nubs (Cassius).
+  - frame.json: failing [], USB plug blocked 0 (notch for the full board play), tray overlap 0.
+  - Front band seat x 159.7; back hook tip x 105.1 (accepted zone, 2 mm further back).
+  - Files: 34.04 cm³, watertight, 1 body.
+  - Slice: plate of 4 = 12.29 h, ESTIMATE (CLI 6.57 × 1.87): export/analysis_v3j/plate4_PLA/job.3mf.
+  - Rhino: rhino/talon_v3_attach_v3j_rightfoot_b.3dm.
+- 2026-12-06: L/R letters engraved (scripts/label_lr.py, 0.6 deep, ~7 mm capitals, outside of the medial cradle wall, bed face). R checked in Rhino: reads correctly. Plate re-sliced.
+- 2026-12-06: Cassius is unloading the TPU from nozzle 1 to print the v3j plate in PLA on nozzle 1 (CLI estimate 6.59 h) instead of nozzle 2 (est. 12.3 h). App time not yet confirmed.
