@@ -76,13 +76,13 @@
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA cage",
-   "hours": 8.0,
+   "hours": 8.27,
    "cooldown_min": 10,
    "status": "printing",
    "started": "2026-12-05T21:21",
    "finished": null,
    "hours_cli": 4.42,
-   "hours_source": "Bambu Studio app, per Cassius at start (CLI said 4.42 h)"
+   "hours_source": "app: Bambu Studio's own slice, 8h16m total (Standard preset, nozzle 2); reproduced by scripts/app_time_check.py to 2 s"
   },
   {
    "id": 6,
@@ -91,13 +91,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A … TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 8.68,
+   "hours": 8.31,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.26,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
+   "hours_source": "measured: CLI x1.58, the real print rate of jobs 3+4 on this printer (actual slot minus cool-down and changeover: 10.75/6.88=1.56, 12.65/8.01=1.58)"
   },
   {
    "id": 13,
@@ -106,13 +106,13 @@
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA housing",
-   "hours": 0.24,
+   "hours": 0.42,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 0.24,
-   "hours_source": "CLI (0.20mm TALON PLA housing + Bambu PLA Basic); replace with the app time"
+   "hours_source": "app-equivalent: scripts/app_time_check.py with job 11's app settings (Standard, nozzle 2), 25m"
   },
   {
    "id": 8,
@@ -122,12 +122,12 @@
    "filament_preset": "Overture TPU 95A … TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
    "hours_cli": 1.49,
-   "hours": 2.46,
+   "hours": 2.35,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
-   "hours_source": "CLI x1.65; replace with the app time"
+   "hours_source": "measured: CLI x1.58, the real print rate of jobs 3+4 on this printer (actual slot minus cool-down and changeover: 10.75/6.88=1.56, 12.65/8.01=1.58)"
   },
   {
    "id": 5,
@@ -136,13 +136,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A … TALON fast",
    "process_preset": "0.20mm TALON TPU lean",
-   "hours": 11.38,
+   "hours": 10.9,
    "cooldown_min": 15,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 6.9,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
+   "hours_source": "measured: CLI x1.58, the real print rate of jobs 3+4 on this printer (actual slot minus cool-down and changeover: 10.75/6.88=1.56, 12.65/8.01=1.58)"
   },
   {
    "id": 7,
@@ -151,13 +151,13 @@
    "material": "TPU 95A",
    "filament_preset": "Overture TPU 95A … TALON fast",
    "process_preset": "0.20mm TALON TPU cored",
-   "hours": 8.65,
+   "hours": 8.28,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 5.24,
-   "hours_source": "CLI x1.65 (job 2: app 8.5 h with supports vs CLI 5.15 h); replace with the app time"
+   "hours_source": "measured: CLI x1.58, the real print rate of jobs 3+4 on this printer (actual slot minus cool-down and changeover: 10.75/6.88=1.56, 12.65/8.01=1.58)"
   },
   {
    "id": 12,
@@ -166,13 +166,13 @@
    "material": "PLA",
    "filament_preset": "Bambu PLA Basic",
    "process_preset": "0.20mm TALON PLA cage",
-   "hours": 7.75,
+   "hours": 8.14,
    "cooldown_min": 10,
    "status": "queued",
    "started": null,
    "finished": null,
    "hours_cli": 4.28,
-   "hours_source": "assumed: job 11 app time 8.0 h scaled by CLI ratio 4.28/4.42; replace with the app time"
+   "hours_source": "app-equivalent: scripts/app_time_check.py with job 11's app settings (Standard, nozzle 2), 8h08m; method matched job 11's app time to 2 s"
   }
  ]
 }
